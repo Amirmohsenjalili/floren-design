@@ -1,0 +1,63 @@
+{
+  "brand": {
+    "name": "Floren Design",
+    "tagline": "Premium floral design for life's meaningful moments"
+  },
+  "nav": {
+    "home": "Home",
+    "portfolio": "Portfolio",
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "actions": {
+    "viewWork": "View our work",
+    "getInTouch": "Get in touch",
+    "learnMore": "Learn more",
+    "switchLanguage": "Switch language",
+    "switchTheme": "Switch theme"
+  },
+  "scaffold": {
+    "title": "Page scaffolding",
+    "description": "This is a temporary placeholder. Visual implementation will follow the finalized Pencil designs.",
+    "home": "Home",
+    "portfolio": "Portfolio",
+    "portfolioDetail": "Portfolio detail",
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact",
+    "notFound": "Page not found",
+    "notFoundHint": "The page you are looking for does not exist.",
+    "backHome": "Back to home"
+  },
+  "seo": {
+    "home": {
+      "title": "Floren Design — Premium Floral Event Design",
+      "description": "Wedding, celebration, memorial, and custom floral installations by Floren Design."
+    },
+    "portfolio": {
+      "title": "Portfolio — Floren Design",
+      "description": "Selected floral design projects and installations."
+    },
+    "portfolioDetail": {
+      "title": "Project — Floren Design",
+      "description": "Project details from the Floren Design portfolio."
+    },
+    "services": {
+      "title": "Services — Floren Design",
+      "description": "Floral design, event styling, balloon decoration, and custom installations."
+    },
+    "about": {
+      "title": "About — Floren Design",
+      "description": "The story and philosophy behind Floren Design."
+    },
+    "contact": {
+      "title": "Contact — Floren Design",
+      "description": "Start a conversation about your floral event design."
+    },
+    "notFound": {
+      "title": "Not found — Floren Design",
+      "description": "The requested page could not be found."
+    }
+  }
+}

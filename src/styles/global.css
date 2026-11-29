@@ -1,0 +1,35 @@
+:root {
+  --floren-olive-deep: #1e2419;
+  --floren-olive: #2c3325;
+  --floren-olive-mid: #495138;
+  --floren-olive-soft: #6e7659;
+  --floren-ivory: #f6f2ea;
+  --floren-ivory-warm: #fbf8f2;
+  --floren-cream: #ede4dc;
+  --floren-peach: #d6a183;
+  --floren-blush: #e3cdc4;
+  --floren-mist: #c2d0d3;
+  --floren-font-display: 'Cormorant Garamond', 'Times New Roman', serif;
+  --floren-font-body: 'Jost', 'Helvetica Neue', Arial, sans-serif;
+  --floren-font-fa: 'Vazirmatn', Tahoma, sans-serif;
+}
+
+html[dir='rtl'] {
+  --floren-font-display: var(--floren-font-fa);
+  --floren-font-body: var(--floren-font-fa);
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  font-family: var(--floren-font-body);
+  background-color: var(--floren-ivory);
+  color: var(--floren-olive-deep);
+}
+
+#root {
+  isolation: isolate;
+}

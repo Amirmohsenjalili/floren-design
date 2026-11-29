@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sitemap will be added when the site is deployed.
+# Sitemap: https://example.com/sitemap.xml
