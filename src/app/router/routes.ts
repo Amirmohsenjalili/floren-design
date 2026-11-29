@@ -9,8 +9,9 @@ export interface AppRouteMeta {
     | 'services'
     | 'about'
     | 'contact'
+    | 'process'
+    | 'journal'
     | 'notFound';
-  /** Scaffold label key under scaffold.* */
   scaffoldKey: string;
 }
 
@@ -21,6 +22,8 @@ export const appRoutes: AppRouteMeta[] = [
   { path: ROUTES.services, seoKey: 'services', scaffoldKey: 'services' },
   { path: ROUTES.about, seoKey: 'about', scaffoldKey: 'about' },
   { path: ROUTES.contact, seoKey: 'contact', scaffoldKey: 'contact' },
+  { path: ROUTES.process, seoKey: 'process', scaffoldKey: 'process' },
+  { path: ROUTES.journal, seoKey: 'journal', scaffoldKey: 'journal' },
 ];
 
 export { ROUTES };

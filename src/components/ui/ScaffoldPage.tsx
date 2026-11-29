@@ -9,6 +9,8 @@ type SeoKey =
   | 'services'
   | 'about'
   | 'contact'
+  | 'process'
+  | 'journal'
   | 'notFound';
 
 type ScaffoldKey =
@@ -18,14 +20,12 @@ type ScaffoldKey =
   | 'services'
   | 'about'
   | 'contact'
-  | 'notFound'
-  | 'title'
-  | 'description'
-  | 'notFoundHint'
-  | 'backHome';
+  | 'process'
+  | 'journal'
+  | 'notFound';
 
 interface ScaffoldPageProps {
-  scaffoldKey: Exclude<ScaffoldKey, 'title' | 'description' | 'notFoundHint' | 'backHome'>;
+  scaffoldKey: ScaffoldKey;
   seoKey: SeoKey;
   detail?: string;
 }

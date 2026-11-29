@@ -55,7 +55,8 @@ export const radii = {
 export const fontFamilies = {
   displayEn: '"Cormorant Garamond", "Times New Roman", serif',
   bodyEn: '"Jost", "Helvetica Neue", Arial, sans-serif',
-  displayFa: '"Vazirmatn", "Tahoma", sans-serif',
+  /** Persian brand wordmark (Pencil: Amiri) */
+  displayFa: '"Amiri", "Vazirmatn", "Times New Roman", serif',
   bodyFa: '"Vazirmatn", "Tahoma", sans-serif',
 } as const;
 

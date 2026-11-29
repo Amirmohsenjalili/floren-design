@@ -1,21 +1,60 @@
 {
   "brand": {
     "name": "Floren Design",
-    "tagline": "Premium floral design for life's meaningful moments"
+    "wordmark": "FLOREN",
+    "studio": "FLOREN DESIGN STUDIO",
+    "tagline": "Flowers designed and installed in Tehran and Milan."
   },
   "nav": {
-    "home": "Home",
-    "portfolio": "Portfolio",
+    "work": "Work",
+    "studio": "Studio",
     "services": "Services",
-    "about": "About",
-    "contact": "Contact"
+    "process": "Process",
+    "journal": "Journal",
+    "menu": "Menu",
+    "close": "Close",
+    "home": "Home",
+    "portfolio": "Work",
+    "about": "Studio",
+    "contact": "Inquire"
   },
   "actions": {
+    "inquire": "Inquire",
     "viewWork": "View our work",
     "getInTouch": "Get in touch",
     "learnMore": "Learn more",
     "switchLanguage": "Switch language",
-    "switchTheme": "Switch theme"
+    "switchTheme": "Switch theme",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "footer": {
+    "atelier": "Atelier",
+    "enquiries": "Enquiries",
+    "navigate": "Navigate",
+    "follow": "Follow",
+    "addressLine1": "No. 12, Fereshteh Street",
+    "addressLine2": "Tehran, Iran",
+    "phone": "+98 21 2264 8890",
+    "emailAtelier": "atelier@florendesign.com",
+    "emailPress": "press@florendesign.com",
+    "selectedWork": "Selected Work",
+    "theStudio": "The Studio",
+    "services": "Services",
+    "process": "Process",
+    "instagram": "Instagram",
+    "pinterest": "Pinterest",
+    "journal": "Journal",
+    "copyright": "© 2025 Floren Design — All rights reserved",
+    "copyrightShort": "© 2025 Floren Design",
+    "locations": "Tehran · Milan · By appointment only",
+    "credit": "Designed in studio — 2025"
+  },
+  "cta": {
+    "eyebrow": "Commissions — 2026",
+    "headline": "Every commission begins with a conversation — and a fixed price.",
+    "link": "Begin an inquiry",
+    "note": "Twelve commissions a year; summer Saturdays go first."
   },
   "scaffold": {
     "title": "Page scaffolding",
@@ -26,6 +65,8 @@
     "services": "Services",
     "about": "About",
     "contact": "Contact",
+    "process": "Process",
+    "journal": "Journal",
     "notFound": "Page not found",
     "notFoundHint": "The page you are looking for does not exist.",
     "backHome": "Back to home"
@@ -54,6 +95,14 @@
     "contact": {
       "title": "Contact — Floren Design",
       "description": "Start a conversation about your floral event design."
+    },
+    "process": {
+      "title": "Process — Floren Design",
+      "description": "How Floren Design approaches each floral commission."
+    },
+    "journal": {
+      "title": "Journal — Floren Design",
+      "description": "Notes and stories from the Floren Design studio."
     },
     "notFound": {
       "title": "Not found — Floren Design",

@@ -1,4 +1,14 @@
 export { Container } from './Container';
+export type { ContainerProps } from './Container';
 export { PageWrapper } from './PageWrapper';
 export { LanguageSwitcher } from './LanguageSwitcher';
 export { ThemeSwitcher } from './ThemeSwitcher';
+export { Logo } from './Logo';
+export { TextLink } from './TextLink';
+export type { TextLinkProps } from './TextLink';
+export { InquireLink } from './InquireLink';
+export { Section } from './Section';
+export type { SectionProps } from './Section';
+export { SectionHeading } from './SectionHeading';
+export { Divider } from './Divider';
+export { ImageFrame } from './ImageFrame';

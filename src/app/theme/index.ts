@@ -4,6 +4,7 @@ import { createLightTheme } from './themes/lightTheme';
 import { createDarkTheme } from './themes/darkTheme';
 
 export { brandColors, darkBrandColors, fontFamilies, radii, spacing, zIndex } from './tokens';
+export { layout } from './layout';
 export { lightPalette, darkPalette } from './palette';
 export { createTypography, getNavTypography } from './typography';
 

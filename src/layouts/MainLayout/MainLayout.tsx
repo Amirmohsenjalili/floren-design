@@ -1,15 +1,12 @@
-import { Box, Stack, Typography } from '@mui/material';
+import { Box } from '@mui/material';
 import { Outlet } from 'react-router-dom';
-import { useTranslation } from 'react-i18next';
-import { Container, LanguageSwitcher, ThemeSwitcher } from '@/components/common';
+import { Header } from './components/Header/Header';
+import { Footer } from './components/Footer/Footer';
 
 /**
- * Structural MainLayout only.
- * Header / footer visuals will be implemented from Pencil Nav & Footer components later.
+ * Shared website shell from Pencil Nav + Footer components.
  */
 export function MainLayout() {
-  const { t } = useTranslation();
-
   return (
     <Box
       sx={{
@@ -20,65 +17,20 @@ export function MainLayout() {
         color: 'text.primary',
       }}
     >
+      <Header />
       <Box
-        component="header"
+        component="div"
         sx={{
-          borderBlockEnd: '1px solid',
-          borderColor: 'divider',
-          py: 1.5,
+          flex: 1,
+          width: '100%',
+          minWidth: 0,
+          display: 'flex',
+          flexDirection: 'column',
         }}
       >
-        <Container>
-          <Stack
-            direction="row"
-            sx={{
-              alignItems: 'center',
-              justifyContent: 'space-between',
-              gap: 2,
-            }}
-          >
-            <Typography
-              variant="h6"
-              component="p"
-              sx={{
-                fontFamily: (theme) => theme.typography.h6.fontFamily,
-                fontWeight: 400,
-                m: 0,
-              }}
-            >
-              {t('brand.name')}
-            </Typography>
-            <Stack
-              direction="row"
-              sx={{
-                alignItems: 'center',
-                gap: 0.5,
-              }}
-            >
-              <LanguageSwitcher />
-              <ThemeSwitcher />
-            </Stack>
-          </Stack>
-        </Container>
+        <Outlet />
       </Box>
-
-      <Outlet />
-
-      <Box
-        component="footer"
-        sx={{
-          mt: 'auto',
-          borderBlockStart: '1px solid',
-          borderColor: 'divider',
-          py: 2,
-        }}
-      >
-        <Container>
-          <Typography variant="caption" color="textSecondary">
-            {t('brand.name')} — {t('brand.tagline')}
-          </Typography>
-        </Container>
-      </Box>
+      <Footer />
     </Box>
   );
 }

@@ -2,18 +2,34 @@ import { IconButton, Tooltip } from '@mui/material';
 import { Moon, Sun } from 'lucide-react';
 import { useLanguage, useThemeMode } from '@/hooks';
 
-/**
- * Foundation theme switcher — no visual chrome yet.
- * Ready to embed in future Header.
- */
+/** Compact theme toggle for header utilities and mobile menu. */
 export function ThemeSwitcher() {
   const { t } = useLanguage();
   const { isDark, toggleTheme } = useThemeMode();
 
   return (
     <Tooltip title={t('actions.switchTheme')}>
-      <IconButton onClick={toggleTheme} aria-label={t('actions.switchTheme')} size="small" color="inherit">
-        {isDark ? <Sun size={18} strokeWidth={1.5} /> : <Moon size={18} strokeWidth={1.5} />}
+      <IconButton
+        onClick={toggleTheme}
+        aria-label={t('actions.switchTheme')}
+        size="small"
+        color="inherit"
+        sx={{
+          borderRadius: 0,
+          p: 0.5,
+          color: 'text.primary',
+          '&:hover': {
+            bgcolor: 'transparent',
+            color: 'secondary.main',
+          },
+          '&:focus-visible': {
+            outline: '1px solid',
+            outlineColor: 'primary.main',
+            outlineOffset: 2,
+          },
+        }}
+      >
+        {isDark ? <Sun size={15} strokeWidth={1.5} /> : <Moon size={15} strokeWidth={1.5} />}
       </IconButton>
     </Tooltip>
   );
