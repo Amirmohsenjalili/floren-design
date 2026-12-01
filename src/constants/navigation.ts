@@ -57,7 +57,7 @@ export const SOCIAL_LINKS = {
 } as const;
 
 export const CONTACT_INFO = {
-  emailAtelier: 'atelier@florendesign.com',
-  emailPress: 'press@florendesign.com',
+  emailAtelier: 'amirmohsen.jalili2016@gmail.com',
+  emailPress: 'tabatabaei.mona@gmail.com',
   phoneHref: 'tel:+982122648890',
 } as const;

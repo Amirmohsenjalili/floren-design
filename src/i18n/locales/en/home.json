@@ -1,0 +1,163 @@
+{
+  "hero": {
+    "eyebrow": "Tehran & Milan · Floral design studio",
+    "headline1": "Flowers,",
+    "headline2": "designed for",
+    "headline3": "your room.",
+    "paragraph": "Flowers for weddings, ceremonies and celebrations — from one bouquet to a full ceremony arch. Every commission starts with a visit to your venue.",
+    "cta": "See recent work",
+    "meta": "Tehran & Milan · We travel for installations",
+    "season": "Now booking 2026 · By appointment",
+    "captionIndex": "Nº 07 — Installation",
+    "captionTitle": "Palazzo Aurelia, Rome",
+    "imageAlt": "Floral installation at Palazzo Aurelia",
+    "detailAlt": "Detail of floral arrangement"
+  },
+  "discipline": "Weddings · Ceremonies · Celebrations · Event styling · Installations",
+  "work": {
+    "label": "Selected work",
+    "indexRange": "Nº 01 — 04   /   2019 — 2025",
+    "indexRangeMobile": "Nº 01 — 04",
+    "viewProject": "View project",
+    "allProjects": "All projects — 2019 / 2025",
+    "allProjectsMobile": "All projects",
+    "items": {
+      "01": {
+        "index": "Nº 01",
+        "title": "Villa Aurelia",
+        "meta": "Wedding — Rome, Italy — 2024",
+        "metaMobile": "Wedding — Rome"
+      },
+      "02": {
+        "index": "Nº 02",
+        "title": "The Olive Room",
+        "meta": "Private celebration — Tuscany — 2024",
+        "metaMobile": "Celebration — Tuscany"
+      },
+      "03": {
+        "index": "Nº 03",
+        "title": "Ceremony of Light",
+        "description": "An aisle of low floral beds at ankle height, so the hall's arches stayed visible. Delphinium, white ranunculus and olive, built in two days on site.",
+        "meta": "Wedding — Isfahan — 2025",
+        "metaMobile": "Wedding — Isfahan"
+      },
+      "04": {
+        "index": "Nº 04",
+        "title": "Stillness, in White",
+        "description": "White ranunculus, pale blue delphinium and silver olive on stone plinths, placed so the family could stand among the flowers, not behind them.",
+        "meta": "Memorial — Tehran — 2023",
+        "metaMobile": "Memorial — Tehran"
+      }
+    }
+  },
+  "interlude": {
+    "label": "A note on the work",
+    "statement": "The flowers last three days. The room is remembered for years.",
+    "aside": "Every installation is built on site by the team that designed it."
+  },
+  "studio": {
+    "number": "02",
+    "label": "The studio",
+    "quote": "We design from the room outward: the doorway guests walk through, the light at four in the afternoon, the table where the evening actually happens.",
+    "quoteMobile": "We design from the room outward: the doorway, the light at four, the table where the evening happens.",
+    "body1": "Floren was founded in Tehran in 2014 by Niloofar Farahani, after ten years designing gardens and interiors with architects. We are six people, and we take on twelve commissions a year — a calendar we keep small on purpose.",
+    "body2": "We buy from four growers we know by name, and we cut and condition every stem ourselves. Nothing is subcontracted, which is why we can tell you exactly what will be on your table three months from now.",
+    "bodyMobile": "Founded in Tehran in 2014 by Niloofar Farahani. Six people, twelve commissions a year — a calendar kept small on purpose.",
+    "signature": "Niloofar Farahani",
+    "role": "Founder & creative director",
+    "imageAlt": "Floren Design studio"
+  },
+  "services": {
+    "number": "03",
+    "label": "Services",
+    "title1": "A vocabulary",
+    "title2": "of occasions.",
+    "intro": "From one bouquet to a full ceremony, everything is drawn in the studio and installed by our own team.",
+    "caption": "Atelier — Tehran, 2025",
+    "imageAlt": "Studio floral work",
+    "items": {
+      "weddings": {
+        "title": "Weddings & Ceremonies",
+        "description": "The arch, the aisle, the bouquets and the head table — designed as one set, so nothing looks borrowed from another wedding."
+      },
+      "celebrations": {
+        "title": "Private Celebrations",
+        "description": "Low flowers and candles for long tables, so people can see each other across them. Dinners from ten to a hundred guests."
+      },
+      "memorial": {
+        "title": "Memorial Ceremonies",
+        "description": "White, silver and pale blue, arranged low and quiet. We install the evening before and return the next morning."
+      },
+      "styling": {
+        "title": "Event Styling",
+        "description": "Linen, tableware, candles and flowers chosen together — one palette from the entrance to the last table."
+      },
+      "balloons": {
+        "title": "Balloon Installations",
+        "description": "Sculptural balloon pieces on a hidden frame, matte finish, matched to your palette. For launches, birthdays and brand events."
+      }
+    }
+  },
+  "process": {
+    "number": "04",
+    "label": "Our process",
+    "title1": "How it works,",
+    "title2": "in four steps.",
+    "aside": "Most commissions take four to six weeks from first call to installation. Peak dates are usually taken six to nine months ahead.",
+    "asideMobile": "Four to six weeks, start to install.",
+    "note": "Commissions typically begin six to twelve months in advance",
+    "noteRight": "Twelve commissions a year — that is the whole calendar.",
+    "steps": {
+      "conversation": {
+        "numeral": "I",
+        "title": "Conversation",
+        "description": "A 40-minute call or a studio visit. Bring the date, the venue and an approximate guest count.",
+        "descriptionMobile": "Date, venue, guest count. Then we listen."
+      },
+      "composition": {
+        "numeral": "II",
+        "title": "Composition",
+        "description": "Within a week you get a drawn concept, a fixed price and a stem count. Two rounds of changes are included.",
+        "descriptionMobile": "A drawn concept and a fixed price."
+      },
+      "installation": {
+        "numeral": "III",
+        "title": "Installation",
+        "description": "We build on site the day before, in the room's own light, and check every table before guests arrive.",
+        "descriptionMobile": "Built on site the day before."
+      },
+      "after": {
+        "numeral": "IV",
+        "title": "After",
+        "description": "We return the next morning to clear everything, and send the photographs two weeks later.",
+        "descriptionMobile": "Cleared at dawn; photographs two weeks later."
+      }
+    }
+  },
+  "inquiry": {
+    "number": "05",
+    "label": "Inquiry",
+    "title1": "Tell us about",
+    "title2": "your day and",
+    "title3": "your venue.",
+    "body": "Send the date, the venue and the number of guests. Niloofar replies within three working days with a price range — before any meeting is booked.",
+    "fields": {
+      "name": "Your name",
+      "namePlaceholder": "Full name",
+      "email": "Email",
+      "emailPlaceholder": "name@email.com",
+      "date": "Event date",
+      "datePlaceholder": "Month / Year",
+      "location": "Location",
+      "locationPlaceholder": "City & venue",
+      "story": "The celebration",
+      "storyPlaceholder": "A few lines about the day, the room and the feeling you are after."
+    },
+    "submit": "Send inquiry",
+    "altContact": "or write to amirmohsen.jalili2016@gmail.com",
+    "note": "We reply to every inquiry within three working days",
+    "signoff": "With care, always.",
+    "imageAlt": "Floral installation detail",
+    "success": "Thank you. Your inquiry draft is ready in your email client."
+  }
+}

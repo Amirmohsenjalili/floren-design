@@ -4,6 +4,8 @@ import { appConfig } from '@/app/config/appConfig';
 import { isAppLanguage } from './config';
 import enCommon from './locales/en/common.json';
 import faCommon from './locales/fa/common.json';
+import enHome from './locales/en/home.json';
+import faHome from './locales/fa/home.json';
 
 function resolveInitialLanguage() {
   if (typeof window !== 'undefined') {
@@ -17,13 +19,13 @@ function resolveInitialLanguage() {
 
 void i18n.use(initReactI18next).init({
   resources: {
-    en: { common: enCommon },
-    fa: { common: faCommon },
+    en: { common: enCommon, home: enHome },
+    fa: { common: faCommon, home: faHome },
   },
   lng: resolveInitialLanguage(),
   fallbackLng: 'en',
   defaultNS: 'common',
-  ns: ['common'],
+  ns: ['common', 'home'],
   interpolation: {
     escapeValue: false,
   },
