@@ -121,6 +121,33 @@
       "intro": "Visual home will follow the finalized Pencil design."
     }
   },
+  "contactBody": {
+    "telephone": "Telephone",
+    "hours": "Hours",
+    "hoursLine1": "Saturday — Thursday, 10:00 — 18:00",
+    "hoursLine2": "By appointment only",
+    "formLabel": "Inquiry form",
+    "fields": {
+      "name": "Your name",
+      "email": "Email",
+      "date": "Event date",
+      "location": "Location",
+      "occasion": "Occasion",
+      "story": "The celebration"
+    },
+    "placeholders": {
+      "name": "Full name",
+      "email": "name@email.com",
+      "date": "Month / Year",
+      "location": "City & venue",
+      "occasion": "Wedding · Celebration · Memorial · Styling",
+      "story": "A few lines about the day, the room and the feeling you are after."
+    },
+    "submit": "Send inquiry",
+    "submitNote": "or write to atelier@florendesign.com",
+    "signoff": "With care, always.",
+    "imageAlt": "Atelier floral arrangement"
+  },
   "commissionCta": {
     "portfolio": {
       "eyebrow": "Commissions — 2026",

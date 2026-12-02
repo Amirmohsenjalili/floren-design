@@ -9735,7 +9735,7 @@
                     "type": "image",
                     "enabled": true,
                     "url": "Elegant%20Florendesign%20Floral%20Monogram.png",
-                    "mode": "cover"
+                    "mode": "contain"
                   }
                 }
               ]
@@ -17015,7 +17015,7 @@
                     "type": "image",
                     "enabled": true,
                     "url": "Elegant%20Florendesign%20Floral%20Monogram.png",
-                    "mode": "cover"
+                    "mode": "contain"
                   }
                 }
               ]

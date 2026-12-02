@@ -23,7 +23,14 @@ export function ImageFrame({
           position: 'relative',
           overflow: 'hidden',
           width: '100%',
-          aspectRatio: typeof ratio === 'number' ? String(ratio) : ratio,
+          // Avoid bare `n/m` strings — stylis/emotion crashes on `/` in values.
+          aspectRatio:
+            typeof ratio === 'number'
+              ? String(ratio)
+              : (() => {
+                  const [w, h] = ratio.split('/').map(Number);
+                  return w && h ? String(w / h) : '1';
+                })(),
           bgcolor: 'background.paper',
         },
         ...(Array.isArray(sx) ? sx : sx ? [sx] : []),

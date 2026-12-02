@@ -121,6 +121,33 @@
       "intro": "صفحهٔ خانه بر اساس دیزاین نهایی پنسیل پیاده می‌شود."
     }
   },
+  "contactBody": {
+    "telephone": "تلفن",
+    "hours": "ساعات کار",
+    "hoursLine1": "شنبه تا پنجشنبه، ۱۰ تا ۱۸",
+    "hoursLine2": "تنها با تعیین وقت",
+    "formLabel": "فرم درخواست",
+    "fields": {
+      "name": "نام شما",
+      "email": "ایمیل",
+      "date": "تاریخ مراسم",
+      "location": "محل برگزاری",
+      "occasion": "مناسبت",
+      "story": "دربارهٔ مراسم"
+    },
+    "placeholders": {
+      "name": "نام و نام خانوادگی",
+      "email": "name@email.com",
+      "date": "ماه / سال",
+      "location": "شهر و محل",
+      "occasion": "عروسی · جشن · یادبود · صحنه‌آرایی",
+      "story": "چند خط دربارهٔ روز، اتاق و احساسی که در پی آن هستید."
+    },
+    "submit": "ارسال درخواست",
+    "submitNote": "یا بنویسید به atelier@florendesign.com",
+    "signoff": "با مهر، همیشه.",
+    "imageAlt": "چیدمان گل آتلیه"
+  },
   "commissionCta": {
     "portfolio": {
       "eyebrow": "سفارش‌ها — ۱۴۰۵",
