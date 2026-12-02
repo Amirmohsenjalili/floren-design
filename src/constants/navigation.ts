@@ -1,14 +1,14 @@
 import { ROUTES } from './routes';
 
 export interface NavItem {
-  key: 'work' | 'studio' | 'services' | 'process' | 'journal';
+  key: 'work' | 'aboutUs' | 'services' | 'process' | 'journal';
   path: string;
 }
 
 /** Primary nav items from Pencil Nav / Desktop EN & FA */
 export const PRIMARY_NAV: NavItem[] = [
   { key: 'work', path: ROUTES.portfolio },
-  { key: 'studio', path: ROUTES.about },
+  { key: 'aboutUs', path: ROUTES.about },
   { key: 'services', path: ROUTES.services },
   { key: 'process', path: ROUTES.process },
   { key: 'journal', path: ROUTES.journal },
@@ -17,7 +17,7 @@ export const PRIMARY_NAV: NavItem[] = [
 export interface FooterNavItem {
   labelKey:
     | 'footer.selectedWork'
-    | 'footer.theStudio'
+    | 'footer.aboutUs'
     | 'footer.services'
     | 'footer.process'
     | 'footer.journal'
@@ -29,7 +29,7 @@ export interface FooterNavItem {
 
 export const FOOTER_NAVIGATE: FooterNavItem[] = [
   { labelKey: 'footer.selectedWork', path: ROUTES.portfolio },
-  { labelKey: 'footer.theStudio', path: ROUTES.about },
+  { labelKey: 'footer.aboutUs', path: ROUTES.about },
   { labelKey: 'footer.services', path: ROUTES.services },
   { labelKey: 'footer.process', path: ROUTES.process },
 ];
@@ -47,7 +47,7 @@ export const FOOTER_FOLLOW_MOBILE: FooterNavItem[] = [
 
 export const FOOTER_NAVIGATE_MOBILE: FooterNavItem[] = [
   { labelKey: 'footer.selectedWork', path: ROUTES.portfolio },
-  { labelKey: 'footer.theStudio', path: ROUTES.about },
+  { labelKey: 'footer.aboutUs', path: ROUTES.about },
   { labelKey: 'footer.services', path: ROUTES.services },
 ];
 

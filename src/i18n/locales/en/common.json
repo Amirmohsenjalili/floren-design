@@ -7,7 +7,7 @@
   },
   "nav": {
     "work": "Work",
-    "studio": "Studio",
+    "aboutUs": "About Us",
     "services": "Services",
     "process": "Process",
     "journal": "Journal",
@@ -15,7 +15,7 @@
     "close": "Close",
     "home": "Home",
     "portfolio": "Work",
-    "about": "Studio",
+    "about": "About Us",
     "contact": "Inquire"
   },
   "actions": {
@@ -39,7 +39,7 @@
     "emailAtelier": "atelier@florendesign.com",
     "emailPress": "press@florendesign.com",
     "selectedWork": "Selected Work",
-    "theStudio": "The Studio",
+    "aboutUs": "About Us",
     "services": "Services",
     "process": "Process",
     "instagram": "Instagram",
@@ -70,6 +70,126 @@
     "notFound": "Page not found",
     "notFoundHint": "The page you are looking for does not exist.",
     "backHome": "Back to home"
+  },
+  "pageHeader": {
+    "portfolio": {
+      "label": "Portfolio",
+      "index": "Nº 01 — 12   /   2019 — 2025",
+      "title": "The work,\nroom by room.",
+      "intro": "Twelve commissions between 2019 and 2025. Filter by occasion, or open a project to see it from the brief to the last candle."
+    },
+    "portfolioDetail": {
+      "label": "Project",
+      "index": "Selected work",
+      "title": "Project\ndetail.",
+      "intro": "Visual project detail will follow the finalized Pencil design."
+    },
+    "services": {
+      "label": "Services",
+      "index": "Six disciplines   /   One atelier",
+      "title": "What we make,\nand what it includes.",
+      "intro": "Each service below says what is included and how long it takes. Every project is quoted as a fixed price after the first venue visit."
+    },
+    "about": {
+      "label": "About the studio",
+      "index": "Est. 2014   /   Tehran — Milan",
+      "title": "A small studio,\na clear process.",
+      "intro": "Six people in Tehran, a studio in Milan, and twelve commissions a year."
+    },
+    "contact": {
+      "label": "Inquiry",
+      "index": "Replies within three working days",
+      "title": "Begin a\nconversation.",
+      "intro": "Tell us the date, the venue and roughly how many guests. Niloofar reads every message and replies within three working days."
+    },
+    "process": {
+      "label": "Process",
+      "index": "Four steps   /   One commission",
+      "title": "How a commission\nunfolds.",
+      "intro": "From the first conversation to the morning after — the same sequence for every project."
+    },
+    "journal": {
+      "label": "Journal",
+      "index": "Notes from the atelier",
+      "title": "Notes from\nthe work.",
+      "intro": "Short pieces on rooms, seasons and the making of an installation."
+    },
+    "home": {
+      "label": "Home",
+      "index": "Tehran — Milan",
+      "title": "Floren\nDesign.",
+      "intro": "Visual home will follow the finalized Pencil design."
+    }
+  },
+  "beforeYouWrite": {
+    "label": "Before you write",
+    "notes": {
+      "reply": {
+        "title": "We reply personally",
+        "body": "Every message is read by the studio, not an assistant. You will hear back within three working days."
+      },
+      "calendar": {
+        "title": "A limited calendar",
+        "body": "Twelve commissions a year. For summer Saturdays we are usually booked six to nine months ahead."
+      },
+      "where": {
+        "title": "Where we work",
+        "body": "Tehran and Milan. We travel across Iran and Europe — travel days are included in the quote."
+      }
+    }
+  },
+  "contactBody": {
+    "telephone": "Telephone",
+    "hours": "Hours",
+    "hoursLine1": "Saturday — Thursday, 10:00 — 18:00",
+    "hoursLine2": "By appointment only",
+    "formLabel": "Inquiry form",
+    "fields": {
+      "name": "Your name",
+      "email": "Email",
+      "date": "Event date",
+      "location": "Location",
+      "occasion": "Occasion",
+      "story": "The celebration"
+    },
+    "placeholders": {
+      "name": "Full name",
+      "email": "name@email.com",
+      "date": "Month / Year",
+      "location": "City & venue",
+      "occasion": "Wedding · Celebration · Memorial · Styling",
+      "story": "A few lines about the day, the room and the feeling you are after."
+    },
+    "submit": "Send inquiry",
+    "submitNote": "or write to atelier@florendesign.com",
+    "signoff": "With care, always.",
+    "imageAlt": "Atelier floral arrangement"
+  },
+  "commissionCta": {
+    "portfolio": {
+      "eyebrow": "Commissions — 2026",
+      "headline": "Every commission begins with a conversation — and a fixed price.",
+      "linkLabel": "Begin an inquiry",
+      "note": "Twelve commissions a year; summer Saturdays go first."
+    },
+    "portfolioDetail": {
+      "eyebrow": "This commission",
+      "headline": "A project like this begins with one conversation — and a fixed price.",
+      "linkLabel": "Begin an inquiry",
+      "note": "Ask for the next available Saturday."
+    },
+    "services": {
+      "eyebrow": "Ready to begin",
+      "headline": "Choose a service, then tell us the date and the room.",
+      "linkLabel": "Begin an inquiry",
+      "note": "Quoted as a fixed price after the first visit."
+    },
+    "about": {
+      "eyebrow": "Work with the studio",
+      "headline": "Twelve commissions a year. Ask for the next open Saturday.",
+      "linkLabel": "Begin an inquiry",
+      "note": "Replies within three working days."
+    }
   },
   "seo": {
     "home": {

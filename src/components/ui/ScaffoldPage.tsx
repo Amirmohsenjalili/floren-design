@@ -1,6 +1,6 @@
-import { Box, Stack, Typography } from '@mui/material';
+import { Box, Typography } from '@mui/material';
 import { useTranslation } from 'react-i18next';
-import { Container, PageWrapper } from '@/components/common';
+import { CommissionCta, Container, PageHeader, PageWrapper } from '@/components/common';
 
 type SeoKey =
   | 'home'
@@ -24,6 +24,16 @@ type ScaffoldKey =
   | 'journal'
   | 'notFound';
 
+type PageHeaderKey = Exclude<ScaffoldKey, 'notFound'>;
+type CommissionCtaKey = 'portfolio' | 'portfolioDetail' | 'services' | 'about';
+
+const COMMISSION_CTA_KEYS = new Set<CommissionCtaKey>([
+  'portfolio',
+  'portfolioDetail',
+  'services',
+  'about',
+]);
+
 interface ScaffoldPageProps {
   scaffoldKey: ScaffoldKey;
   seoKey: SeoKey;
@@ -31,50 +41,53 @@ interface ScaffoldPageProps {
 }
 
 /**
- * Temporary route placeholder. Clearly marked as scaffolding — replace during visual implementation.
+ * Temporary route placeholder. Uses shared PageHeader + CommissionCta; body is still scaffolding.
  */
 export function ScaffoldPage({ scaffoldKey, seoKey, detail }: ScaffoldPageProps) {
   const { t } = useTranslation();
   const title = t(`seo.${seoKey}.title`);
   const description = t(`seo.${seoKey}.description`);
+  const headerKey = (scaffoldKey === 'notFound' ? 'home' : scaffoldKey) as PageHeaderKey;
+  const ctaKey = COMMISSION_CTA_KEYS.has(scaffoldKey as CommissionCtaKey)
+    ? (scaffoldKey as CommissionCtaKey)
+    : null;
 
   return (
     <PageWrapper title={title} description={description} ariaLabel={t(`scaffold.${scaffoldKey}`)}>
+      <PageHeader
+        label={t(`pageHeader.${headerKey}.label`)}
+        index={t(`pageHeader.${headerKey}.index`)}
+        title={t(`pageHeader.${headerKey}.title`)}
+        intro={t(`pageHeader.${headerKey}.intro`)}
+      />
+
       <Box
         sx={{
-          py: { xs: 8, md: 12 },
-          borderBlockEnd: '1px dashed',
+          py: { xs: 6, md: 8 },
+          borderBlockStart: '1px dashed',
           borderColor: 'divider',
         }}
       >
         <Container>
-          <Stack
-            spacing={2}
-            sx={{
-              maxWidth: 640,
-            }}
-          >
-            <Typography
-              variant="overline"
-              color="secondary"
-              sx={{ letterSpacing: (theme) => (theme.direction === 'rtl' ? 0 : '0.16em') }}
-            >
-              {t('scaffold.title')}
+          <Typography variant="body2" color="text.secondary" sx={{ maxWidth: 520 }}>
+            {t('scaffold.description')}
+          </Typography>
+          {detail ? (
+            <Typography variant="caption" color="text.secondary" sx={{ display: 'block', mt: 2 }}>
+              {detail}
             </Typography>
-            <Typography variant="h2" component="h1">
-              {t(`scaffold.${scaffoldKey}`)}
-            </Typography>
-            <Typography variant="body1" color="textSecondary">
-              {t('scaffold.description')}
-            </Typography>
-            {detail ? (
-              <Typography variant="caption" color="textSecondary">
-                {detail}
-              </Typography>
-            ) : null}
-          </Stack>
+          ) : null}
         </Container>
       </Box>
+
+      {ctaKey ? (
+        <CommissionCta
+          eyebrow={t(`commissionCta.${ctaKey}.eyebrow`)}
+          headline={t(`commissionCta.${ctaKey}.headline`)}
+          linkLabel={t(`commissionCta.${ctaKey}.linkLabel`)}
+          note={t(`commissionCta.${ctaKey}.note`)}
+        />
+      ) : null}
     </PageWrapper>
   );
 }
