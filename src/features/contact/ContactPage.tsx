@@ -1,8 +1,9 @@
 import { useTranslation } from 'react-i18next';
 import { PageHeader, PageWrapper } from '@/components/common';
+import { BeforeYouWrite } from './BeforeYouWrite';
 import { ContactBody } from './ContactBody';
 
-/** Contact page — Pencil Contact Body UI (submit disabled for now). */
+/** Contact page — Pencil Contact Body + Before You Write (submit disabled). */
 export function ContactPage() {
   const { t } = useTranslation();
 
@@ -19,6 +20,7 @@ export function ContactPage() {
         intro={t('pageHeader.contact.intro')}
       />
       <ContactBody />
+      <BeforeYouWrite />
     </PageWrapper>
   );
 }

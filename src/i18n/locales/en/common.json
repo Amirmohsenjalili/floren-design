@@ -121,6 +121,23 @@
       "intro": "Visual home will follow the finalized Pencil design."
     }
   },
+  "beforeYouWrite": {
+    "label": "Before you write",
+    "notes": {
+      "reply": {
+        "title": "We reply personally",
+        "body": "Every message is read by the studio, not an assistant. You will hear back within three working days."
+      },
+      "calendar": {
+        "title": "A limited calendar",
+        "body": "Twelve commissions a year. For summer Saturdays we are usually booked six to nine months ahead."
+      },
+      "where": {
+        "title": "Where we work",
+        "body": "Tehran and Milan. We travel across Iran and Europe — travel days are included in the quote."
+      }
+    }
+  },
   "contactBody": {
     "telephone": "Telephone",
     "hours": "Hours",
