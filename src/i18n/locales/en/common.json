@@ -7,7 +7,7 @@
   },
   "nav": {
     "work": "Work",
-    "studio": "Studio",
+    "aboutUs": "About Us",
     "services": "Services",
     "process": "Process",
     "journal": "Journal",
@@ -15,7 +15,7 @@
     "close": "Close",
     "home": "Home",
     "portfolio": "Work",
-    "about": "Studio",
+    "about": "About Us",
     "contact": "Inquire"
   },
   "actions": {
@@ -39,7 +39,7 @@
     "emailAtelier": "atelier@florendesign.com",
     "emailPress": "press@florendesign.com",
     "selectedWork": "Selected Work",
-    "theStudio": "The Studio",
+    "aboutUs": "About Us",
     "services": "Services",
     "process": "Process",
     "instagram": "Instagram",

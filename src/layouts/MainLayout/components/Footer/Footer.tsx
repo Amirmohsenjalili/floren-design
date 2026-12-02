@@ -142,8 +142,7 @@ export function Footer() {
         sx={{
           position: 'absolute',
           inset: 0,
-          background:
-            'linear-gradient(180deg, rgba(30,36,25,0.15) 0%, rgba(30,36,25,0.55) 100%)',
+          background: 'linear-gradient(180deg, rgba(30,36,25,0.15) 0%, rgba(30,36,25,0.55) 100%)',
         }}
       />
 
