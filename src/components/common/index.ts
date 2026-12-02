@@ -10,5 +10,7 @@ export { InquireLink } from './InquireLink';
 export { Section } from './Section';
 export type { SectionProps } from './Section';
 export { SectionHeading } from './SectionHeading';
+export { PageHeader } from './PageHeader';
+export type { PageHeaderProps } from './PageHeader';
 export { Divider } from './Divider';
 export { ImageFrame } from './ImageFrame';

@@ -71,6 +71,56 @@
     "notFoundHint": "The page you are looking for does not exist.",
     "backHome": "Back to home"
   },
+  "pageHeader": {
+    "portfolio": {
+      "label": "Portfolio",
+      "index": "Nº 01 — 12   /   2019 — 2025",
+      "title": "The work,\nroom by room.",
+      "intro": "Twelve commissions between 2019 and 2025. Filter by occasion, or open a project to see it from the brief to the last candle."
+    },
+    "portfolioDetail": {
+      "label": "Project",
+      "index": "Selected work",
+      "title": "Project\ndetail.",
+      "intro": "Visual project detail will follow the finalized Pencil design."
+    },
+    "services": {
+      "label": "Services",
+      "index": "Six disciplines   /   One atelier",
+      "title": "What we make,\nand what it includes.",
+      "intro": "Each service below says what is included and how long it takes. Every project is quoted as a fixed price after the first venue visit."
+    },
+    "about": {
+      "label": "About the studio",
+      "index": "Est. 2014   /   Tehran — Milan",
+      "title": "A small studio,\na clear process.",
+      "intro": "Six people in Tehran, a studio in Milan, and twelve commissions a year."
+    },
+    "contact": {
+      "label": "Inquiry",
+      "index": "Replies within three working days",
+      "title": "Begin a\nconversation.",
+      "intro": "Tell us the date, the venue and roughly how many guests. Niloofar reads every message and replies within three working days."
+    },
+    "process": {
+      "label": "Process",
+      "index": "Four steps   /   One commission",
+      "title": "How a commission\nunfolds.",
+      "intro": "From the first conversation to the morning after — the same sequence for every project."
+    },
+    "journal": {
+      "label": "Journal",
+      "index": "Notes from the atelier",
+      "title": "Notes from\nthe work.",
+      "intro": "Short pieces on rooms, seasons and the making of an installation."
+    },
+    "home": {
+      "label": "Home",
+      "index": "Tehran — Milan",
+      "title": "Floren\nDesign.",
+      "intro": "Visual home will follow the finalized Pencil design."
+    }
+  },
   "seo": {
     "home": {
       "title": "Floren Design — Premium Floral Event Design",
