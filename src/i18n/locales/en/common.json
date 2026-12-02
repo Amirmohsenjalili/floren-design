@@ -121,6 +121,32 @@
       "intro": "Visual home will follow the finalized Pencil design."
     }
   },
+  "commissionCta": {
+    "portfolio": {
+      "eyebrow": "Commissions — 2026",
+      "headline": "Every commission begins with a conversation — and a fixed price.",
+      "linkLabel": "Begin an inquiry",
+      "note": "Twelve commissions a year; summer Saturdays go first."
+    },
+    "portfolioDetail": {
+      "eyebrow": "This commission",
+      "headline": "A project like this begins with one conversation — and a fixed price.",
+      "linkLabel": "Begin an inquiry",
+      "note": "Ask for the next available Saturday."
+    },
+    "services": {
+      "eyebrow": "Ready to begin",
+      "headline": "Choose a service, then tell us the date and the room.",
+      "linkLabel": "Begin an inquiry",
+      "note": "Quoted as a fixed price after the first visit."
+    },
+    "about": {
+      "eyebrow": "Work with the studio",
+      "headline": "Twelve commissions a year. Ask for the next open Saturday.",
+      "linkLabel": "Begin an inquiry",
+      "note": "Replies within three working days."
+    }
+  },
   "seo": {
     "home": {
       "title": "Floren Design — Premium Floral Event Design",

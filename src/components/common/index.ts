@@ -12,5 +12,7 @@ export type { SectionProps } from './Section';
 export { SectionHeading } from './SectionHeading';
 export { PageHeader } from './PageHeader';
 export type { PageHeaderProps } from './PageHeader';
+export { CommissionCta } from './CommissionCta';
+export type { CommissionCtaProps } from './CommissionCta';
 export { Divider } from './Divider';
 export { ImageFrame } from './ImageFrame';

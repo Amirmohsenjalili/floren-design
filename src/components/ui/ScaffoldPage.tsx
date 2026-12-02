@@ -1,6 +1,6 @@
 import { Box, Typography } from '@mui/material';
 import { useTranslation } from 'react-i18next';
-import { Container, PageHeader, PageWrapper } from '@/components/common';
+import { CommissionCta, Container, PageHeader, PageWrapper } from '@/components/common';
 
 type SeoKey =
   | 'home'
@@ -25,6 +25,14 @@ type ScaffoldKey =
   | 'notFound';
 
 type PageHeaderKey = Exclude<ScaffoldKey, 'notFound'>;
+type CommissionCtaKey = 'portfolio' | 'portfolioDetail' | 'services' | 'about';
+
+const COMMISSION_CTA_KEYS = new Set<CommissionCtaKey>([
+  'portfolio',
+  'portfolioDetail',
+  'services',
+  'about',
+]);
 
 interface ScaffoldPageProps {
   scaffoldKey: ScaffoldKey;
@@ -33,13 +41,16 @@ interface ScaffoldPageProps {
 }
 
 /**
- * Temporary route placeholder. Uses the shared PageHeader; body content is still scaffolding.
+ * Temporary route placeholder. Uses shared PageHeader + CommissionCta; body is still scaffolding.
  */
 export function ScaffoldPage({ scaffoldKey, seoKey, detail }: ScaffoldPageProps) {
   const { t } = useTranslation();
   const title = t(`seo.${seoKey}.title`);
   const description = t(`seo.${seoKey}.description`);
   const headerKey = (scaffoldKey === 'notFound' ? 'home' : scaffoldKey) as PageHeaderKey;
+  const ctaKey = COMMISSION_CTA_KEYS.has(scaffoldKey as CommissionCtaKey)
+    ? (scaffoldKey as CommissionCtaKey)
+    : null;
 
   return (
     <PageWrapper title={title} description={description} ariaLabel={t(`scaffold.${scaffoldKey}`)}>
@@ -68,6 +79,15 @@ export function ScaffoldPage({ scaffoldKey, seoKey, detail }: ScaffoldPageProps)
           ) : null}
         </Container>
       </Box>
+
+      {ctaKey ? (
+        <CommissionCta
+          eyebrow={t(`commissionCta.${ctaKey}.eyebrow`)}
+          headline={t(`commissionCta.${ctaKey}.headline`)}
+          linkLabel={t(`commissionCta.${ctaKey}.linkLabel`)}
+          note={t(`commissionCta.${ctaKey}.note`)}
+        />
+      ) : null}
     </PageWrapper>
   );
 }
