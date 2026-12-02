@@ -7,7 +7,7 @@
   },
   "nav": {
     "work": "نمونه‌کارها",
-    "studio": "استودیو",
+    "studio": "درباره ما",
     "services": "خدمات",
     "process": "فرآیند",
     "journal": "یادداشت",
@@ -15,7 +15,7 @@
     "close": "بستن",
     "home": "خانه",
     "portfolio": "نمونه‌کارها",
-    "about": "استودیو",
+    "about": "درباره ما",
     "contact": "درخواست مشاوره"
   },
   "actions": {
@@ -39,7 +39,7 @@
     "emailAtelier": "atelier@florendesign.com",
     "emailPress": "press@florendesign.com",
     "selectedWork": "نمونه‌کارها",
-    "theStudio": "استودیو",
+    "theStudio": "درباره ما",
     "services": "خدمات",
     "process": "فرآیند",
     "instagram": "اینستاگرام",
