@@ -165,6 +165,55 @@
     "signoff": "With care, always.",
     "imageAlt": "Atelier floral arrangement"
   },
+  "home": {
+    "hero": {
+      "eyebrow": "Tehran & Milan · Floral design studio",
+      "title": "Flowers,\ndesigned for\nyour room.",
+      "body": "Flowers for weddings, ceremonies and celebrations — from one bouquet to a full ceremony arch. Every commission starts with a visit to your venue.",
+      "cta": "See recent work",
+      "meta": "Tehran & Milan · We travel for installations",
+      "season": "Now booking 2026 · By appointment",
+      "captionIndex": "Nº 07 — Installation",
+      "captionTitle": "Palazzo Aurelia, Rome",
+      "imageAlt": "Floral installation at Palazzo Aurelia, Rome",
+      "detailAlt": "Close-up floral arrangement detail"
+    },
+    "banner": {
+      "weddings": "WEDDINGS",
+      "ceremonies": "CEREMONIES",
+      "celebrations": "CELEBRATIONS",
+      "eventsStyling": "EVENT STYLING",
+      "instalations": "INSTALLATIONS"
+    },
+    "selectedWork": {
+      "label": "SELECTED WORK",
+      "index": "Nº 01 — 04   /   2019 — 2025",
+      "title": "Selected\nwork.",
+      "intro": "Our selected work by our costumers.",
+      "items": {
+        "01": {
+          "index": "Nº 01",
+          "title": "Villa Aurelia",
+          "description": "WEDDING — ROME, ITALY — 2024"
+        },
+        "02": {
+          "index": "Nº 02",
+          "title": "The Olive Room",
+          "description": "PRIVATE CELEBRATION — TUSCANY — 2024."
+        },
+        "03": {
+          "index": "Nº 03",
+          "title": "Ceremony of Light",
+          "description": "An aisle of low floral beds at ankle height, so the hall's arches stayed visible. Delphinium, white ranunculus and olive, built in two days on site."
+        },
+        "04": {
+          "index": "Nº 04",
+          "title": "Stillness, in White",
+          "description": "White ranunculus, pale blue delphinium and silver olive on stone plinths, placed so the family could stand among the flowers, not behind them.."
+        }
+      }
+    }
+  },
   "about": {
     "atelierImageAlt": "Floren atelier interior",
     "story": {
