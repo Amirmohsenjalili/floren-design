@@ -165,6 +165,27 @@
     "signoff": "With care, always.",
     "imageAlt": "Atelier floral arrangement"
   },
+  "home": {
+    "hero": {
+      "eyebrow": "Tehran & Milan · Floral design studio",
+      "title": "Flowers,\ndesigned for\nyour room.",
+      "body": "Flowers for weddings, ceremonies and celebrations — from one bouquet to a full ceremony arch. Every commission starts with a visit to your venue.",
+      "cta": "See recent work",
+      "meta": "Tehran & Milan · We travel for installations",
+      "season": "Now booking 2026 · By appointment",
+      "captionIndex": "Nº 07 — Installation",
+      "captionTitle": "Palazzo Aurelia, Rome",
+      "imageAlt": "Floral installation at Palazzo Aurelia, Rome",
+      "detailAlt": "Close-up floral arrangement detail"
+    },
+    "banner": {
+      "weddings": "WEDDINGS",
+      "ceremonies": "CEREMONIES",
+      "celebrations": "CELEBRATIONS",
+      "eventsStyling": "EVENT STYLING",
+      "instalations": "INSTALLATIONS"
+    }
+  },
   "about": {
     "atelierImageAlt": "Floren atelier interior",
     "story": {
