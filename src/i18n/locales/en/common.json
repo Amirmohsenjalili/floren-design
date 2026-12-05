@@ -165,6 +165,71 @@
     "signoff": "With care, always.",
     "imageAlt": "Atelier floral arrangement"
   },
+  "about": {
+    "atelierImageAlt": "Floren atelier interior",
+    "story": {
+      "label": "Our story",
+      "lead": "We began with one table, in one room, and a rule we still keep: design the flowers for the room you are standing in.",
+      "body1": "Niloofar Farahani founded Floren in 2014 after ten years designing gardens and interiors with architects. The studio grew slowly: six people, no subcontractors, and a calendar kept deliberately small.",
+      "body2": "We travel for about half our commissions — Rome, Milan, Isfahan, Tehran. Every arrangement is still drawn on paper first, cut and conditioned in the atelier, and checked in the venue's own light the day before.",
+      "signature": "Niloofar Farahani",
+      "role": "Founder & creative director",
+      "caption": "The atelier — Fereshteh, Tehran",
+      "imageAlt": "Portrait of Floren founder in the atelier"
+    },
+    "philosophy": {
+      "label": "Philosophy",
+      "title": "Three convictions.",
+      "note": "Twelve commissions a year, so each one gets the week it needs.",
+      "convictions": {
+        "01": {
+          "index": "01",
+          "title": "Restraint",
+          "body": "One or two flower varieties, not ten. It costs less, photographs better, and looks like it belongs."
+        },
+        "02": {
+          "index": "02",
+          "title": "Structure",
+          "body": "We build from the floor and the ceiling, never from the vase. That is why the arch holds and the tables stay low."
+        },
+        "03": {
+          "index": "03",
+          "title": "Season",
+          "body": "If it isn't in season, we don't use it. You will get a list of what is, for the week you book."
+        }
+      }
+    },
+    "milestones": {
+      "label": "Selected milestones",
+      "items": {
+        "0": {
+          "year": "2014",
+          "text": "The studio is founded in a single room in Tehran."
+        },
+        "1": {
+          "year": "2017",
+          "text": "First European commission — a private garden in Milan."
+        },
+        "2": {
+          "year": "2021",
+          "text": "The Fereshteh atelier opens, with a room built only for drawing."
+        },
+        "3": {
+          "year": "2024",
+          "text": "Villa Aurelia, Rome — the studio's largest installation to date."
+        }
+      }
+    },
+    "press": {
+      "label": "As seen in",
+      "outlets": {
+        "vogue": "Vogue",
+        "ad": "AD",
+        "harpers": "Harper's Bazaar",
+        "elle": "Elle Decor"
+      }
+    }
+  },
   "commissionCta": {
     "portfolio": {
       "eyebrow": "Commissions — 2026",
