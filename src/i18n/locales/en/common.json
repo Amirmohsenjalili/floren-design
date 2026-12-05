@@ -184,6 +184,12 @@
       "celebrations": "CELEBRATIONS",
       "eventsStyling": "EVENT STYLING",
       "instalations": "INSTALLATIONS"
+    },
+    "selectedWork": {
+      "label": "SELECTED WORK",
+      "index": "Nº 01 — 04   /   2019 — 2025",
+      "title": "Selected\nwork.",
+      "intro": "Our selected work by our costumers."
     }
   },
   "about": {

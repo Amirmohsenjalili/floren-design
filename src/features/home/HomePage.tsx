@@ -2,6 +2,7 @@ import { useTranslation } from 'react-i18next';
 import { PageWrapper } from '@/components/common';
 import { Hero } from './Hero';
 import { Banner } from './Banner';
+import { SelectedWork } from './SelectedWork';
 
 /** Home page — Pencil Home sections. */
 export function HomePage() {
@@ -15,6 +16,7 @@ export function HomePage() {
     >
       <Hero />
       <Banner />
+      <SelectedWork />
     </PageWrapper>
   );
 }
