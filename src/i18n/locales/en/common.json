@@ -189,7 +189,29 @@
       "label": "SELECTED WORK",
       "index": "Nº 01 — 04   /   2019 — 2025",
       "title": "Selected\nwork.",
-      "intro": "Our selected work by our costumers."
+      "intro": "Our selected work by our costumers.",
+      "items": {
+        "01": {
+          "index": "Nº 01",
+          "title": "Villa Aurelia",
+          "description": "WEDDING — ROME, ITALY — 2024"
+        },
+        "02": {
+          "index": "Nº 02",
+          "title": "The Olive Room",
+          "description": "PRIVATE CELEBRATION — TUSCANY — 2024."
+        },
+        "03": {
+          "index": "Nº 03",
+          "title": "Ceremony of Light",
+          "description": "An aisle of low floral beds at ankle height, so the hall's arches stayed visible. Delphinium, white ranunculus and olive, built in two days on site."
+        },
+        "04": {
+          "index": "Nº 04",
+          "title": "Stillness, in White",
+          "description": "White ranunculus, pale blue delphinium and silver olive on stone plinths, placed so the family could stand among the flowers, not behind them.."
+        }
+      }
     }
   },
   "about": {

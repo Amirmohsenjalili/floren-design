@@ -1,7 +1,7 @@
 import { Column } from '@/components/common/Column';
 import { Grid } from '@/components/common/Grid';
 import { useLanguage } from '@/hooks';
-import { Box, Container, Typography } from '@mui/material';
+import { Box, Container, Stack, Typography } from '@mui/material';
 import { useTranslation } from 'react-i18next';
 
 export function SelectedWork() {
@@ -98,23 +98,50 @@ export function SelectedWork() {
             />
           </Column>
           <Column size={{ md: 4 }}>
+            <Stack spacing={2} sx={{ justifyContent: 'space-between', height: '80%' }}>
+              <Typography variant="caption" color="secondary">
+                {t('home.selectedWork.items.01.index')}
+              </Typography>
+              <Stack spacing={2}>
+                <Typography variant="h2">{t('home.selectedWork.items.01.title')}</Typography>
+                <Typography variant="body1">
+                  {t('home.selectedWork.items.01.description')}
+                </Typography>
+              </Stack>
+            </Stack>
+          </Column>
+          <Column size={{ md: 3 }}>
+            <Stack spacing={2} sx={{ justifyContent: 'space-between', height: '90%' }}>
+              <Typography variant="caption" color="secondary">
+                {t('home.selectedWork.items.02.index')}
+              </Typography>
+              <Stack spacing={2}>
+                <Typography variant="h2">{t('home.selectedWork.items.02.title')}</Typography>
+                <Typography variant="body1">
+                  {t('home.selectedWork.items.02.description')}
+                </Typography>
+              </Stack>
+            </Stack>
+          </Column>
+          <Column size={{ md: 3 }}>
             <Box
               component="img"
-              src="/selected-2.png"
+              src="/selected-3.png"
               alt={t('home.hero.imageAlt')}
               fetchPriority="high"
               sx={{
                 display: 'block',
                 width: '100%',
-                height: '100%',
+                height: '90%',
                 objectFit: 'cover',
               }}
             />
           </Column>
-          <Column size={{ md: 4 }}>
+
+          <Column size={{ md: 3 }}>
             <Box
               component="img"
-              src="/selected-3.png"
+              src="/selected-2.png"
               alt={t('home.hero.imageAlt')}
               fetchPriority="high"
               sx={{
@@ -125,7 +152,33 @@ export function SelectedWork() {
               }}
             />
           </Column>
-          <Column size={{ md: 8 }}>
+          <Column size={{ md: 3 }}>
+            <Stack spacing={2} sx={{ justifyContent: 'space-between', height: '80%' }}>
+              <Typography variant="caption" color="secondary">
+                {t('home.selectedWork.items.03.index')}
+              </Typography>
+              <Stack spacing={2}>
+                <Typography variant="h2">{t('home.selectedWork.items.03.title')}</Typography>
+                <Typography variant="body1">
+                  {t('home.selectedWork.items.03.description')}
+                </Typography>
+              </Stack>
+            </Stack>
+          </Column>
+          <Column size={{ md: 6 }}>
+            <Stack spacing={2} sx={{ justifyContent: 'space-between', height: '70%' }}>
+              <Typography variant="caption" color="secondary">
+                {t('home.selectedWork.items.04.index')}
+              </Typography>
+              <Stack spacing={2}>
+                <Typography variant="h2">{t('home.selectedWork.items.04.title')}</Typography>
+                <Typography variant="body1">
+                  {t('home.selectedWork.items.04.description')}
+                </Typography>
+              </Stack>
+            </Stack>
+          </Column>
+          <Column size={{ md: 6 }}>
             <Box
               component="img"
               src="/selected-4.png"
@@ -134,7 +187,7 @@ export function SelectedWork() {
               sx={{
                 display: 'block',
                 width: '100%',
-                height: '60%',
+                height: '70%',
                 objectFit: 'cover',
               }}
             />
