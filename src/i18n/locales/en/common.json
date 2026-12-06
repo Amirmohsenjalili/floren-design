@@ -190,6 +190,7 @@
       "index": "Nº 01 — 04   /   2019 — 2025",
       "title": "Selected\nwork.",
       "intro": "Our selected work by our costumers.",
+      "viewAll": "ALL PROJECTS — 2019 / 2025",
       "items": {
         "01": {
           "index": "Nº 01",
@@ -212,6 +213,20 @@
           "description": "White ranunculus, pale blue delphinium and silver olive on stone plinths, placed so the family could stand among the flowers, not behind them.."
         }
       }
+    },
+    "noteWork": {
+      "label": "A NOTE ON THE WORK",
+      "title": "The flowers last three days. The room is remembered for years.",
+      "description": "Every installation is built on site by the team that designed it."
+    },
+    "aboutUs": {
+      "num": "02",
+      "label": "ABOUT US",
+      "title": "We design from the room outward: the doorway guests walk through, the light at four in the afternoon, the table where the evening actually happens.",
+      "body": "Floren was founded in Tehran in 2014 by Niloofar Farahani, after ten years designing gardens and interiors with architects. We are six people, and we take on twelve commissions a year — a calendar we keep small on purpose.",
+      "description": "We buy from four growers we know by name, and we cut and condition every stem ourselves. Nothing is subcontracted, which is why we can tell you exactly what will be on your table three months from now.",
+      "founder": "Amirmohsen Jalili",
+      "role": "FOUNDER & CREATIVE DIRECTOR"
     }
   },
   "about": {

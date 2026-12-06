@@ -19,13 +19,43 @@ export function Banner() {
       direction="row"
       spacing={2}
     >
-      <Typography component="p">{t('home.banner.weddings')}</Typography>
-      <Typography component="p">.</Typography>
-      <Typography component="p">{t('home.banner.ceremonies')}</Typography>
-      <Typography component="p">.</Typography>
-      <Typography component="p">{t('home.banner.celebrations')}</Typography>
-      <Typography component="p">.</Typography>
-      <Typography component="p">{t('home.banner.eventsStyling')}</Typography>
+      <Typography
+        sx={{ fontSize: isDesktop ? '1rem' : '0.5rem' }}
+        component={isDesktop ? 'p' : 'span'}
+      >
+        {t('home.banner.weddings')}
+      </Typography>
+      <Typography component={isDesktop ? 'p' : 'span'}>.</Typography>
+      <Typography
+        sx={{ fontSize: isDesktop ? '1rem' : '0.5rem' }}
+        component={isDesktop ? 'p' : 'span'}
+      >
+        {t('home.banner.ceremonies')}
+      </Typography>
+      <Typography
+        sx={{ fontSize: isDesktop ? '1rem' : '0.5rem' }}
+        component={isDesktop ? 'p' : 'span'}
+      >
+        .
+      </Typography>
+      <Typography
+        sx={{ fontSize: isDesktop ? '1rem' : '0.5rem' }}
+        component={isDesktop ? 'p' : 'span'}
+      >
+        {t('home.banner.celebrations')}
+      </Typography>
+      <Typography
+        sx={{ fontSize: isDesktop ? '1rem' : '0.5rem' }}
+        component={isDesktop ? 'p' : 'span'}
+      >
+        .
+      </Typography>
+      <Typography
+        sx={{ fontSize: isDesktop ? '1rem' : '0.5rem' }}
+        component={isDesktop ? 'p' : 'span'}
+      >
+        {t('home.banner.eventsStyling')}
+      </Typography>
     </Stack>
   );
 }
