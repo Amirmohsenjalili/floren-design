@@ -5,7 +5,7 @@ import { Box, Container, Stack, Typography } from '@mui/material';
 import { Link as RouterLink } from 'react-router-dom';
 
 import { useTranslation } from 'react-i18next';
-import { ArrowRight } from 'lucide-react';
+import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { ROUTES } from '@/constants/routes';
 
 export function SelectedWork() {
@@ -240,7 +240,11 @@ export function SelectedWork() {
           >
             {t('home.selectedWork.viewAll')}
           </Typography>
-          <ArrowRight size={16} strokeWidth={1.5} aria-hidden />
+          {isFa ? (
+            <ArrowLeft size={16} strokeWidth={1.5} aria-hidden />
+          ) : (
+            <ArrowRight size={16} strokeWidth={1.5} aria-hidden />
+          )}
         </Box>
       </Container>
     </Box>

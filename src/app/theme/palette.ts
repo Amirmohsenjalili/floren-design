@@ -13,6 +13,7 @@ export const lightPalette: PaletteOptions = {
     main: brandColors.peach,
     dark: '#A9764F',
     light: brandColors.blush,
+    lightBg: brandColors.blushBg,
     contrastText: brandColors.oliveDeep,
   },
   background: {
