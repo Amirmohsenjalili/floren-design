@@ -126,14 +126,14 @@ export function Process({ isDesktop }: { isDesktop: boolean }) {
               </Stack>
             </Column>
           </Grid>
-          <Grid spacing={2}>
-            <Column size={{ xs: 12, sm: 8 }}>
-              <Typography variant="caption">{t('home.process.summary')}</Typography>
-            </Column>
-            <Column size={{ xs: 12, sm: 4 }}>
-              <Typography variant="caption">{t('home.process.finalSummery')}</Typography>
-            </Column>
-          </Grid>
+          <Stack
+            spacing={2}
+            direction={isDesktop ? 'row' : 'column'}
+            sx={{ justifyContent: 'space-between' }}
+          >
+            <Typography variant="caption">{t('home.process.summary')}</Typography>
+            <Typography variant="caption">{t('home.process.finalSummery')}</Typography>
+          </Stack>
         </Stack>
       </Container>
     </Box>

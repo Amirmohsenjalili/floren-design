@@ -291,6 +291,13 @@
           "description": "We return the next morning to clear everything, and send the photographs two weeks later."
         }
       }
+    },
+    "inquiry": {
+      "label": "INQUIRY",
+      "num": "05",
+      "title": "Tell us about your day and your venue.",
+      "description": "Send the date, the venue and the number of guests. Niloofar replies within three working days with a budget range, before any meeting.",
+      "summery": "WE REPLY TO EVERY INQUIRY WITHIN THREE WORKING DAYS"
     }
   },
   "about": {

@@ -8,6 +8,7 @@ import { useMediaQuery, useTheme } from '@mui/material';
 import { AboutUs } from './AboutUs';
 import { Services } from './Services';
 import { Process } from './Process';
+import { Inquiry } from './Inquiry';
 
 /** Home page — Pencil Home sections. */
 export function HomePage() {
@@ -28,6 +29,7 @@ export function HomePage() {
       <AboutUs isDesktop={isDesktop} />
       <Services isDesktop={isDesktop} />
       <Process isDesktop={isDesktop} />
+      <Inquiry isDesktop={isDesktop} />
     </PageWrapper>
   );
 }
