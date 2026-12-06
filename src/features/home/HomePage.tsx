@@ -6,6 +6,7 @@ import { SelectedWork } from './SelectedWork';
 import { NoteWork } from './NoteWork';
 import { useMediaQuery, useTheme } from '@mui/material';
 import { AboutUs } from './AboutUs';
+import { Services } from './Services';
 
 /** Home page — Pencil Home sections. */
 export function HomePage() {
@@ -25,6 +26,7 @@ export function HomePage() {
       <SelectedWork />
       {isDesktop && <NoteWork />}
       <AboutUs isDesktop={isDesktop} />
+      <Services isDesktop={isDesktop} />
     </PageWrapper>
   );
 }
