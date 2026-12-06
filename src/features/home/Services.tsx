@@ -33,10 +33,13 @@ export function Services({ isDesktop }: { isDesktop: boolean }) {
             sx={{
               mt: 10,
               width: '100%',
-              maxHeight: '100&',
+              minHeight: '530px',
               objectFit: 'cover',
             }}
           />
+          <Typography variant="caption" color="textDisabled">
+            {t('home.services.imgDec')}
+          </Typography>
         </Column>
         <Column size={{ sx: 12, md: 7 }}>
           <Stack spacing={isDesktop ? 0 : 2} sx={{ px: isDesktop ? 8 : 2, py: isDesktop ? 4 : 2 }}>
