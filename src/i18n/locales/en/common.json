@@ -261,6 +261,36 @@
           "description": "Sculptural balloon pieces on a hidden frame, matte finish, matched to your palette. For launches, birthdays and brand events."
         }
       }
+    },
+    "process": {
+      "num": "04",
+      "label": "OUR PROCESS",
+      "title": "How it works,\n in four steps.",
+      "description": "Most commissions take four to six weeks from first call to installation. Peak dates are usually taken six to nine months ahead.",
+      "summary": "COMMISSIONS TYPICALLY BEGIN SIX TO TWELVE MONTHS IN ADVANCE",
+      "finalSummery": "Twelve commissions a year — that is the whole calendar.",
+      "items": {
+        "01": {
+          "index": "I",
+          "title": "Conversation",
+          "description": "A 40-minute call or a studio visit. Bring the date, the venue and an approximate guest count."
+        },
+        "02": {
+          "index": "II",
+          "title": "Composition",
+          "description": "Within a week you get a drawn concept, a fixed price and a stem count. Two rounds of changes are included."
+        },
+        "03": {
+          "index": "III",
+          "title": "Installation",
+          "description": "We build on site the day before, in the room's own light, and check every table before guests arrive."
+        },
+        "04": {
+          "index": "IV",
+          "title": "After",
+          "description": "We return the next morning to clear everything, and send the photographs two weeks later."
+        }
+      }
     }
   },
   "about": {

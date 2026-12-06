@@ -1,12 +1,15 @@
 import { Column } from '@/components/common/Column';
 import { Grid } from '@/components/common/Grid';
+import { useLanguage } from '@/hooks';
 import { Box, Container, IconButton, Stack, Typography, useTheme } from '@mui/material';
-import { ArrowUpRightIcon } from 'lucide-react';
+import { ArrowUpLeft, ArrowUpRightIcon } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 
 export function Services({ isDesktop }: { isDesktop: boolean }) {
   const { t } = useTranslation();
   const theme = useTheme();
+  const { language } = useLanguage();
+  const isFa = language === 'fa';
   return (
     <Container>
       <Grid>
@@ -33,10 +36,13 @@ export function Services({ isDesktop }: { isDesktop: boolean }) {
             sx={{
               mt: 10,
               width: '100%',
-              maxHeight: '100&',
+              minHeight: '530px',
               objectFit: 'cover',
             }}
           />
+          <Typography variant="caption" color="textDisabled">
+            {t('home.services.imgDec')}
+          </Typography>
         </Column>
         <Column size={{ sx: 12, md: 7 }}>
           <Stack spacing={isDesktop ? 0 : 2} sx={{ px: isDesktop ? 8 : 2, py: isDesktop ? 4 : 2 }}>
@@ -61,7 +67,11 @@ export function Services({ isDesktop }: { isDesktop: boolean }) {
                     {t('home.services.items.01.title')}
                   </Typography>
                   <IconButton>
-                    <ArrowUpRightIcon size={16} />
+                    {isFa ? (
+                      <ArrowUpLeft size={16} strokeWidth={1.5} aria-hidden />
+                    ) : (
+                      <ArrowUpRightIcon size={16} />
+                    )}
                   </IconButton>
                 </Stack>
                 <Typography variant="caption" color={theme.palette.primary.dark} sx={{ px: 4 }}>
@@ -90,7 +100,11 @@ export function Services({ isDesktop }: { isDesktop: boolean }) {
                     {t('home.services.items.02.title')}
                   </Typography>
                   <IconButton>
-                    <ArrowUpRightIcon size={16} />
+                    {isFa ? (
+                      <ArrowUpLeft size={16} strokeWidth={1.5} aria-hidden />
+                    ) : (
+                      <ArrowUpRightIcon size={16} />
+                    )}
                   </IconButton>
                 </Stack>
                 <Typography variant="caption" color={theme.palette.primary.dark} sx={{ px: 4 }}>
@@ -119,7 +133,11 @@ export function Services({ isDesktop }: { isDesktop: boolean }) {
                     {t('home.services.items.03.title')}
                   </Typography>
                   <IconButton>
-                    <ArrowUpRightIcon size={16} />
+                    {isFa ? (
+                      <ArrowUpLeft size={16} strokeWidth={1.5} aria-hidden />
+                    ) : (
+                      <ArrowUpRightIcon size={16} />
+                    )}
                   </IconButton>
                 </Stack>
                 <Typography variant="caption" color={theme.palette.primary.dark} sx={{ px: 4 }}>
@@ -148,7 +166,11 @@ export function Services({ isDesktop }: { isDesktop: boolean }) {
                     {t('home.services.items.04.title')}
                   </Typography>
                   <IconButton>
-                    <ArrowUpRightIcon size={16} />
+                    {isFa ? (
+                      <ArrowUpLeft size={16} strokeWidth={1.5} aria-hidden />
+                    ) : (
+                      <ArrowUpRightIcon size={16} />
+                    )}
                   </IconButton>
                 </Stack>
                 <Typography variant="caption" color={theme.palette.primary.dark} sx={{ px: 4 }}>
@@ -177,7 +199,11 @@ export function Services({ isDesktop }: { isDesktop: boolean }) {
                     {t('home.services.items.05.title')}
                   </Typography>
                   <IconButton>
-                    <ArrowUpRightIcon size={16} />
+                    {isFa ? (
+                      <ArrowUpLeft size={16} strokeWidth={1.5} aria-hidden />
+                    ) : (
+                      <ArrowUpRightIcon size={16} />
+                    )}
                   </IconButton>
                 </Stack>
                 <Typography variant="caption" color={theme.palette.primary.dark} sx={{ px: 4 }}>

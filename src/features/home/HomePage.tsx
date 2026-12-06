@@ -7,13 +7,13 @@ import { NoteWork } from './NoteWork';
 import { useMediaQuery, useTheme } from '@mui/material';
 import { AboutUs } from './AboutUs';
 import { Services } from './Services';
+import { Process } from './Process';
 
 /** Home page — Pencil Home sections. */
 export function HomePage() {
   const { t } = useTranslation();
   const theme = useTheme();
   const isDesktop = useMediaQuery(theme.breakpoints.up('md'));
-  console.log('🚀 ~ HomePage ~ isDesktop:', isDesktop);
 
   return (
     <PageWrapper
@@ -27,6 +27,7 @@ export function HomePage() {
       {isDesktop && <NoteWork />}
       <AboutUs isDesktop={isDesktop} />
       <Services isDesktop={isDesktop} />
+      <Process isDesktop={isDesktop} />
     </PageWrapper>
   );
 }
