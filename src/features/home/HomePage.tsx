@@ -12,6 +12,7 @@ export function HomePage() {
   const { t } = useTranslation();
   const theme = useTheme();
   const isDesktop = useMediaQuery(theme.breakpoints.up('md'));
+  console.log('🚀 ~ HomePage ~ isDesktop:', isDesktop);
 
   return (
     <PageWrapper
@@ -23,7 +24,7 @@ export function HomePage() {
       <Banner />
       <SelectedWork />
       {isDesktop && <NoteWork />}
-      <AboutUs />
+      <AboutUs isDesktop={isDesktop} />
     </PageWrapper>
   );
 }
