@@ -190,6 +190,7 @@
       "index": "Nº 01 — 04   /   2019 — 2025",
       "title": "Selected\nwork.",
       "intro": "Our selected work by our costumers.",
+      "viewAll": "ALL PROJECTS — 2019 / 2025",
       "items": {
         "01": {
           "index": "Nº 01",
@@ -210,6 +211,54 @@
           "index": "Nº 04",
           "title": "Stillness, in White",
           "description": "White ranunculus, pale blue delphinium and silver olive on stone plinths, placed so the family could stand among the flowers, not behind them.."
+        }
+      }
+    },
+    "noteWork": {
+      "label": "A NOTE ON THE WORK",
+      "title": "The flowers last three days. The room is remembered for years.",
+      "description": "Every installation is built on site by the team that designed it."
+    },
+    "aboutUs": {
+      "num": "02",
+      "label": "ABOUT US",
+      "title": "We design from the room outward: the doorway guests walk through, the light at four in the afternoon, the table where the evening actually happens.",
+      "body": "Floren was founded in Tehran in 2014 by Niloofar Farahani, after ten years designing gardens and interiors with architects. We are six people, and we take on twelve commissions a year — a calendar we keep small on purpose.",
+      "description": "We buy from four growers we know by name, and we cut and condition every stem ourselves. Nothing is subcontracted, which is why we can tell you exactly what will be on your table three months from now.",
+      "founder": "Amirmohsen Jalili",
+      "role": "FOUNDER & CREATIVE DIRECTOR"
+    },
+    "services": {
+      "num": "03",
+      "label": "SERVICES",
+      "title": "A vocabulary\nof occasions.",
+      "description": "From one bouquet to a full ceremony, everything is drawn in the studio and installed by our own team.",
+      "imgDec": "ATELIER — TEHRAN, 2025",
+      "items": {
+        "01": {
+          "num": "01",
+          "title": "Weddings & Ceremonies",
+          "description": "The arch, the aisle, the bouquets and the head table — designed as one set, so nothing looks borrowed from another wedding."
+        },
+        "02": {
+          "num": "02",
+          "title": "Private Celebrations",
+          "description": "Low flowers and candles for long tables, so people can see each other across them. Dinners from ten to a hundred guests."
+        },
+        "03": {
+          "num": "03",
+          "title": "Memorial Ceremonies",
+          "description": "White, silver and pale blue, arranged low and quiet. We install the evening before and return the next morning."
+        },
+        "04": {
+          "num": "04",
+          "title": "Event Styling",
+          "description": "Linen, tableware, candles and flowers chosen together — one palette from the entrance to the last table."
+        },
+        "05": {
+          "num": "05",
+          "title": "Balloon Installations",
+          "description": "Sculptural balloon pieces on a hidden frame, matte finish, matched to your palette. For launches, birthdays and brand events."
         }
       }
     }
