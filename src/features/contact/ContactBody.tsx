@@ -6,80 +6,8 @@ import { Link as RouterLink } from 'react-router-dom';
 import { Container, Divider, ImageFrame } from '@/components/common';
 import { CONTACT_INFO, FOOTER_FOLLOW, SOCIAL_LINKS } from '@/constants/navigation';
 import { useLanguage } from '@/hooks';
-
-function FieldLabel({ children }: { children: string }) {
-  const { language } = useLanguage();
-  const isFa = language === 'fa';
-
-  return (
-    <Typography
-      component="span"
-      sx={{
-        display: 'block',
-        m: 0,
-        mb: 1.5,
-        fontFamily: 'inherit',
-        fontSize: isFa ? '0.5625rem' : '0.53125rem',
-        letterSpacing: isFa ? 0 : '0.15em',
-        textTransform: isFa ? 'none' : 'uppercase',
-        color: 'text.secondary',
-        lineHeight: 1.4,
-      }}
-    >
-      {children}
-    </Typography>
-  );
-}
-
-function UnderlineField({
-  id,
-  label,
-  placeholder,
-  multiline = false,
-}: {
-  id: string;
-  label: string;
-  placeholder: string;
-  multiline?: boolean;
-}) {
-  const { language } = useLanguage();
-  const isFa = language === 'fa';
-
-  return (
-    <Box component="label" htmlFor={id} sx={{ display: 'block', width: '100%' }}>
-      <FieldLabel>{label}</FieldLabel>
-      <Box
-        component={multiline ? 'textarea' : 'input'}
-        id={id}
-        name={id}
-        placeholder={placeholder}
-        {...(multiline ? { rows: 3 } : {})}
-        sx={{
-          display: 'block',
-          width: '100%',
-          m: 0,
-          p: 0,
-          pb: 1.5,
-          border: 'none',
-          borderBottom: '1px solid',
-          borderColor: 'divider',
-          borderRadius: 0,
-          bgcolor: 'transparent',
-          fontFamily: 'inherit',
-          fontSize: { xs: '0.875rem', md: '0.9375rem' },
-          lineHeight: 1.5,
-          color: 'text.primary',
-          resize: 'none',
-          outline: 'none',
-          textAlign: isFa ? 'right' : 'left',
-          '&:focus': {
-            borderColor: 'text.primary',
-          },
-        }}
-      />
-    </Box>
-  );
-}
+import { FieldLabel } from '@/components/Form/FormLabel';
+import { UnderlineField } from '@/components/Form/UnderlineField';
 
 function DetailBlock({ label, lines }: { label: string; lines: ReactNode[] }) {
   const { language } = useLanguage();
@@ -138,7 +66,7 @@ export function ContactBody() {
         <Stack
           direction={{ xs: 'column', md: 'row' }}
           spacing={{ xs: 7, md: 10 }}
-          alignItems="flex-start"
+          sx={{ alignItems: 'flex-start' }}
         >
           <Stack
             spacing={{ xs: 3.5, md: 4 }}
@@ -184,7 +112,7 @@ export function ContactBody() {
 
             <Stack spacing={1.5}>
               <FieldLabel>{t('footer.follow')}</FieldLabel>
-              <Stack direction="row" spacing={3.75} flexWrap="wrap" useFlexGap>
+              <Stack direction="row" spacing={3.75} sx={{ flexWrap: 'wrap' }} useFlexGap>
                 {FOOTER_FOLLOW.map((item) => {
                   const label = t(item.labelKey);
                   const sx = { ...linkSx, fontSize: { xs: '0.75rem', md: '0.78125rem' } };
@@ -274,11 +202,9 @@ export function ContactBody() {
 
                 <Stack
                   direction="row"
-                  flexWrap="wrap"
                   useFlexGap
                   spacing={{ xs: 2, md: 3 }}
-                  alignItems="center"
-                  sx={{ pt: { xs: 1, md: 2 } }}
+                  sx={{ alignItems: 'center', flexWrap: 'wrap', pt: { xs: 1, md: 2 } }}
                 >
                   <Button
                     type="submit"
