@@ -300,6 +300,60 @@
       "summery": "WE REPLY TO EVERY INQUIRY WITHIN THREE WORKING DAYS"
     }
   },
+  "portfolio": {
+    "gallery": {
+      "label": "Selected commissions",
+      "count": "Showing 09 of 12 commissions",
+      "showMore": "Show more",
+      "items": {
+        "01": {
+          "index": "Nº 01",
+          "title": "Villa Aurelia",
+          "kind": "Wedding — Rome"
+        },
+        "02": {
+          "index": "Nº 02",
+          "title": "The Olive Room",
+          "kind": "Celebration — Tuscany"
+        },
+        "03": {
+          "index": "Nº 03",
+          "title": "Palazzo Nero",
+          "kind": "Wedding — Milan"
+        },
+        "04": {
+          "index": "Nº 04",
+          "title": "Stillness, in White",
+          "kind": "Memorial — Tehran"
+        },
+        "05": {
+          "index": "Nº 05",
+          "title": "The Long Table",
+          "kind": "Styling — Isfahan"
+        },
+        "06": {
+          "index": "Nº 06",
+          "title": "Ceremony of Light",
+          "kind": "Wedding — Isfahan"
+        },
+        "07": {
+          "index": "Nº 07",
+          "title": "Casa Livia",
+          "kind": "Celebration — Lake Como"
+        },
+        "08": {
+          "index": "Nº 08",
+          "title": "A Garden Indoors",
+          "kind": "Styling — Tehran"
+        },
+        "09": {
+          "index": "Nº 09",
+          "title": "Nine Branches",
+          "kind": "Memorial — Milan"
+        }
+      }
+    }
+  },
   "about": {
     "atelierImageAlt": "Floren atelier interior",
     "story": {
