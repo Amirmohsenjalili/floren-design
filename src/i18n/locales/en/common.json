@@ -300,6 +300,97 @@
       "summery": "WE REPLY TO EVERY INQUIRY WITHIN THREE WORKING DAYS"
     }
   },
+  "services": {
+    "includesLabel": "Includes",
+    "items": {
+      "01": {
+        "index": "01",
+        "title": "Weddings & Ceremonies",
+        "body": "The arch, the aisle, the bouquets and the head table — designed as one set, so nothing looks borrowed from another wedding.",
+        "includes": {
+          "0": "Ceremony structure",
+          "1": "Aisle design",
+          "2": "Bridal party flowers"
+        }
+      },
+      "02": {
+        "index": "02",
+        "title": "Private Celebrations",
+        "body": "Low flowers and candles for long tables, so people can see each other across them. Dinners from ten to a hundred guests.",
+        "includes": {
+          "0": "Table design",
+          "1": "Room dressing",
+          "2": "Candlelight"
+        }
+      },
+      "03": {
+        "index": "03",
+        "title": "Memorial Ceremonies",
+        "body": "White, silver and pale blue, arranged low and quiet. We install the evening before and return the next morning.",
+        "includes": {
+          "0": "Ceremony flowers",
+          "1": "Memory table",
+          "2": "Wreaths"
+        }
+      },
+      "04": {
+        "index": "04",
+        "title": "Event Styling",
+        "body": "Linen, tableware, candles and flowers chosen together — one palette from the entrance to the last table.",
+        "includes": {
+          "0": "Tableware curation",
+          "1": "Linen & lighting",
+          "2": "Spatial planning"
+        }
+      },
+      "05": {
+        "index": "05",
+        "title": "Balloon Installations",
+        "body": "Sculptural balloon pieces on a hidden frame, matte finish, matched to your palette. For launches, birthdays and brand events.",
+        "includes": {
+          "0": "Sculptural arches",
+          "1": "Colour matching",
+          "2": "Ceiling work"
+        }
+      },
+      "06": {
+        "index": "06",
+        "title": "Custom Installations",
+        "body": "For hotel lobbies, restaurants and galleries: installations designed to last weeks, with a maintenance visit every ten days.",
+        "includes": {
+          "0": "Site survey",
+          "1": "Commissioned work",
+          "2": "Installation & care"
+        }
+      }
+    },
+    "process": {
+      "label": "How it works",
+      "title": "From first meeting to last light.",
+      "steps": {
+        "I": {
+          "numeral": "I",
+          "title": "Conversation",
+          "body": "A first meeting, in person or over a call."
+        },
+        "II": {
+          "numeral": "II",
+          "title": "Composition",
+          "body": "A drawn concept, palette and full proposal."
+        },
+        "III": {
+          "numeral": "III",
+          "title": "Installation",
+          "body": "Built on site, styled to the last stem."
+        },
+        "IV": {
+          "numeral": "IV",
+          "title": "After",
+          "body": "We return at dawn and leave nothing behind."
+        }
+      }
+    }
+  },
   "portfolio": {
     "gallery": {
       "label": "Selected commissions",
