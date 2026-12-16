@@ -1,17 +1,16 @@
 import { ROUTES } from './routes';
 
 export interface NavItem {
-  key: 'work' | 'aboutUs' | 'services' | 'process' | 'journal';
+  key: 'home' | 'work' | 'aboutUs' | 'services';
   path: string;
 }
 
 /** Primary nav items from Pencil Nav / Desktop EN & FA */
 export const PRIMARY_NAV: NavItem[] = [
+  { key: 'home', path: ROUTES.home },
   { key: 'work', path: ROUTES.portfolio },
   { key: 'aboutUs', path: ROUTES.about },
   { key: 'services', path: ROUTES.services },
-  { key: 'process', path: ROUTES.process },
-  { key: 'journal', path: ROUTES.journal },
 ];
 
 export interface FooterNavItem {
@@ -19,8 +18,6 @@ export interface FooterNavItem {
     | 'footer.selectedWork'
     | 'footer.aboutUs'
     | 'footer.services'
-    | 'footer.process'
-    | 'footer.journal'
     | 'footer.instagram'
     | 'footer.pinterest';
   path?: string;
@@ -31,13 +28,11 @@ export const FOOTER_NAVIGATE: FooterNavItem[] = [
   { labelKey: 'footer.selectedWork', path: ROUTES.portfolio },
   { labelKey: 'footer.aboutUs', path: ROUTES.about },
   { labelKey: 'footer.services', path: ROUTES.services },
-  { labelKey: 'footer.process', path: ROUTES.process },
 ];
 
 export const FOOTER_FOLLOW: FooterNavItem[] = [
   { labelKey: 'footer.instagram', href: 'https://instagram.com' },
   { labelKey: 'footer.pinterest', href: 'https://pinterest.com' },
-  { labelKey: 'footer.journal', path: ROUTES.journal },
 ];
 
 export const FOOTER_FOLLOW_MOBILE: FooterNavItem[] = [

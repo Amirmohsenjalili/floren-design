@@ -12,6 +12,7 @@ import {
   ThemeSwitcher,
 } from '@/components/common';
 import { PRIMARY_NAV } from '@/constants/navigation';
+import { ROUTES } from '@/constants/routes';
 import { layout } from '@/app/theme/layout';
 import { useLanguage } from '@/hooks';
 import { MobileNavigation } from '../MobileNavigation/MobileNavigation';
@@ -82,6 +83,7 @@ export function Header() {
                     key={item.key}
                     component={NavLink}
                     to={item.path}
+                    end={item.path === ROUTES.home}
                     sx={{
                       fontFamily: (theme) => theme.typography.fontFamily,
                       fontSize: isFa ? '0.75rem' : '0.6875rem',

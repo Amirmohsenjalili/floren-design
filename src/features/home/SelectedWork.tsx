@@ -205,7 +205,7 @@ export function SelectedWork() {
         />
         <Box
           component={RouterLink}
-          to={ROUTES.journal}
+          to={ROUTES.portfolio}
           sx={{
             display: 'inline-flex',
             alignItems: 'center',

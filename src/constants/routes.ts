@@ -8,8 +8,6 @@ export const ROUTES = {
   services: '/services',
   about: '/about',
   contact: '/contact',
-  process: '/process',
-  journal: '/journal',
 } as const;
 
 export function portfolioDetailPath(slug: string) {

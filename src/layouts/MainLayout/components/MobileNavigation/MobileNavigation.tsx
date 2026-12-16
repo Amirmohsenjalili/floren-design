@@ -4,6 +4,7 @@ import { NavLink } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { InquireLink, LanguageSwitcher, ThemeSwitcher } from '@/components/common';
 import { PRIMARY_NAV } from '@/constants/navigation';
+import { ROUTES } from '@/constants/routes';
 import { layout } from '@/app/theme/layout';
 import { useLanguage } from '@/hooks';
 
@@ -81,6 +82,7 @@ export function MobileNavigation({ id, open, onClose }: MobileNavigationProps) {
               key={item.key}
               component={NavLink}
               to={item.path}
+              end={item.path === ROUTES.home}
               ref={index === 0 ? firstLinkRef : undefined}
               onClick={onClose}
               sx={{

@@ -9,8 +9,6 @@ type SeoKey =
   | 'services'
   | 'about'
   | 'contact'
-  | 'process'
-  | 'journal'
   | 'notFound';
 
 type ScaffoldKey =
@@ -20,8 +18,6 @@ type ScaffoldKey =
   | 'services'
   | 'about'
   | 'contact'
-  | 'process'
-  | 'journal'
   | 'notFound';
 
 type PageHeaderKey = Exclude<ScaffoldKey, 'notFound'>;
