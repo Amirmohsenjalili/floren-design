@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "floren-design",
+  "compatibility_date": "2026-12-16",
+  // Static SPA — no Worker script, no @cloudflare/vite-plugin needed.
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}

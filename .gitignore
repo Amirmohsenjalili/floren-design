@@ -7,6 +7,11 @@ dist
 dist-ssr
 *.local
 
+# Cloudflare
+.wrangler
+.cloudflare
+.dev.vars
+
 # Editor
 .vscode/*
 !.vscode/extensions.json
