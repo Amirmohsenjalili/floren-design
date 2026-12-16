@@ -1,20 +1,21 @@
+//ُTODO: need implement details project
 import { Box, Typography } from '@mui/material';
 import { useTranslation } from 'react-i18next';
-import { Link as RouterLink } from 'react-router-dom';
+// import { Link as RouterLink } from 'react-router-dom';
 import { Container, ImageFrame } from '@/components/common';
-import { portfolioDetailPath } from '@/constants/routes';
+// import { portfolioDetailPath } from '@/constants/routes';
 import { useLanguage } from '@/hooks';
 
 const PROJECTS = [
-  { id: '01', slug: 'villa-aurelia', image: '/portfolio/01.png', ratio: 392 / 480 },
-  { id: '02', slug: 'the-olive-room', image: '/portfolio/02.png', ratio: 392 / 430 },
-  { id: '03', slug: 'palazzo-nero', image: '/portfolio/03.png', ratio: 392 / 420 },
-  { id: '04', slug: 'stillness-in-white', image: '/portfolio/04.png', ratio: 392 / 400 },
-  { id: '05', slug: 'the-long-table', image: '/portfolio/05.png', ratio: 392 / 520 },
-  { id: '06', slug: 'ceremony-of-light', image: '/portfolio/06.png', ratio: 392 / 480 },
-  { id: '07', slug: 'casa-livia', image: '/portfolio/07.png', ratio: 392 / 460 },
-  { id: '08', slug: 'a-garden-indoors', image: '/portfolio/08.png', ratio: 392 / 420 },
-  { id: '09', slug: 'nine-branches', image: '/portfolio/09.png', ratio: 392 / 480 },
+  { id: '01', slug: 'villa-aurelia', image: '/portfolio/01.png' },
+  { id: '02', slug: 'the-olive-room', image: '/portfolio/02.png' },
+  { id: '03', slug: 'palazzo-nero', image: '/portfolio/03.png' },
+  { id: '04', slug: 'stillness-in-white', image: '/portfolio/04.png' },
+  { id: '05', slug: 'the-long-table', image: '/portfolio/05.png' },
+  { id: '06', slug: 'ceremony-of-light', image: '/portfolio/06.png' },
+  { id: '07', slug: 'casa-livia', image: '/portfolio/07.png' },
+  { id: '08', slug: 'a-garden-indoors', image: '/portfolio/08.png' },
+  { id: '09', slug: 'nine-branches', image: '/portfolio/09.png' },
 ] as const;
 
 /** Pencil Portfolio Gallery — project grid without filter tabs (u68RU / TFACs / O986Bm). */
@@ -50,8 +51,8 @@ export function Gallery() {
           {PROJECTS.map((project) => (
             <Box key={project.id} component="li">
               <Box
-                component={RouterLink}
-                to={portfolioDetailPath(project.slug)}
+                // component={RouterLink}
+                // to={portfolioDetailPath(project.slug)}
                 sx={{
                   display: 'block',
                   textDecoration: 'none',
@@ -71,7 +72,7 @@ export function Gallery() {
                 <ImageFrame
                   src={project.image}
                   alt={t(`portfolio.gallery.items.${project.id}.title`)}
-                  ratio={project.ratio}
+                  // ratio={project.ratio}
                 />
                 <Typography
                   component="p"
@@ -80,7 +81,10 @@ export function Gallery() {
                     mt: { xs: 2, md: 2.25 },
                     mb: 0.75,
                     fontFamily: 'inherit',
-                    fontSize: { xs: isFa ? '0.5625rem' : '0.5rem', md: isFa ? '0.5625rem' : '0.53125rem' },
+                    fontSize: {
+                      xs: isFa ? '0.5625rem' : '0.5rem',
+                      md: isFa ? '0.5625rem' : '0.53125rem',
+                    },
                     letterSpacing: isFa ? 0 : '0.15em',
                     textTransform: isFa ? 'none' : 'uppercase',
                     color: 'secondary.main',
@@ -96,7 +100,10 @@ export function Gallery() {
                     mb: 1,
                     fontFamily: (theme) => theme.typography.h1.fontFamily,
                     fontWeight: isFa ? 400 : 300,
-                    fontSize: { xs: isFa ? '1.25rem' : '1.375rem', md: isFa ? '1.5rem' : '1.5625rem' },
+                    fontSize: {
+                      xs: isFa ? '1.25rem' : '1.375rem',
+                      md: isFa ? '1.5rem' : '1.5625rem',
+                    },
                     letterSpacing: isFa ? 0 : '-0.01em',
                     lineHeight: 1.2,
                     color: 'text.primary',
@@ -109,7 +116,10 @@ export function Gallery() {
                   sx={{
                     m: 0,
                     fontFamily: 'inherit',
-                    fontSize: { xs: isFa ? '0.5625rem' : '0.5rem', md: isFa ? '0.5625rem' : '0.53125rem' },
+                    fontSize: {
+                      xs: isFa ? '0.5625rem' : '0.5rem',
+                      md: isFa ? '0.5625rem' : '0.53125rem',
+                    },
                     letterSpacing: isFa ? 0 : '0.14em',
                     textTransform: isFa ? 'none' : 'uppercase',
                     color: 'text.secondary',

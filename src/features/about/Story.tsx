@@ -33,7 +33,10 @@ export function Story() {
                 m: 0,
                 mb: { xs: 1.75, md: 2.25 },
                 fontFamily: 'inherit',
-                fontSize: { xs: isFa ? '0.5625rem' : '0.5rem', md: isFa ? '0.625rem' : '0.5625rem' },
+                fontSize: {
+                  xs: isFa ? '0.5625rem' : '0.5rem',
+                  md: isFa ? '0.625rem' : '0.5625rem',
+                },
                 letterSpacing: isFa ? 0 : { xs: '0.15em', md: '0.175em' },
                 textTransform: isFa ? 'none' : 'uppercase',
                 color: 'text.secondary',
@@ -74,7 +77,10 @@ export function Story() {
                   m: 0,
                   flex: 1,
                   fontFamily: 'inherit',
-                  fontSize: { xs: isFa ? '0.78125rem' : '0.75rem', md: isFa ? '0.78125rem' : '0.84375rem' },
+                  fontSize: {
+                    xs: isFa ? '0.78125rem' : '0.75rem',
+                    md: isFa ? '0.78125rem' : '0.84375rem',
+                  },
                   lineHeight: { xs: isFa ? 2 : 1.95, md: isFa ? 2.1 : 1.9 },
                   color: 'text.secondary',
                 }}
@@ -86,7 +92,10 @@ export function Story() {
                   m: 0,
                   flex: 1,
                   fontFamily: 'inherit',
-                  fontSize: { xs: isFa ? '0.78125rem' : '0.75rem', md: isFa ? '0.78125rem' : '0.84375rem' },
+                  fontSize: {
+                    xs: isFa ? '0.78125rem' : '0.75rem',
+                    md: isFa ? '0.78125rem' : '0.84375rem',
+                  },
                   lineHeight: { xs: isFa ? 2 : 1.95, md: isFa ? 2.1 : 1.9 },
                   color: 'text.secondary',
                 }}
@@ -114,7 +123,10 @@ export function Story() {
                   m: 0,
                   mt: 1,
                   fontFamily: 'inherit',
-                  fontSize: { xs: isFa ? '0.5625rem' : '0.4375rem', md: isFa ? '0.5625rem' : '0.53125rem' },
+                  fontSize: {
+                    xs: isFa ? '0.5625rem' : '0.4375rem',
+                    md: isFa ? '0.5625rem' : '0.53125rem',
+                  },
                   letterSpacing: isFa ? 0 : { xs: '0.14em', md: '0.16em' },
                   textTransform: isFa ? 'none' : 'uppercase',
                   color: 'text.secondary',
@@ -134,11 +146,7 @@ export function Story() {
               flexShrink: 0,
             }}
           >
-            <ImageFrame
-              src="/about-story.png"
-              alt={t('about.story.imageAlt')}
-              ratio={400 / 540}
-            />
+            <ImageFrame src="/jaliliFamily.png" alt={t('about.story.imageAlt')} ratio={500 / 540} />
             <Typography
               sx={{
                 m: 0,

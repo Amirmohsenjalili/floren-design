@@ -76,7 +76,7 @@
       "label": "Portfolio",
       "index": "Nº 01 — 12   /   2019 — 2025",
       "title": "Our Work,\n Space by Space.",
-      "intro": "Twelve commissions between 2019 and 2025. Filter by occasion, or open a project to see it from the brief to the last candle."
+      "intro": "Filter by occasion, or open a project to see it from the brief to the last candle."
     },
     "portfolioDetail": {
       "label": "Project",
@@ -93,8 +93,8 @@
     "about": {
       "label": "About the studio",
       "index": "Est. 2014   /   Tehran — ",
-      "title": "A small studio,\na clear process.",
-      "intro": "Six people in Tehran, a studio in , and twelve commissions a year."
+      "title": "A Creative Studio.\n A Clear Vision.",
+      "intro": "Five Family Members. One Shared Vision. "
     },
     "contact": {
       "label": "CONTACT US",
@@ -130,18 +130,18 @@
       },
       "calendar": {
         "title": "A limited calendar",
-        "body": "Twelve commissions a year. For summer Saturdays we are usually booked six to nine months ahead."
+        "body": "We take on a limited number of commissions each year, giving every celebration the time and attention it deserves."
       },
       "where": {
         "title": "Where we work",
-        "body": "Tehran and . We travel across Iran and Europe — travel days are included in the quote."
+        "body": "Based in Tehran, we design and create floral experiences across the city and its surrounding areas."
       }
     }
   },
   "contactBody": {
     "telephone": "Telephone",
     "hours": "Hours",
-    "hoursLine1": "Saturday — Thursday, 10:00 — 18:00",
+    "hoursLine1": "All Days, 04:00 — 18:00",
     "hoursLine2": "By appointment only",
     "formLabel": "CONTACT US form",
     "fields": {
@@ -445,33 +445,33 @@
     "atelierImageAlt": "Floren atelier interior",
     "story": {
       "label": "Our story",
-      "lead": "We began with one table, in one room, and a rule we still keep: design the flowers for the room you are standing in.",
-      "body1": "Amirmohsen Farahani founded Floren in 2014 after ten years designing gardens and interiors with architects. The studio grew slowly: six people, no subcontractors, and a calendar kept deliberately small.",
-      "body2": "We travel for about half our commissions — TEHRAN, , Isfahan, Tehran. Every arrangement is still drawn on paper first, cut and conditioned in the atelier, and checked in the venue's own light the day before.",
-      "signature": "Amirmohsen Farahani",
+      "lead": "It began with one table, one room, and a belief we still stand by: every floral design should belong to the space it is created for.",
+      "body1": "Amirmohsen Jalili founded Floren in 2014, following a decade of working with architects on garden and interior design. The studio grew gradually into a team of six, with no outsourcing and an intentionally limited number of commissions.",
+      "body2": "We travel for half of our commissions, working across the Tehran region — from Damavand and Firuzkuh to Lavasan, Karaj, and Shahriar. Every arrangement begins on paper, takes shape in our atelier, and is reviewed a day before the event in the venue’s natural light.",
+      "signature": "Amirmohsen Jalili",
       "role": "Founder & creative director",
-      "caption": "The atelier — Fereshteh, Tehran",
+      "caption": "The atelier — , Tehran",
       "imageAlt": "Portrait of Floren founder in the atelier"
     },
     "philosophy": {
       "label": "Philosophy",
       "title": "Three convictions.",
-      "note": "Twelve commissions a year, so each one gets the week it needs.",
+      "note": "We take on a limited number of commissions each year, giving every celebration the time and attention it deserves.",
       "convictions": {
         "01": {
           "index": "01",
           "title": "Restraint",
-          "body": "One or two flower varieties, not ten. It costs less, photographs better, and looks like it belongs."
+          "body": "Beauty lies not in the number of flowers, but in how they come together. Our creativity lives in thoughtful design, colour, and harmony with the space."
         },
         "02": {
           "index": "02",
           "title": "Structure",
-          "body": "We build from the floor and the ceiling, never from the vase. That is why the arch holds and the tables stay low."
+          "body": "We design from the floor to the ceiling, not from the vases outward. Creating depth and height while preserving open views and intimate tables."
         },
         "03": {
           "index": "03",
           "title": "Season",
-          "body": "If it isn't in season, we don't use it. You will get a list of what is, for the week you book."
+          "body": "We follow nature’s rhythm. We work with flowers at their seasonal best and share a fresh list of what’s available at the beginning of each week."
         }
       }
     },
@@ -488,7 +488,7 @@
         },
         "2": {
           "year": "2021",
-          "text": "The Fereshteh atelier opens, with a room built only for drawing."
+          "text": "The  atelier opens, with a room built only for drawing."
         },
         "3": {
           "year": "2024",
@@ -527,7 +527,7 @@
     },
     "about": {
       "eyebrow": "Work with the studio",
-      "headline": "Twelve commissions a year. Ask for the next open Saturday.",
+      "headline": "Every commission begins with the opportunity to create something unique. Tell us about your date.",
       "linkLabel": "Begin a contact us",
       "note": "Replies within three working days."
     }
