@@ -52,9 +52,9 @@
   },
   "cta": {
     "eyebrow": "Commissions — 2026",
-    "headline": "Every commission begins with a conversation — and a fixed price.",
+    "headline": "Every project starts with a conversation and a clear, agreed price.",
     "link": "Begin an inquiry",
-    "note": "Twelve commissions a year; summer Saturdays go first."
+    "note": "We take on a limited number of events each year, and summer dates tend to book up first."
   },
   "scaffold": {
     "title": "Page scaffolding",
@@ -75,7 +75,7 @@
     "portfolio": {
       "label": "Portfolio",
       "index": "Nº 01 — 12   /   2019 — 2025",
-      "title": "The work,\nroom by room.",
+      "title": "Our Work,\n Space by Space.",
       "intro": "Twelve commissions between 2019 and 2025. Filter by occasion, or open a project to see it from the brief to the last candle."
     },
     "portfolioDetail": {
@@ -173,9 +173,9 @@
       "cta": "See recent work",
       "meta": "Tehran · We travel for installations",
       "season": "Now booking 2026 · By appointment",
-      "captionIndex": "Nº 07 — Installation",
-      "captionTitle": "Palazzo Aurelia, Rome",
-      "imageAlt": "Floral installation at Palazzo Aurelia, Rome",
+      "captionIndex": "Nº 01 — Installation",
+      "captionTitle": "Tehran, Lavasanat",
+      "imageAlt": "Floral installation at Tehran, Lavasanat",
       "detailAlt": "Close-up floral arrangement detail"
     },
     "banner": {
@@ -190,23 +190,23 @@
       "items": {
         "01": {
           "index": "Nº 01",
-          "title": "Villa Aurelia",
-          "description": "WEDDING — ROME, ITALY — 2024"
+          "title": "Modern Design",
+          "description": "WEDDING — Tehran, Lavasanat — 2024"
         },
         "02": {
           "index": "Nº 02",
-          "title": "The Olive Room",
-          "description": "PRIVATE CELEBRATION — TUSCANY — 2024."
+          "title": "Soft Elegance in Bloom",
+          "description": "PRIVATE CELEBRATION — TEHRAN — 2023."
         },
         "03": {
           "index": "Nº 03",
-          "title": "Ceremony of Light",
-          "description": "An aisle of low floral beds at ankle height, so the hall's arches stayed visible. Delphinium, white ranunculus and olive, built in two days on site."
+          "title": "Celebration of Love",
+          "description": "A beautiful blend of rich greens and vibrant reds, brought together through thoughtful floral arrangements and elegant details to create a warm, romantic setting for an engagement celebration."
         },
         "04": {
           "index": "Nº 04",
-          "title": "Stillness, in White",
-          "description": "White ranunculus, pale blue delphinium and silver olive on stone plinths, placed so the family could stand among the flowers, not behind them.."
+          "title": "A Timeless Charm",
+          "description": "A graceful blend of white, pink, cream, and green, accented with touches of gold. Thoughtfully styled within a traditional Tehran café, bringing a fresh floral elegance to its timeless atmosphere."
         }
       }
     },
@@ -394,49 +394,49 @@
       "count": "Showing 09 of 12 commissions",
       "items": {
         "01": {
-          "index": "Nº 01",
-          "title": "Villa Aurelia",
-          "kind": "Wedding — Rome"
+          "index": "No. 01",
+          "title": "Modern Design",
+          "kind": "Wedding — Lavasan"
         },
         "02": {
-          "index": "Nº 02",
-          "title": "The Olive Room",
-          "kind": "Celebration — Tuscany"
+          "index": "No. 02",
+          "title": "Soft Elegance",
+          "kind": "Celebration — Tehran"
         },
         "03": {
-          "index": "Nº 03",
-          "title": "Palazzo Nero",
-          "kind": "Wedding — "
+          "index": "No. 03",
+          "title": "A Celebration of Love",
+          "kind": "Engagement — Tehran"
         },
         "04": {
-          "index": "Nº 04",
-          "title": "Stillness, in White",
-          "kind": "Memorial — Tehran"
+          "index": "No. 04",
+          "title": "A Timeless Charm",
+          "kind": "Wedding Anniversary — Tehran"
         },
         "05": {
-          "index": "Nº 05",
-          "title": "The Long Table",
-          "kind": "Styling — Isfahan"
+          "index": "No. 05",
+          "title": "A Touch of Radiance",
+          "kind": "Wedding Stage — Shahriar"
         },
         "06": {
-          "index": "Nº 06",
-          "title": "Ceremony of Light",
-          "kind": "Wedding — Isfahan"
+          "index": "No. 06",
+          "title": "Distinctive by Design",
+          "kind": "Engagement — Tehran"
         },
         "07": {
-          "index": "Nº 07",
-          "title": "Casa Livia",
-          "kind": "Celebration — Lake Como"
+          "index": "No. 07",
+          "title": "Tehran in Bloom",
+          "kind": "Celebration — Sa'dabad"
         },
         "08": {
-          "index": "Nº 08",
-          "title": "A Garden Indoors",
-          "kind": "Styling — Tehran"
+          "index": "No. 08",
+          "title": "Introducing a New Product",
+          "kind": "Product Launch — Kerman Khodro, Tehran"
         },
         "09": {
-          "index": "Nº 09",
-          "title": "Nine Branches",
-          "kind": "Memorial — "
+          "index": "No. 09",
+          "title": "A Birthday Celebration",
+          "kind": "Memorial — Tehran"
         }
       }
     }
@@ -447,7 +447,7 @@
       "label": "Our story",
       "lead": "We began with one table, in one room, and a rule we still keep: design the flowers for the room you are standing in.",
       "body1": "Amirmohsen Farahani founded Floren in 2014 after ten years designing gardens and interiors with architects. The studio grew slowly: six people, no subcontractors, and a calendar kept deliberately small.",
-      "body2": "We travel for about half our commissions — Rome, , Isfahan, Tehran. Every arrangement is still drawn on paper first, cut and conditioned in the atelier, and checked in the venue's own light the day before.",
+      "body2": "We travel for about half our commissions — TEHRAN, , Isfahan, Tehran. Every arrangement is still drawn on paper first, cut and conditioned in the atelier, and checked in the venue's own light the day before.",
       "signature": "Amirmohsen Farahani",
       "role": "Founder & creative director",
       "caption": "The atelier — Fereshteh, Tehran",
@@ -492,7 +492,7 @@
         },
         "3": {
           "year": "2024",
-          "text": "Villa Aurelia, Rome — the studio's largest installation to date."
+          "text": ", TEHRAN — the studio's largest installation to date."
         }
       }
     },
@@ -509,9 +509,9 @@
   "commissionCta": {
     "portfolio": {
       "eyebrow": "Commissions — 2026",
-      "headline": "Every commission begins with a conversation — and a fixed price.",
+      "headline": "Every project starts with a conversation and a clear, agreed price.",
       "linkLabel": "Begin a contact us",
-      "note": "Twelve commissions a year; summer Saturdays go first."
+      "note": "We take on a limited number of events each year, and summer dates tend to book up first."
     },
     "portfolioDetail": {
       "eyebrow": "This commission",

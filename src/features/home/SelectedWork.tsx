@@ -87,7 +87,7 @@ export function SelectedWork() {
           <Column size={{ xs: 12, md: 8 }}>
             <Box
               component="img"
-              src="/selected-1.png"
+              src="/home-hero.png"
               alt={t('home.selectedWork.items.01.title')}
               loading="lazy"
               sx={{
