@@ -87,8 +87,8 @@
     "services": {
       "label": "Services",
       "index": "Six disciplines   /   One atelier",
-      "title": "What we make,\nand what it includes.",
-      "intro": "Each service below says what is included and how long it takes. Every project is quoted as a fixed price after the first venue visit."
+      "title": "What We Create \n& What’s Included.",
+      "intro": "Each service outlines what’s included and the time required. Every project receives a clear, fixed-price proposal following an initial venue visit."
     },
     "about": {
       "label": "About the studio",
@@ -303,7 +303,7 @@
       "01": {
         "index": "01",
         "title": "Weddings & Ceremonies",
-        "body": "The arch, the aisle, the bouquets and the head table — designed as one set, so nothing looks borrowed from another wedding.",
+        "body": "From the ceremony arch and entrance to the bridal bouquet and main table, every detail is designed as one cohesive composition, unique to your celebration.",
         "includes": {
           "0": "Ceremony structure",
           "1": "Aisle design",
@@ -313,7 +313,7 @@
       "02": {
         "index": "02",
         "title": "Private Celebrations",
-        "body": "Low flowers and candles for long tables, so people can see each other across them. Dinners from ten to a hundred guests.",
+        "body": "Low floral arrangements and candlelight create an intimate atmosphere, keeping guests connected across the table. Designed for gatherings and private dinners of 10 to 100 guests.",
         "includes": {
           "0": "Table design",
           "1": "Room dressing",
@@ -363,7 +363,7 @@
     },
     "process": {
       "label": "How it works",
-      "title": "From first meeting to last light.",
+      "title": "From the First Meeting to the Final Detail.",
       "steps": {
         "I": {
           "numeral": "I",
@@ -383,7 +383,7 @@
         "IV": {
           "numeral": "IV",
           "title": "After",
-          "body": "We return at dawn and leave nothing behind."
+          "body": "We return the following day to collect our equipment and clear the space."
         }
       }
     }
