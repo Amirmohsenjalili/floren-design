@@ -3,7 +3,7 @@
     "name": "Floren Design",
     "wordmark": "FLOREN",
     "studio": "FLOREN DESIGN STUDIO",
-    "tagline": "Flowers designed and installed in Tehran and Milan."
+    "tagline": "Flowers designed and installed in Tehran."
   },
   "nav": {
     "work": "Work",
@@ -33,11 +33,11 @@
     "enquiries": "Enquiries",
     "navigate": "Navigate",
     "follow": "Follow",
-    "addressLine1": "No. 12, Fereshteh Street",
+    "addressLine1": "",
     "addressLine2": "Tehran, Iran",
-    "phone": "+98 21 2264 8890",
-    "emailAtelier": "atelier@florendesign.com",
-    "emailPress": "press@florendesign.com",
+    "phone": "+98 991 20 44 915",
+    "emailAtelier": "amirmohsen.jalili2016@gmail.com",
+    "emailPress": "tabatabaei.mona@gmail.com",
     "selectedWork": "Selected Work",
     "aboutUs": "About Us",
     "services": "Services",
@@ -47,7 +47,7 @@
     "journal": "Journal",
     "copyright": "© 2025 Floren Design — All rights reserved",
     "copyrightShort": "© 2025 Floren Design",
-    "locations": "Tehran · Milan · By appointment only",
+    "locations": "Tehran ·  · By appointment only",
     "credit": "Designed in studio — 2025"
   },
   "cta": {
@@ -92,15 +92,15 @@
     },
     "about": {
       "label": "About the studio",
-      "index": "Est. 2014   /   Tehran — Milan",
+      "index": "Est. 2014   /   Tehran — ",
       "title": "A small studio,\na clear process.",
-      "intro": "Six people in Tehran, a studio in Milan, and twelve commissions a year."
+      "intro": "Six people in Tehran, a studio in , and twelve commissions a year."
     },
     "contact": {
       "label": "Inquiry",
       "index": "Replies within three working days",
       "title": "Begin a\nconversation.",
-      "intro": "Tell us the date, the venue and roughly how many guests. Niloofar reads every message and replies within three working days."
+      "intro": "Tell us the date, the venue and roughly how many guests. Amirmohsen reads every message and replies within three working days."
     },
     "process": {
       "label": "Process",
@@ -116,7 +116,7 @@
     },
     "home": {
       "label": "Home",
-      "index": "Tehran — Milan",
+      "index": "Tehran — ",
       "title": "Floren\nDesign.",
       "intro": "Visual home will follow the finalized Pencil design."
     }
@@ -134,7 +134,7 @@
       },
       "where": {
         "title": "Where we work",
-        "body": "Tehran and Milan. We travel across Iran and Europe — travel days are included in the quote."
+        "body": "Tehran and . We travel across Iran and Europe — travel days are included in the quote."
       }
     }
   },
@@ -161,17 +161,17 @@
       "story": "A few lines about the day, the room and the feeling you are after."
     },
     "submit": "Send inquiry",
-    "submitNote": "or write to atelier@florendesign.com",
+    "submitNote": "or write to amirmohsen.jalili2016@gmail.com",
     "signoff": "With care, always.",
     "imageAlt": "Atelier floral arrangement"
   },
   "home": {
     "hero": {
-      "eyebrow": "Tehran & Milan · Floral design studio",
-      "title": "Flowers,\ndesigned for\nyour room.",
+      "eyebrow": "Tehran · Floral design studio",
+      "title": "Flowers,\ndesigned for\nyour ceremoney.",
       "body": "Flowers for weddings, ceremonies and celebrations — from one bouquet to a full ceremony arch. Every commission starts with a visit to your venue.",
       "cta": "See recent work",
-      "meta": "Tehran & Milan · We travel for installations",
+      "meta": "Tehran · We travel for installations",
       "season": "Now booking 2026 · By appointment",
       "captionIndex": "Nº 07 — Installation",
       "captionTitle": "Palazzo Aurelia, Rome",
@@ -212,14 +212,14 @@
     },
     "noteWork": {
       "label": "A NOTE ON THE WORK",
-      "title": "The flowers last three days. The room is remembered for years.",
+      "title": "The flowers last five days. The room is remembered for years.",
       "description": "Every installation is built on site by the team that designed it."
     },
     "aboutUs": {
       "num": "02",
       "label": "ABOUT US",
-      "title": "We design from the room outward: the doorway guests walk through, the light at four in the afternoon, the table where the evening actually happens.",
-      "body": "Floren was founded in Tehran in 2014 by Niloofar Farahani, after ten years designing gardens and interiors with architects. We are six people, and we take on twelve commissions a year — a calendar we keep small on purpose.",
+      "title": "We design from the room outward: the doorway guests walk through, , the table where the evening actually happens.",
+      "body": "Floren was founded in Tehran in 2014 by Amirmohsen Jalili, after ten years designing gardens and interiors with architects. We are six people, and we take on twelve commissions a year — a calendar we keep small on purpose.",
       "description": "We buy from four growers we know by name, and we cut and condition every stem ourselves. Nothing is subcontracted, which is why we can tell you exactly what will be on your table three months from now.",
       "founder": "Amirmohsen Jalili",
       "role": "FOUNDER & CREATIVE DIRECTOR"
@@ -292,7 +292,7 @@
       "label": "INQUIRY",
       "num": "05",
       "title": "Tell us about your day and your venue.",
-      "description": "Send the date, the venue and the number of guests. Niloofar replies within three working days with a budget range, before any meeting.",
+      "description": "Send the date, the venue and the number of guests. Amirmohsen replies within three working days with a budget range, before any meeting.",
       "summery": "WE REPLY TO EVERY INQUIRY WITHIN THREE WORKING DAYS"
     }
   },
@@ -405,7 +405,7 @@
         "03": {
           "index": "Nº 03",
           "title": "Palazzo Nero",
-          "kind": "Wedding — Milan"
+          "kind": "Wedding — "
         },
         "04": {
           "index": "Nº 04",
@@ -435,7 +435,7 @@
         "09": {
           "index": "Nº 09",
           "title": "Nine Branches",
-          "kind": "Memorial — Milan"
+          "kind": "Memorial — "
         }
       }
     }
@@ -445,9 +445,9 @@
     "story": {
       "label": "Our story",
       "lead": "We began with one table, in one room, and a rule we still keep: design the flowers for the room you are standing in.",
-      "body1": "Niloofar Farahani founded Floren in 2014 after ten years designing gardens and interiors with architects. The studio grew slowly: six people, no subcontractors, and a calendar kept deliberately small.",
-      "body2": "We travel for about half our commissions — Rome, Milan, Isfahan, Tehran. Every arrangement is still drawn on paper first, cut and conditioned in the atelier, and checked in the venue's own light the day before.",
-      "signature": "Niloofar Farahani",
+      "body1": "Amirmohsen Farahani founded Floren in 2014 after ten years designing gardens and interiors with architects. The studio grew slowly: six people, no subcontractors, and a calendar kept deliberately small.",
+      "body2": "We travel for about half our commissions — Rome, , Isfahan, Tehran. Every arrangement is still drawn on paper first, cut and conditioned in the atelier, and checked in the venue's own light the day before.",
+      "signature": "Amirmohsen Farahani",
       "role": "Founder & creative director",
       "caption": "The atelier — Fereshteh, Tehran",
       "imageAlt": "Portrait of Floren founder in the atelier"
@@ -483,7 +483,7 @@
         },
         "1": {
           "year": "2017",
-          "text": "First European commission — a private garden in Milan."
+          "text": "First European commission — a private garden in ."
         },
         "2": {
           "year": "2021",

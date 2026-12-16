@@ -14,12 +14,7 @@ export const PRIMARY_NAV: NavItem[] = [
 ];
 
 export interface FooterNavItem {
-  labelKey:
-    | 'footer.selectedWork'
-    | 'footer.aboutUs'
-    | 'footer.services'
-    | 'footer.instagram'
-    | 'footer.pinterest';
+  labelKey: 'footer.selectedWork' | 'footer.aboutUs' | 'footer.services' | 'footer.instagram';
   path?: string;
   href?: string;
 }
@@ -31,13 +26,17 @@ export const FOOTER_NAVIGATE: FooterNavItem[] = [
 ];
 
 export const FOOTER_FOLLOW: FooterNavItem[] = [
-  { labelKey: 'footer.instagram', href: 'https://instagram.com' },
-  { labelKey: 'footer.pinterest', href: 'https://pinterest.com' },
+  {
+    labelKey: 'footer.instagram',
+    href: 'https://www.instagram.com/theflorendesign?evlk=cHQ5M29wZWdnbzR0',
+  },
 ];
 
 export const FOOTER_FOLLOW_MOBILE: FooterNavItem[] = [
-  { labelKey: 'footer.instagram', href: 'https://instagram.com' },
-  { labelKey: 'footer.pinterest', href: 'https://pinterest.com' },
+  {
+    labelKey: 'footer.instagram',
+    href: 'https://www.instagram.com/theflorendesign?evlk=cHQ5M29wZWdnbzR0',
+  },
 ];
 
 export const FOOTER_NAVIGATE_MOBILE: FooterNavItem[] = [
@@ -47,12 +46,11 @@ export const FOOTER_NAVIGATE_MOBILE: FooterNavItem[] = [
 ];
 
 export const SOCIAL_LINKS = {
-  instagram: 'https://instagram.com',
-  pinterest: 'https://pinterest.com',
+  instagram: 'https://www.instagram.com/theflorendesign?evlk=cHQ5M29wZWdnbzR0',
 } as const;
 
 export const CONTACT_INFO = {
-  emailAtelier: 'atelier@florendesign.com',
-  emailPress: 'press@florendesign.com',
-  phoneHref: 'tel:+982122648890',
+  emailAtelier: 'amirmohsen.jalili2016@gmail.com',
+  emailPress: 'tabatabaei.mona@gmail.com',
+  phoneHref: 'tel:+989912044915',
 } as const;

@@ -4,13 +4,7 @@ import { useTheme } from '@mui/material/styles';
 import { Menu, X } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { NavLink } from 'react-router-dom';
-import {
-  Container,
-  InquireLink,
-  LanguageSwitcher,
-  Logo,
-  ThemeSwitcher,
-} from '@/components/common';
+import { Container, InquireLink, LanguageSwitcher, Logo, ThemeSwitcher } from '@/components/common';
 import { PRIMARY_NAV } from '@/constants/navigation';
 import { ROUTES } from '@/constants/routes';
 import { layout } from '@/app/theme/layout';
@@ -206,11 +200,7 @@ export function Header() {
         />
       </Box>
 
-      <MobileNavigation
-        id={menuId}
-        open={isMenuVisible}
-        onClose={() => setMenuOpen(false)}
-      />
+      <MobileNavigation id={menuId} open={isMenuVisible} onClose={() => setMenuOpen(false)} />
     </>
   );
 }

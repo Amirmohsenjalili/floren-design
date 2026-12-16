@@ -77,10 +77,7 @@ export function ContactBody() {
               order: { xs: 2, md: 1 },
             }}
           >
-            <DetailBlock
-              label={t('footer.atelier')}
-              lines={[t('footer.addressLine1'), t('footer.addressLine2')]}
-            />
+            <DetailBlock label={t('footer.atelier')} lines={[t('footer.addressLine2')]} />
 
             <DetailBlock
               label={t('footer.enquiries')}

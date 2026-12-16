@@ -265,7 +265,6 @@ export function Footer() {
           }}
         >
           <FooterColumn label={t('footer.atelier')}>
-            <Typography sx={bodySx}>{t('footer.addressLine1')}</Typography>
             <Typography sx={bodySx}>{t('footer.addressLine2')}</Typography>
             <MuiLink href={CONTACT_INFO.phoneHref} sx={bodyLinkSx}>
               {t('footer.phone')}

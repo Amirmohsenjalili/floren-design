@@ -52,7 +52,7 @@ export function InquireLink({ onNavigate }: InquireLinkProps) {
           lineHeight: 1.2,
         }}
       >
-        {t('actions.inquire')}
+        {t('footer.enquiries')}
       </Typography>
       <Arrow size={13} strokeWidth={1.5} aria-hidden />
     </Box>
