@@ -1,5 +1,4 @@
 import { Box, Typography } from '@mui/material';
-import { ArrowDown } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { Link as RouterLink } from 'react-router-dom';
 import { Container, ImageFrame } from '@/components/common';
@@ -124,54 +123,21 @@ export function Gallery() {
           ))}
         </Box>
 
-        <Box
+        <Typography
+          component="p"
           sx={{
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'space-between',
-            gap: 2,
+            m: 0,
             mt: { xs: 5, md: 6 },
+            fontFamily: 'inherit',
+            fontSize: { xs: isFa ? '0.5625rem' : '0.5rem', md: isFa ? '0.5625rem' : '0.53125rem' },
+            letterSpacing: isFa ? 0 : '0.15em',
+            textTransform: isFa ? 'none' : 'uppercase',
+            color: 'text.secondary',
+            lineHeight: 1.4,
           }}
         >
-          <Typography
-            component="p"
-            sx={{
-              m: 0,
-              fontFamily: 'inherit',
-              fontSize: { xs: isFa ? '0.5625rem' : '0.5rem', md: isFa ? '0.5625rem' : '0.53125rem' },
-              letterSpacing: isFa ? 0 : '0.15em',
-              textTransform: isFa ? 'none' : 'uppercase',
-              color: 'text.secondary',
-              lineHeight: 1.4,
-            }}
-          >
-            {t('portfolio.gallery.count')}
-          </Typography>
-
-          <Box
-            component="span"
-            sx={{
-              display: 'inline-flex',
-              alignItems: 'center',
-              gap: 1.5,
-              color: 'text.primary',
-            }}
-          >
-            <Typography
-              component="span"
-              sx={{
-                fontFamily: 'inherit',
-                fontSize: { xs: isFa ? '0.625rem' : '0.5rem', md: isFa ? '0.625rem' : '0.625rem' },
-                letterSpacing: isFa ? 0 : '0.16em',
-                textTransform: isFa ? 'none' : 'uppercase',
-                lineHeight: 1.2,
-              }}
-            >
-              {t('portfolio.gallery.showMore')}
-            </Typography>
-            <ArrowDown size={14} strokeWidth={1.5} aria-hidden />
-          </Box>
-        </Box>
+          {t('portfolio.gallery.count')}
+        </Typography>
       </Container>
     </Box>
   );

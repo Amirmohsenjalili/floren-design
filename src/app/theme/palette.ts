@@ -56,6 +56,7 @@ export const darkPalette: PaletteOptions = {
     main: darkBrandColors.peach,
     dark: brandColors.peach,
     light: darkBrandColors.blush,
+    lightBg: darkBrandColors.blushBg,
     contrastText: darkBrandColors.background,
   },
   background: {

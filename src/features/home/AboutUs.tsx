@@ -1,73 +1,77 @@
+import { Box, Stack, Typography } from '@mui/material';
+import { useTranslation } from 'react-i18next';
+import { brandColors } from '@/app/theme/tokens';
 import { Column } from '@/components/common/Column';
 import { Grid } from '@/components/common/Grid';
-import { Box, Stack, Typography, useTheme } from '@mui/material';
-import { useTranslation } from 'react-i18next';
 
-export function AboutUs({ isDesktop }: { isDesktop: boolean }) {
+/** Pencil Studio Statement — olive band with portrait + copy. */
+export function AboutUs() {
   const { t } = useTranslation();
-  const theme = useTheme();
-  const isDarkMode = theme.palette.mode === 'dark';
+
   return (
     <Grid
       sx={{
-        my: 10,
-        bgcolor: !isDarkMode ? theme.palette.primary.main : theme.palette.background.default,
-        color: !isDarkMode ? theme.palette.primary.contrastText : theme.palette.primary.light,
+        my: { xs: 6, md: 10 },
+        bgcolor: brandColors.olive,
+        color: brandColors.ivory,
         position: 'relative',
-        maxHeight: isDesktop ? 940 : null,
       }}
     >
-      <Column size={{ sx: 12, md: 5, maxHeight: '100%' }}>
+      <Column size={{ xs: 12, md: 5 }}>
         <Box
           component="img"
           src="/about-atelier.png"
           alt={t('about.atelierImageAlt')}
-          fetchPriority="low"
+          loading="lazy"
           sx={{
+            display: 'block',
             width: '100%',
-            maxHeight: '940px',
+            maxHeight: { md: 940 },
             objectFit: 'cover',
           }}
         />
       </Column>
-      <Column size={{ sx: 12, md: 7 }}>
-        <Stack spacing={isDesktop ? 8 : 4} sx={{ p: isDesktop ? 12 : 6 }}>
-          <Stack spacing={2} direction={'row'} sx={{ alignItems: 'center' }}>
-            <Typography variant="caption" color={'secondary'}>
+
+      <Column size={{ xs: 12, md: 7 }}>
+        <Stack spacing={{ xs: 3, md: 4 }} sx={{ p: { xs: 4, md: 8, lg: 12 } }}>
+          <Stack direction="row" spacing={2} sx={{ alignItems: 'center' }}>
+            <Typography variant="caption" color="secondary">
               {t('home.aboutUs.num')}
             </Typography>
             <Box
-              sx={{
-                width: '5%',
-                height: '1px',
-                bgcolor: isDarkMode ? 'divider' : 'primary.light',
-              }}
+              aria-hidden
+              sx={{ width: 26, height: 1, bgcolor: 'rgba(179, 185, 162, 0.4)' }}
             />
-            <Typography variant="caption" color={theme.palette.primary.dark}>
+            <Typography variant="caption" sx={{ color: '#B3B9A2' }}>
               {t('home.aboutUs.label')}
             </Typography>
           </Stack>
-          <Typography variant="h4">{t('home.aboutUs.title')}</Typography>
-          <Box
-            sx={{
-              width: '100%',
-              height: '1px',
-              bgcolor: isDarkMode ? 'divider' : 'primary.light',
-            }}
-          />
 
-          <Stack direction={isDesktop ? 'row' : 'column'} spacing={4}>
-            <Typography variant="body2">{t('home.aboutUs.body')}</Typography>
-            <Typography variant="body2">{t('home.aboutUs.description')}</Typography>
+          <Typography variant="h4" sx={{ color: brandColors.ivory }}>
+            {t('home.aboutUs.title')}
+          </Typography>
+
+          <Stack direction={{ xs: 'column', md: 'row' }} spacing={4}>
+            <Typography variant="body2" sx={{ color: 'rgba(246, 242, 234, 0.7)' }}>
+              {t('home.aboutUs.body')}
+            </Typography>
+            <Typography variant="body2" sx={{ color: 'rgba(246, 242, 234, 0.7)' }}>
+              {t('home.aboutUs.description')}
+            </Typography>
           </Stack>
-          <Stack
-            sx={{ position: isDesktop ? 'absolute' : 'unset', bottom: 50 }}
-            spacing={isDesktop ? 2 : 0}
-          >
-            <Typography variant="h3" sx={{ fontStyle: 'italic' }}>
+
+          <Stack spacing={1} sx={{ pt: { xs: 1, md: 2 } }}>
+            <Typography
+              variant="h3"
+              sx={{
+                fontStyle: 'italic',
+                color: brandColors.ivory,
+                fontSize: { xs: '1.5rem', md: '1.5rem' },
+              }}
+            >
               {t('home.aboutUs.founder')}
             </Typography>
-            <Typography variant="body2" color="textDisabled">
+            <Typography variant="caption" sx={{ color: '#B3B9A2' }}>
               {t('home.aboutUs.role')}
             </Typography>
           </Stack>

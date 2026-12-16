@@ -17,6 +17,14 @@ declare module '@mui/material/styles' {
       radii?: RadiiTokens;
     };
   }
+
+  interface PaletteColor {
+    lightBg?: string;
+  }
+
+  interface SimplePaletteColorOptions {
+    lightBg?: string;
+  }
 }
 
 export {};

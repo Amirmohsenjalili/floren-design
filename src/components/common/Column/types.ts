@@ -1,3 +1,3 @@
-import type { Grid2Props as MuiGridProps } from '@mui/material/Grid2';
+import type { GridProps as MuiGridProps } from '@mui/material/Grid';
 
 export type ColumnProps = Omit<MuiGridProps, 'container'>;

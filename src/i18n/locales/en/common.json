@@ -179,11 +179,7 @@
       "detailAlt": "Close-up floral arrangement detail"
     },
     "banner": {
-      "weddings": "WEDDINGS",
-      "ceremonies": "CEREMONIES",
-      "celebrations": "CELEBRATIONS",
-      "eventsStyling": "EVENT STYLING",
-      "instalations": "INSTALLATIONS"
+      "line": "Weddings · Ceremonies · Celebrations · Event styling · Installations"
     },
     "selectedWork": {
       "label": "SELECTED WORK",
@@ -395,7 +391,6 @@
     "gallery": {
       "label": "Selected commissions",
       "count": "Showing 09 of 12 commissions",
-      "showMore": "Show more",
       "items": {
         "01": {
           "index": "Nº 01",

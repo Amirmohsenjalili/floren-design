@@ -15,14 +15,12 @@ export function SelectedWork() {
 
   return (
     <Box
-      component="header"
-      sx={[
-        {
-          bgcolor: 'background.default',
-          pt: { xs: 6.5, md: 13 },
-          pb: { xs: 5, md: 8 },
-        },
-      ]}
+      component="section"
+      sx={{
+        bgcolor: 'background.default',
+        pt: { xs: 6.5, md: 13 },
+        pb: { xs: 5, md: 8 },
+      }}
     >
       <Container>
         <Box
@@ -86,12 +84,12 @@ export function SelectedWork() {
           }}
         />
         <Grid spacing={4}>
-          <Column size={{ md: 8 }}>
+          <Column size={{ xs: 12, md: 8 }}>
             <Box
               component="img"
               src="/selected-1.png"
-              alt={t('home.hero.imageAlt')}
-              fetchPriority="low"
+              alt={t('home.selectedWork.items.01.title')}
+              loading="lazy"
               sx={{
                 display: 'block',
                 width: '100%',
@@ -100,8 +98,8 @@ export function SelectedWork() {
               }}
             />
           </Column>
-          <Column size={{ md: 4 }}>
-            <Stack spacing={2} sx={{ justifyContent: 'space-between', height: '80%' }}>
+          <Column size={{ xs: 12, md: 4 }}>
+            <Stack spacing={2} sx={{ justifyContent: 'space-between', height: { md: '80%' } }}>
               <Typography variant="caption" color="secondary">
                 {t('home.selectedWork.items.01.index')}
               </Typography>
@@ -113,7 +111,7 @@ export function SelectedWork() {
               </Stack>
             </Stack>
           </Column>
-          <Column size={{ md: 3 }}>
+          <Column size={{ xs: 12, md: 3 }}>
             <Stack spacing={2} sx={{ justifyContent: 'space-between', height: '90%' }}>
               <Typography variant="caption" color="secondary">
                 {t('home.selectedWork.items.02.index')}
@@ -126,7 +124,7 @@ export function SelectedWork() {
               </Stack>
             </Stack>
           </Column>
-          <Column size={{ md: 3 }}>
+          <Column size={{ xs: 12, md: 3 }}>
             <Box
               component="img"
               src="/selected-3.png"
@@ -141,7 +139,7 @@ export function SelectedWork() {
             />
           </Column>
 
-          <Column size={{ md: 3 }}>
+          <Column size={{ xs: 12, md: 3 }}>
             <Box
               component="img"
               src="/selected-2.png"
@@ -155,7 +153,7 @@ export function SelectedWork() {
               }}
             />
           </Column>
-          <Column size={{ md: 3 }}>
+          <Column size={{ xs: 12, md: 3 }}>
             <Stack spacing={2} sx={{ justifyContent: 'space-between', height: '80%' }}>
               <Typography variant="caption" color="secondary">
                 {t('home.selectedWork.items.03.index')}
@@ -168,7 +166,7 @@ export function SelectedWork() {
               </Stack>
             </Stack>
           </Column>
-          <Column size={{ md: 6 }}>
+          <Column size={{ xs: 12, md: 6 }}>
             <Stack spacing={2} sx={{ justifyContent: 'space-between', height: '70%' }}>
               <Typography variant="caption" color="secondary">
                 {t('home.selectedWork.items.04.index')}
@@ -181,7 +179,7 @@ export function SelectedWork() {
               </Stack>
             </Stack>
           </Column>
-          <Column size={{ md: 6 }}>
+          <Column size={{ xs: 12, md: 6 }}>
             <Box
               component="img"
               src="/selected-4.png"

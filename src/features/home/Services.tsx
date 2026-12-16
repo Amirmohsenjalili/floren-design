@@ -1,216 +1,89 @@
+import { Box, Container, IconButton, Stack, Typography } from '@mui/material';
+import { ArrowUpLeft, ArrowUpRight } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 import { Column } from '@/components/common/Column';
 import { Grid } from '@/components/common/Grid';
 import { useLanguage } from '@/hooks';
-import { Box, Container, IconButton, Stack, Typography, useTheme } from '@mui/material';
-import { ArrowUpLeft, ArrowUpRightIcon } from 'lucide-react';
-import { useTranslation } from 'react-i18next';
 
-export function Services({ isDesktop }: { isDesktop: boolean }) {
+const SERVICE_KEYS = ['01', '02', '03', '04', '05'] as const;
+
+export function Services() {
   const { t } = useTranslation();
-  const theme = useTheme();
   const { language } = useLanguage();
   const isFa = language === 'fa';
+  const Arrow = isFa ? ArrowUpLeft : ArrowUpRight;
+
   return (
-    <Container>
-      <Grid>
-        <Column size={{ sx: 12, md: 5 }}>
+    <Container sx={{ py: { xs: 6, md: 10 } }}>
+      <Grid spacing={{ xs: 4, md: 6 }}>
+        <Column size={{ xs: 12, md: 5 }}>
           <Stack spacing={2}>
-            <Stack direction={'row'} spacing={2} sx={{ alignItems: 'center' }}>
+            <Stack direction="row" spacing={2} sx={{ alignItems: 'center' }}>
               <Typography variant="caption" color="secondary">
                 {t('home.services.num')}
               </Typography>
-              <Typography variant="caption" color="textDisabled">
+              <Typography variant="caption" color="text.disabled">
                 {t('home.services.label')}
               </Typography>
             </Stack>
-            <Typography variant="h3">{t('home.services.title')}</Typography>
-            <Typography variant="caption" color="primary">
+            <Typography variant="h3" sx={{ whiteSpace: 'pre-line' }}>
+              {t('home.services.title')}
+            </Typography>
+            <Typography variant="caption" color="text.secondary">
               {t('home.services.description')}
             </Typography>
           </Stack>
+
           <Box
             component="img"
             src="/services.png"
-            alt={t('about.atelierImageAlt')}
-            fetchPriority="low"
+            alt={t('home.services.imgDec')}
+            loading="lazy"
             sx={{
-              mt: 10,
+              mt: { xs: 4, md: 10 },
+              display: 'block',
               width: '100%',
-              minHeight: '530px',
+              minHeight: { md: 530 },
               objectFit: 'cover',
             }}
           />
-          <Typography variant="caption" color="textDisabled">
+          <Typography variant="caption" color="text.disabled" sx={{ mt: 1.5, display: 'block' }}>
             {t('home.services.imgDec')}
           </Typography>
         </Column>
-        <Column size={{ sx: 12, md: 7 }}>
-          <Stack spacing={isDesktop ? 0 : 2} sx={{ px: isDesktop ? 8 : 2, py: isDesktop ? 4 : 2 }}>
-            <Stack spacing={isDesktop ? 4 : 2} sx={{ p: isDesktop ? 1 : 0 }}>
+
+        <Column size={{ xs: 12, md: 7 }}>
+          <Stack spacing={{ xs: 2, md: 0 }} sx={{ px: { xs: 0, md: 4 }, py: { xs: 2, md: 4 } }}>
+            {SERVICE_KEYS.map((key) => (
               <Stack
+                key={key}
                 spacing={2}
                 sx={{
-                  pt: isDesktop ? 4 : 2,
-                  borderTop: `1px solid ${theme.palette.grey[300]}`,
+                  pt: { xs: 2, md: 4 },
+                  borderTop: '1px solid',
+                  borderColor: 'divider',
                 }}
               >
                 <Stack
+                  direction="row"
                   spacing={2}
-                  direction={'row'}
                   sx={{ justifyContent: 'space-between', alignItems: 'center' }}
                 >
-                  <Typography variant="caption" color={'secondary'}>
-                    {t('home.services.items.01.num')}
+                  <Typography variant="caption" color="secondary">
+                    {t(`home.services.items.${key}.num`)}
                   </Typography>
-
-                  <Typography variant="h4" color={theme.palette.primary.dark}>
-                    {t('home.services.items.01.title')}
+                  <Typography variant="h4" color="text.primary" sx={{ flex: 1 }}>
+                    {t(`home.services.items.${key}.title`)}
                   </Typography>
-                  <IconButton>
-                    {isFa ? (
-                      <ArrowUpLeft size={16} strokeWidth={1.5} aria-hidden />
-                    ) : (
-                      <ArrowUpRightIcon size={16} />
-                    )}
+                  <IconButton aria-hidden tabIndex={-1} disableRipple sx={{ color: 'text.primary' }}>
+                    <Arrow size={16} strokeWidth={1.5} />
                   </IconButton>
                 </Stack>
-                <Typography variant="caption" color={theme.palette.primary.dark} sx={{ px: 4 }}>
-                  {t('home.services.items.01.description')}
+                <Typography variant="caption" color="text.secondary" sx={{ px: { md: 4 } }}>
+                  {t(`home.services.items.${key}.description`)}
                 </Typography>
               </Stack>
-            </Stack>
-            <Stack spacing={isDesktop ? 4 : 2} sx={{ p: isDesktop ? 4 : 0 }}>
-              <Stack
-                spacing={2}
-                sx={{
-                  pt: 4,
-                  borderTop: `1px solid ${theme.palette.grey[300]}`,
-                }}
-              >
-                <Stack
-                  spacing={2}
-                  direction={'row'}
-                  sx={{ justifyContent: 'space-between', alignItems: 'center' }}
-                >
-                  <Typography variant="caption" color={'secondary'}>
-                    {t('home.services.items.02.num')}
-                  </Typography>
-
-                  <Typography variant="h4" color={theme.palette.primary.dark}>
-                    {t('home.services.items.02.title')}
-                  </Typography>
-                  <IconButton>
-                    {isFa ? (
-                      <ArrowUpLeft size={16} strokeWidth={1.5} aria-hidden />
-                    ) : (
-                      <ArrowUpRightIcon size={16} />
-                    )}
-                  </IconButton>
-                </Stack>
-                <Typography variant="caption" color={theme.palette.primary.dark} sx={{ px: 4 }}>
-                  {t('home.services.items.02.description')}
-                </Typography>
-              </Stack>
-            </Stack>
-            <Stack spacing={isDesktop ? 4 : 2} sx={{ p: isDesktop ? 4 : 0 }}>
-              <Stack
-                spacing={2}
-                sx={{
-                  pt: isDesktop ? 4 : 2,
-                  borderTop: `1px solid ${theme.palette.grey[300]}`,
-                }}
-              >
-                <Stack
-                  spacing={2}
-                  direction={'row'}
-                  sx={{ justifyContent: 'space-between', alignItems: 'center' }}
-                >
-                  <Typography variant="caption" color={'secondary'}>
-                    {t('home.services.items.03.num')}
-                  </Typography>
-
-                  <Typography variant="h4" color={theme.palette.primary.dark}>
-                    {t('home.services.items.03.title')}
-                  </Typography>
-                  <IconButton>
-                    {isFa ? (
-                      <ArrowUpLeft size={16} strokeWidth={1.5} aria-hidden />
-                    ) : (
-                      <ArrowUpRightIcon size={16} />
-                    )}
-                  </IconButton>
-                </Stack>
-                <Typography variant="caption" color={theme.palette.primary.dark} sx={{ px: 4 }}>
-                  {t('home.services.items.03.description')}
-                </Typography>
-              </Stack>
-            </Stack>
-            <Stack spacing={isDesktop ? 4 : 2} sx={{ p: isDesktop ? 4 : 0 }}>
-              <Stack
-                spacing={2}
-                sx={{
-                  pt: isDesktop ? 4 : 2,
-                  borderTop: `1px solid ${theme.palette.grey[300]}`,
-                }}
-              >
-                <Stack
-                  spacing={2}
-                  direction={'row'}
-                  sx={{ justifyContent: 'space-between', alignItems: 'center' }}
-                >
-                  <Typography variant="caption" color={'secondary'}>
-                    {t('home.services.items.04.num')}
-                  </Typography>
-
-                  <Typography variant="h4" color={theme.palette.primary.dark}>
-                    {t('home.services.items.04.title')}
-                  </Typography>
-                  <IconButton>
-                    {isFa ? (
-                      <ArrowUpLeft size={16} strokeWidth={1.5} aria-hidden />
-                    ) : (
-                      <ArrowUpRightIcon size={16} />
-                    )}
-                  </IconButton>
-                </Stack>
-                <Typography variant="caption" color={theme.palette.primary.dark} sx={{ px: 4 }}>
-                  {t('home.services.items.04.description')}
-                </Typography>
-              </Stack>
-            </Stack>
-            <Stack spacing={isDesktop ? 4 : 2} sx={{ p: isDesktop ? 4 : 0 }}>
-              <Stack
-                spacing={2}
-                sx={{
-                  pt: isDesktop ? 4 : 2,
-                  borderTop: `1px solid ${theme.palette.grey[300]}`,
-                }}
-              >
-                <Stack
-                  spacing={2}
-                  direction={'row'}
-                  sx={{ justifyContent: 'space-between', alignItems: 'center' }}
-                >
-                  <Typography variant="caption" color={'secondary'}>
-                    {t('home.services.items.05.num')}
-                  </Typography>
-
-                  <Typography variant="h4" color={theme.palette.primary.dark}>
-                    {t('home.services.items.05.title')}
-                  </Typography>
-                  <IconButton>
-                    {isFa ? (
-                      <ArrowUpLeft size={16} strokeWidth={1.5} aria-hidden />
-                    ) : (
-                      <ArrowUpRightIcon size={16} />
-                    )}
-                  </IconButton>
-                </Stack>
-                <Typography variant="caption" color={theme.palette.primary.dark} sx={{ px: 4 }}>
-                  {t('home.services.items.05.description')}
-                </Typography>
-              </Stack>
-            </Stack>
+            ))}
           </Stack>
         </Column>
       </Grid>

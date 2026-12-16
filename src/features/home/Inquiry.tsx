@@ -1,51 +1,53 @@
+import { Box, Button, Divider, Stack, Typography } from '@mui/material';
+import { ArrowLeft, ArrowRight } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 import { Column } from '@/components/common/Column';
 import { Grid } from '@/components/common/Grid';
-import { useTranslation } from 'react-i18next';
-import { Box, Button, Divider, Stack, Typography } from '@mui/material';
 import { FieldLabel } from '@/components/Form/FormLabel';
 import { UnderlineField } from '@/components/Form/UnderlineField';
 import { useLanguage } from '@/hooks';
-import { ArrowLeft, ArrowRight } from 'lucide-react';
 
-export function Inquiry({ isDesktop }: { isDesktop: boolean }) {
+export function Inquiry() {
   const { t } = useTranslation();
   const { language } = useLanguage();
   const isFa = language === 'fa';
+  const Arrow = isFa ? ArrowLeft : ArrowRight;
+
   return (
     <Grid>
-      <Column xs={12} sm={8}>
+      <Column size={{ xs: 12, md: 5 }}>
         <Box
           component="img"
           src="/Inquiry.png"
           alt={t('home.inquiry.title')}
-          fetchPriority="low"
+          loading="lazy"
           sx={{
+            display: 'block',
             width: '100%',
-            maxHeight: '1040px',
+            maxHeight: 1040,
             objectFit: 'cover',
           }}
         />
       </Column>
-      <Column xs={12} sm={4}>
-        <Stack
-          spacing={4}
-          direction="column"
-          sx={{ px: isDesktop ? 8 : 4, pt: isDesktop ? 12 : 8 }}
-        >
-          <Stack spacing={2} direction="row" sx={{ alignItems: 'center' }}>
+
+      <Column size={{ xs: 12, md: 7 }}>
+        <Stack spacing={4} sx={{ px: { xs: 3, md: 6, lg: 8 }, py: { xs: 6, md: 10 } }}>
+          <Stack direction="row" spacing={2} sx={{ alignItems: 'center' }}>
             <Typography variant="caption" color="secondary">
               {t('home.inquiry.num')}
             </Typography>
-            <Typography variant="caption" color="primary">
+            <Typography variant="caption" color="text.secondary">
               {t('home.inquiry.label')}
             </Typography>
           </Stack>
-          <Typography variant="h3" sx={{ fontStyle: 'italic', maxWidth: '400px' }}>
+
+          <Typography variant="h3" sx={{ fontStyle: isFa ? 'normal' : 'italic', maxWidth: 400 }}>
             {t('home.inquiry.title')}
           </Typography>
-          <Typography variant="caption" sx={{ maxWidth: '400px' }}>
+          <Typography variant="caption" color="text.secondary" sx={{ maxWidth: 400 }}>
             {t('home.inquiry.description')}
           </Typography>
+
           <Box>
             <FieldLabel>{t('contactBody.formLabel')}</FieldLabel>
             <Divider sx={{ mt: 0.5, mb: { xs: 3.5, md: 4.5 } }} />
@@ -55,14 +57,14 @@ export function Inquiry({ isDesktop }: { isDesktop: boolean }) {
                 <Stack direction={{ xs: 'column', sm: 'row' }} spacing={3.5}>
                   <Box sx={{ flex: 1 }}>
                     <UnderlineField
-                      id="name"
+                      id="home-name"
                       label={t('contactBody.fields.name')}
                       placeholder={t('contactBody.placeholders.name')}
                     />
                   </Box>
                   <Box sx={{ flex: 1 }}>
                     <UnderlineField
-                      id="email"
+                      id="home-email"
                       label={t('contactBody.fields.email')}
                       placeholder={t('contactBody.placeholders.email')}
                     />
@@ -72,14 +74,14 @@ export function Inquiry({ isDesktop }: { isDesktop: boolean }) {
                 <Stack direction={{ xs: 'column', sm: 'row' }} spacing={3.5}>
                   <Box sx={{ flex: 1 }}>
                     <UnderlineField
-                      id="date"
+                      id="home-date"
                       label={t('contactBody.fields.date')}
                       placeholder={t('contactBody.placeholders.date')}
                     />
                   </Box>
                   <Box sx={{ flex: 1 }}>
                     <UnderlineField
-                      id="location"
+                      id="home-location"
                       label={t('contactBody.fields.location')}
                       placeholder={t('contactBody.placeholders.location')}
                     />
@@ -87,13 +89,13 @@ export function Inquiry({ isDesktop }: { isDesktop: boolean }) {
                 </Stack>
 
                 <UnderlineField
-                  id="occasion"
+                  id="home-occasion"
                   label={t('contactBody.fields.occasion')}
                   placeholder={t('contactBody.placeholders.occasion')}
                 />
 
                 <UnderlineField
-                  id="story"
+                  id="home-story"
                   label={t('contactBody.fields.story')}
                   placeholder={t('contactBody.placeholders.story')}
                   multiline
@@ -107,17 +109,13 @@ export function Inquiry({ isDesktop }: { isDesktop: boolean }) {
                 >
                   <Button
                     type="submit"
-                    size="small"
                     disabled
-                    endIcon={
-                      isFa ? (
-                        <ArrowLeft size={15} strokeWidth={1.5} aria-hidden />
-                      ) : (
-                        <ArrowRight size={15} strokeWidth={1.5} aria-hidden />
-                      )
-                    }
+                    endIcon={<Arrow size={15} strokeWidth={1.5} aria-hidden />}
                     sx={{
-                      borderRadius: 2,
+                      px: 3.5,
+                      py: 1.75,
+                      minHeight: 56,
+                      borderRadius: 0,
                       bgcolor: 'primary.main',
                       color: 'primary.contrastText',
                       fontFamily: 'inherit',

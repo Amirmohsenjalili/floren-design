@@ -23,7 +23,7 @@ export function Story() {
         <Stack
           direction={{ xs: 'column', md: 'row' }}
           spacing={{ xs: 0, md: 8 }}
-          alignItems="flex-start"
+          sx={{ alignItems: 'flex-start' }}
         >
           <Box sx={{ flex: 1, minWidth: 0, width: '100%' }}>
             <Typography

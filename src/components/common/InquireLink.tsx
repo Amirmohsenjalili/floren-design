@@ -1,5 +1,5 @@
 import { Box, Typography } from '@mui/material';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpLeft, ArrowUpRight } from 'lucide-react';
 import { Link as RouterLink } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { ROUTES } from '@/constants/routes';
@@ -9,11 +9,12 @@ interface InquireLinkProps {
   onNavigate?: () => void;
 }
 
-/** Pencil Inquire CTA — label + arrow-up-right */
+/** Pencil Inquire CTA — label + directional arrow. */
 export function InquireLink({ onNavigate }: InquireLinkProps) {
   const { t } = useTranslation();
   const { language } = useLanguage();
   const isFa = language === 'fa';
+  const Arrow = isFa ? ArrowUpLeft : ArrowUpRight;
 
   return (
     <Box
@@ -53,7 +54,7 @@ export function InquireLink({ onNavigate }: InquireLinkProps) {
       >
         {t('actions.inquire')}
       </Typography>
-      <ArrowUpRight size={13} strokeWidth={1.5} aria-hidden />
+      <Arrow size={13} strokeWidth={1.5} aria-hidden />
     </Box>
   );
 }
