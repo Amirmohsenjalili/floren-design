@@ -16,7 +16,7 @@
     "deploy": "pnpm build && wrangler deploy"
   },
   "engines": {
-    "node": ">=20.11.0"
+    "node": ">=22.19.0"
   },
   "packageManager": "pnpm@10.11.1",
   "dependencies": {
