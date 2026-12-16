@@ -9,14 +9,9 @@
     "work": "Work",
     "aboutUs": "About Us",
     "services": "Services",
-    "process": "Process",
-    "journal": "Journal",
     "menu": "Menu",
     "close": "Close",
-    "home": "Home",
-    "portfolio": "Work",
-    "about": "About Us",
-    "contact": "Inquire"
+    "home": "Home"
   },
   "actions": {
     "inquire": "Inquire",
@@ -33,7 +28,6 @@
     "enquiries": "Connect us",
     "navigate": "Navigate",
     "follow": "Follow",
-    "addressLine1": "",
     "addressLine2": "Tehran, Iran",
     "phone": "+98 991 20 44 915",
     "emailAtelier": "amirmohsen.jalili2016@gmail.com",
@@ -41,23 +35,13 @@
     "selectedWork": "Selected Work",
     "aboutUs": "About Us",
     "services": "Services",
-    "process": "Process",
     "instagram": "Instagram",
-    "pinterest": "Pinterest",
-    "journal": "Journal",
     "copyright": "© 2025 Floren Design — All rights reserved",
     "copyrightShort": "© 2025 Floren Design",
     "locations": "Tehran ·  · By appointment only",
     "credit": "Designed in studio — 2025"
   },
-  "cta": {
-    "eyebrow": "Commissions — 2026",
-    "headline": "Every project starts with a conversation and a clear, agreed price.",
-    "link": "Begin an inquiry",
-    "note": "We take on a limited number of events each year, and summer dates tend to book up first."
-  },
   "scaffold": {
-    "title": "Page scaffolding",
     "description": "This is a temporary placeholder. Visual implementation will follow the finalized Pencil designs.",
     "home": "Home",
     "portfolio": "Portfolio",
@@ -65,8 +49,6 @@
     "services": "Services",
     "about": "About",
     "contact": "Contact",
-    "process": "Process",
-    "journal": "Journal",
     "notFound": "Page not found",
     "notFoundHint": "The page you are looking for does not exist.",
     "backHome": "Back to home"
@@ -101,24 +83,6 @@
       "index": "Replies within three working days",
       "title": "Begin a\nconversation.",
       "intro": "Tell us the date, the venue and roughly how many guests. Amirmohsen reads every message and replies within three working days."
-    },
-    "process": {
-      "label": "Process",
-      "index": "Four steps   /   One commission",
-      "title": "How a commission\nunfolds.",
-      "intro": "From the first conversation to the morning after — the same sequence for every project."
-    },
-    "journal": {
-      "label": "Journal",
-      "index": "Notes from the atelier",
-      "title": "Notes from\nthe work.",
-      "intro": "Short pieces on rooms, seasons and the making of an installation."
-    },
-    "home": {
-      "label": "Home",
-      "index": "Tehran — ",
-      "title": "Floren\nDesign.",
-      "intro": "Visual home will follow the finalized Pencil design."
     }
   },
   "beforeYouWrite": {
@@ -265,7 +229,6 @@
       "title": "From the first idea\n to the final detail.",
       "description": "Every event is different, but our approach is always personal. We guide you through each step to make the experience simple, clear, and enjoyable.",
       "summary": "Your date deserves thoughtful planning.",
-      "finalSummery": "Whether you have a clear vision or just the beginning of an idea, we'd love to hear about it.",
       "items": {
         "01": {
           "index": "I",
@@ -287,14 +250,14 @@
           "title": "After",
           "description": "After the celebration, we take care of the final details so you can enjoy the memories without worrying about the cleanup."
         }
-      }
+      },
+      "finalSummary": "Whether you have a clear vision or just the beginning of an idea, we'd love to hear about it."
     },
     "inquiry": {
       "label": "CONTACT US",
       "num": "05",
       "title": "Tell us about your day and your venue.",
-      "description": "Send the date, the venue and the number of guests. we replies within three working days with a budget range, before any meeting.",
-      "summery": "WE REPLY TO EVERY CONTACT US WITHIN THREE WORKING DAYS"
+      "description": "Send the date, the venue and the number of guests. we replies within three working days with a budget range, before any meeting."
     }
   },
   "services": {
@@ -556,14 +519,6 @@
     "contact": {
       "title": "Contact — Floren Design",
       "description": "Start a conversation about your floral event design."
-    },
-    "process": {
-      "title": "Process — Floren Design",
-      "description": "How Floren Design approaches each floral commission."
-    },
-    "journal": {
-      "title": "Journal — Floren Design",
-      "description": "Notes and stories from the Floren Design studio."
     },
     "notFound": {
       "title": "Not found — Floren Design",

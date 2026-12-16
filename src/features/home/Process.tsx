@@ -1,7 +1,6 @@
-import { Box, Container, Stack, Typography } from '@mui/material';
+import { Box, Stack, Typography } from '@mui/material';
 import { useTranslation } from 'react-i18next';
-import { Column } from '@/components/common/Column';
-import { Grid } from '@/components/common/Grid';
+import { Container } from '@/components/common';
 
 const STEP_KEYS = ['01', '02', '03', '04'] as const;
 
@@ -46,33 +45,40 @@ export function Process() {
             </Typography>
           </Stack>
 
-          <Grid spacing={2} sx={{ pt: 4, borderTop: '1px solid', borderColor: 'divider' }}>
+          <Box
+            sx={{
+              display: 'grid',
+              gridTemplateColumns: { xs: '1fr', sm: '1fr 1fr', md: 'repeat(4, minmax(0, 1fr))' },
+              gap: 2,
+              pt: 4,
+              borderTop: '1px solid',
+              borderColor: 'divider',
+            }}
+          >
             {STEP_KEYS.map((key) => (
-              <Column key={key} size={{ xs: 12, sm: 6, md: 3 }}>
-                <Stack spacing={2}>
-                  <Box
-                    component="img"
-                    src={`/process-${key}.png`}
-                    alt={t(`home.process.items.${key}.title`)}
-                    loading="lazy"
-                    sx={{
-                      display: 'block',
-                      width: '100%',
-                      aspectRatio: '300 / 210',
-                      objectFit: 'cover',
-                    }}
-                  />
-                  <Typography variant="body1" color="secondary">
-                    {t(`home.process.items.${key}.index`)}
-                  </Typography>
-                  <Typography variant="h4">{t(`home.process.items.${key}.title`)}</Typography>
-                  <Typography variant="caption" color="text.secondary">
-                    {t(`home.process.items.${key}.description`)}
-                  </Typography>
-                </Stack>
-              </Column>
+              <Stack key={key} spacing={2}>
+                <Box
+                  component="img"
+                  src={`/process-${key}.png`}
+                  alt={t(`home.process.items.${key}.title`)}
+                  loading="lazy"
+                  sx={{
+                    display: 'block',
+                    width: '100%',
+                    aspectRatio: '300 / 210',
+                    objectFit: 'cover',
+                  }}
+                />
+                <Typography variant="body1" color="secondary">
+                  {t(`home.process.items.${key}.index`)}
+                </Typography>
+                <Typography variant="h4">{t(`home.process.items.${key}.title`)}</Typography>
+                <Typography variant="caption" color="text.secondary">
+                  {t(`home.process.items.${key}.description`)}
+                </Typography>
+              </Stack>
             ))}
-          </Grid>
+          </Box>
 
           <Stack
             direction={{ xs: 'column', md: 'row' }}
@@ -83,7 +89,7 @@ export function Process() {
               {t('home.process.summary')}
             </Typography>
             <Typography variant="caption" color="text.secondary">
-              {t('home.process.finalSummery')}
+              {t('home.process.finalSummary')}
             </Typography>
           </Stack>
         </Stack>

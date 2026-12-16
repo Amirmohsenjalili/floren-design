@@ -1,24 +1,21 @@
-//ُTODO: need implement details project
 import { Box, Typography } from '@mui/material';
 import { useTranslation } from 'react-i18next';
-// import { Link as RouterLink } from 'react-router-dom';
 import { Container, ImageFrame } from '@/components/common';
-// import { portfolioDetailPath } from '@/constants/routes';
 import { useLanguage } from '@/hooks';
 
 const PROJECTS = [
-  { id: '01', slug: 'villa-aurelia', image: '/portfolio/01.png' },
-  { id: '02', slug: 'the-olive-room', image: '/portfolio/02.png' },
-  { id: '03', slug: 'palazzo-nero', image: '/portfolio/03.png' },
-  { id: '04', slug: 'stillness-in-white', image: '/portfolio/04.png' },
-  { id: '05', slug: 'the-long-table', image: '/portfolio/05.png' },
-  { id: '06', slug: 'ceremony-of-light', image: '/portfolio/06.png' },
-  { id: '07', slug: 'casa-livia', image: '/portfolio/07.png' },
-  { id: '08', slug: 'a-garden-indoors', image: '/portfolio/08.png' },
-  { id: '09', slug: 'nine-branches', image: '/portfolio/09.png' },
+  { id: '01', image: '/portfolio/01.png' },
+  { id: '02', image: '/portfolio/02.png' },
+  { id: '03', image: '/portfolio/03.png' },
+  { id: '04', image: '/portfolio/04.png' },
+  { id: '05', image: '/portfolio/05.png' },
+  { id: '06', image: '/portfolio/06.png' },
+  { id: '07', image: '/portfolio/07.png' },
+  { id: '08', image: '/portfolio/08.png' },
+  { id: '09', image: '/portfolio/09.png' },
 ] as const;
 
-/** Pencil Portfolio Gallery — project grid without filter tabs (u68RU / TFACs / O986Bm). */
+/** Pencil Portfolio Gallery — project grid without filter tabs. */
 export function Gallery() {
   const { t } = useTranslation();
   const { language } = useLanguage();
@@ -51,28 +48,14 @@ export function Gallery() {
           {PROJECTS.map((project) => (
             <Box key={project.id} component="li">
               <Box
-                // component={RouterLink}
-                // to={portfolioDetailPath(project.slug)}
                 sx={{
                   display: 'block',
-                  textDecoration: 'none',
                   color: 'inherit',
-                  transition: (theme) =>
-                    theme.transitions.create('opacity', {
-                      duration: theme.transitions.duration.short,
-                    }),
-                  '&:hover': { opacity: 0.88 },
-                  '&:focus-visible': {
-                    outline: '1px solid',
-                    outlineColor: 'primary.main',
-                    outlineOffset: 4,
-                  },
                 }}
               >
                 <ImageFrame
                   src={project.image}
                   alt={t(`portfolio.gallery.items.${project.id}.title`)}
-                  // ratio={project.ratio}
                 />
                 <Typography
                   component="p"

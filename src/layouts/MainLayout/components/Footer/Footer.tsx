@@ -6,9 +6,7 @@ import { Container, LanguageSwitcher } from '@/components/common';
 import {
   CONTACT_INFO,
   FOOTER_FOLLOW,
-  FOOTER_FOLLOW_MOBILE,
   FOOTER_NAVIGATE,
-  FOOTER_NAVIGATE_MOBILE,
   type FooterNavItem,
 } from '@/constants/navigation';
 import { useLanguage } from '@/hooks';
@@ -285,27 +283,13 @@ export function Footer() {
 
           <FooterColumn label={t('footer.navigate')}>
             {FOOTER_NAVIGATE.map((item) => (
-              <Box key={item.labelKey} sx={{ display: { xs: 'none', md: 'block' } }}>
-                <FooterTextLink item={item} />
-              </Box>
-            ))}
-            {FOOTER_NAVIGATE_MOBILE.map((item) => (
-              <Box key={`mobile-${item.labelKey}`} sx={{ display: { xs: 'block', md: 'none' } }}>
-                <FooterTextLink item={item} />
-              </Box>
+              <FooterTextLink key={item.labelKey} item={item} />
             ))}
           </FooterColumn>
 
           <FooterColumn label={t('footer.follow')}>
             {FOOTER_FOLLOW.map((item) => (
-              <Box key={item.labelKey} sx={{ display: { xs: 'none', md: 'block' } }}>
-                <FooterTextLink item={item} />
-              </Box>
-            ))}
-            {FOOTER_FOLLOW_MOBILE.map((item) => (
-              <Box key={`mobile-${item.labelKey}`} sx={{ display: { xs: 'block', md: 'none' } }}>
-                <FooterTextLink item={item} />
-              </Box>
+              <FooterTextLink key={item.labelKey} item={item} />
             ))}
           </FooterColumn>
         </Box>

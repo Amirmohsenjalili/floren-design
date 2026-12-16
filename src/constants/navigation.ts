@@ -32,19 +32,6 @@ export const FOOTER_FOLLOW: FooterNavItem[] = [
   },
 ];
 
-export const FOOTER_FOLLOW_MOBILE: FooterNavItem[] = [
-  {
-    labelKey: 'footer.instagram',
-    href: 'https://www.instagram.com/theflorendesign?evlk=cHQ5M29wZWdnbzR0',
-  },
-];
-
-export const FOOTER_NAVIGATE_MOBILE: FooterNavItem[] = [
-  { labelKey: 'footer.selectedWork', path: ROUTES.portfolio },
-  { labelKey: 'footer.aboutUs', path: ROUTES.about },
-  { labelKey: 'footer.services', path: ROUTES.services },
-];
-
 export const SOCIAL_LINKS = {
   instagram: 'https://www.instagram.com/theflorendesign?evlk=cHQ5M29wZWdnbzR0',
 } as const;

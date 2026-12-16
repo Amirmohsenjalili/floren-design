@@ -1,15 +1,10 @@
 export { Container } from './Container';
-export type { ContainerProps } from './Container';
 export { PageWrapper } from './PageWrapper';
 export { LanguageSwitcher } from './LanguageSwitcher';
 export { ThemeSwitcher } from './ThemeSwitcher';
 export { Logo } from './Logo';
-export { TextLink } from './TextLink';
-export type { TextLinkProps } from './TextLink';
 export { InquireLink } from './InquireLink';
 export { PageHeader } from './PageHeader';
-export type { PageHeaderProps } from './PageHeader';
 export { CommissionCta } from './CommissionCta';
-export type { CommissionCtaProps } from './CommissionCta';
 export { Divider } from './Divider';
 export { ImageFrame } from './ImageFrame';

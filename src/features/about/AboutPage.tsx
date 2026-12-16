@@ -1,12 +1,12 @@
 import { useTranslation } from 'react-i18next';
 import { CommissionCta, PageHeader, PageWrapper } from '@/components/common';
 import { AtelierImage } from './AtelierImage';
+import { Milestones } from './Milestones';
 import { Philosophy } from './Philosophy';
+import { Press } from './Press';
 import { Story } from './Story';
 
-/**
- * About page — Pencil About (header → atelier → story → philosophy → milestones → press → CTA).
- */
+/** About page — Pencil About (header → atelier → story → philosophy → milestones → press → CTA). */
 export function AboutPage() {
   const { t } = useTranslation();
 
@@ -25,6 +25,8 @@ export function AboutPage() {
       <AtelierImage />
       <Story />
       <Philosophy />
+      <Milestones />
+      <Press />
       <CommissionCta
         eyebrow={t('commissionCta.about.eyebrow')}
         headline={t('commissionCta.about.headline')}

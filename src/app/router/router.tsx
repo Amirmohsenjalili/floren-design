@@ -3,7 +3,7 @@ import { lazy, Suspense, type ReactNode } from 'react';
 import { createBrowserRouter } from 'react-router-dom';
 import { LoadingFallback } from '@/components/feedback';
 import { MainLayout } from '@/layouts/MainLayout';
-import { ROUTES } from './routes';
+import { ROUTES } from '@/constants/routes';
 
 const HomePage = lazy(() => import('@/features/home').then((m) => ({ default: m.HomePage })));
 const PortfolioPage = lazy(() =>

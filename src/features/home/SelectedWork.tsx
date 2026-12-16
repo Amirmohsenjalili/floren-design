@@ -1,12 +1,34 @@
-import { Column } from '@/components/common/Column';
-import { Grid } from '@/components/common/Grid';
-import { useLanguage } from '@/hooks';
-import { Box, Container, Stack, Typography } from '@mui/material';
-import { Link as RouterLink } from 'react-router-dom';
-
-import { useTranslation } from 'react-i18next';
+import { Box, Stack, Typography } from '@mui/material';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
+import { Link as RouterLink } from 'react-router-dom';
+import { Container } from '@/components/common';
 import { ROUTES } from '@/constants/routes';
+import { useLanguage } from '@/hooks';
+
+function WorkMeta({
+  index,
+  title,
+  description,
+  height,
+}: {
+  index: string;
+  title: string;
+  description: string;
+  height?: string | { md?: string };
+}) {
+  return (
+    <Stack spacing={2} sx={{ justifyContent: 'space-between', height }}>
+      <Typography variant="caption" color="secondary">
+        {index}
+      </Typography>
+      <Stack spacing={2}>
+        <Typography variant="h2">{title}</Typography>
+        <Typography variant="body1">{description}</Typography>
+      </Stack>
+    </Stack>
+  );
+}
 
 export function SelectedWork() {
   const { t } = useTranslation();
@@ -74,6 +96,7 @@ export function SelectedWork() {
             </Typography>
           ) : null}
         </Box>
+
         <Box
           aria-hidden
           sx={{
@@ -83,117 +106,102 @@ export function SelectedWork() {
             mb: { xs: 3.5, md: 5.5 },
           }}
         />
-        <Grid spacing={4}>
-          <Column size={{ xs: 12, md: 8 }}>
-            <Box
-              component="img"
-              src="/home-hero.png"
-              alt={t('home.selectedWork.items.01.title')}
-              loading="lazy"
-              sx={{
-                display: 'block',
-                width: '100%',
-                height: '80%',
-                objectFit: 'cover',
-              }}
-            />
-          </Column>
-          <Column size={{ xs: 12, md: 4 }}>
-            <Stack spacing={2} sx={{ justifyContent: 'space-between', height: { md: '80%' } }}>
-              <Typography variant="caption" color="secondary">
-                {t('home.selectedWork.items.01.index')}
-              </Typography>
-              <Stack spacing={2}>
-                <Typography variant="h2">{t('home.selectedWork.items.01.title')}</Typography>
-                <Typography variant="body1">
-                  {t('home.selectedWork.items.01.description')}
-                </Typography>
-              </Stack>
-            </Stack>
-          </Column>
-          <Column size={{ xs: 12, md: 3 }}>
-            <Stack spacing={2} sx={{ justifyContent: 'space-between', height: '90%' }}>
-              <Typography variant="caption" color="secondary">
-                {t('home.selectedWork.items.02.index')}
-              </Typography>
-              <Stack spacing={2}>
-                <Typography variant="h2">{t('home.selectedWork.items.02.title')}</Typography>
-                <Typography variant="body1">
-                  {t('home.selectedWork.items.02.description')}
-                </Typography>
-              </Stack>
-            </Stack>
-          </Column>
-          <Column size={{ xs: 12, md: 3 }}>
-            <Box
-              component="img"
-              src="/selected-3.png"
-              alt={t('home.hero.imageAlt')}
-              fetchPriority="high"
-              sx={{
-                display: 'block',
-                width: '100%',
-                height: '90%',
-                objectFit: 'cover',
-              }}
-            />
-          </Column>
 
-          <Column size={{ xs: 12, md: 3 }}>
-            <Box
-              component="img"
-              src="/selected-2.png"
-              alt={t('home.hero.imageAlt')}
-              fetchPriority="high"
-              sx={{
-                display: 'block',
-                width: '100%',
-                height: '80%',
-                objectFit: 'cover',
-              }}
+        <Box
+          sx={{
+            display: 'grid',
+            gridTemplateColumns: { xs: '1fr', md: 'repeat(12, minmax(0, 1fr))' },
+            gap: 4,
+          }}
+        >
+          <Box
+            component="img"
+            src="/home-hero.png"
+            alt={t('home.selectedWork.items.01.title')}
+            loading="lazy"
+            sx={{
+              display: 'block',
+              gridColumn: { md: 'span 8' },
+              width: '100%',
+              height: '80%',
+              objectFit: 'cover',
+            }}
+          />
+          <Box sx={{ gridColumn: { md: 'span 4' } }}>
+            <WorkMeta
+              index={t('home.selectedWork.items.01.index')}
+              title={t('home.selectedWork.items.01.title')}
+              description={t('home.selectedWork.items.01.description')}
+              height={{ md: '80%' }}
             />
-          </Column>
-          <Column size={{ xs: 12, md: 3 }}>
-            <Stack spacing={2} sx={{ justifyContent: 'space-between', height: '80%' }}>
-              <Typography variant="caption" color="secondary">
-                {t('home.selectedWork.items.03.index')}
-              </Typography>
-              <Stack spacing={2}>
-                <Typography variant="h2">{t('home.selectedWork.items.03.title')}</Typography>
-                <Typography variant="body1">
-                  {t('home.selectedWork.items.03.description')}
-                </Typography>
-              </Stack>
-            </Stack>
-          </Column>
-          <Column size={{ xs: 12, md: 6 }}>
-            <Stack spacing={2} sx={{ justifyContent: 'space-between', height: '70%' }}>
-              <Typography variant="caption" color="secondary">
-                {t('home.selectedWork.items.04.index')}
-              </Typography>
-              <Stack spacing={2}>
-                <Typography variant="h2">{t('home.selectedWork.items.04.title')}</Typography>
-                <Typography variant="body1">
-                  {t('home.selectedWork.items.04.description')}
-                </Typography>
-              </Stack>
-            </Stack>
-          </Column>
-          <Column size={{ xs: 12, md: 6 }}>
-            <Box
-              component="img"
-              src="/selected-4.png"
-              alt={t('home.hero.imageAlt')}
-              fetchPriority="high"
-              sx={{
-                display: 'block',
-                width: '100%',
-                height: '70%',
-                objectFit: 'cover',
-              }}
+          </Box>
+
+          <Box sx={{ gridColumn: { md: 'span 3' } }}>
+            <WorkMeta
+              index={t('home.selectedWork.items.02.index')}
+              title={t('home.selectedWork.items.02.title')}
+              description={t('home.selectedWork.items.02.description')}
+              height="90%"
             />
-          </Column>
-        </Grid>
+          </Box>
+          <Box
+            component="img"
+            src="/selected-3.png"
+            alt={t('home.selectedWork.items.02.title')}
+            loading="lazy"
+            sx={{
+              display: 'block',
+              gridColumn: { md: 'span 3' },
+              width: '100%',
+              height: '90%',
+              objectFit: 'cover',
+            }}
+          />
+          <Box
+            component="img"
+            src="/selected-2.png"
+            alt={t('home.selectedWork.items.03.title')}
+            loading="lazy"
+            sx={{
+              display: 'block',
+              gridColumn: { md: 'span 3' },
+              width: '100%',
+              height: '80%',
+              objectFit: 'cover',
+            }}
+          />
+          <Box sx={{ gridColumn: { md: 'span 3' } }}>
+            <WorkMeta
+              index={t('home.selectedWork.items.03.index')}
+              title={t('home.selectedWork.items.03.title')}
+              description={t('home.selectedWork.items.03.description')}
+              height="80%"
+            />
+          </Box>
+
+          <Box sx={{ gridColumn: { md: 'span 6' } }}>
+            <WorkMeta
+              index={t('home.selectedWork.items.04.index')}
+              title={t('home.selectedWork.items.04.title')}
+              description={t('home.selectedWork.items.04.description')}
+              height="70%"
+            />
+          </Box>
+          <Box
+            component="img"
+            src="/selected-4.png"
+            alt={t('home.selectedWork.items.04.title')}
+            loading="lazy"
+            sx={{
+              display: 'block',
+              gridColumn: { md: 'span 6' },
+              width: '100%',
+              height: '70%',
+              objectFit: 'cover',
+            }}
+          />
+        </Box>
+
         <Box
           sx={{
             mb: { xs: 4 },
@@ -201,6 +209,7 @@ export function SelectedWork() {
             borderColor: 'divider',
           }}
         />
+
         <Box
           component={RouterLink}
           to={ROUTES.portfolio}

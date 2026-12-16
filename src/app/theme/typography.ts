@@ -1,4 +1,4 @@
-import type { Theme, TypographyVariantsOptions } from '@mui/material/styles';
+import type { TypographyVariantsOptions } from '@mui/material/styles';
 import { fontFamilies } from './tokens';
 import type { AppLanguage } from '@/app/config/appConfig';
 
@@ -100,16 +100,5 @@ export function createTypography(language: AppLanguage): TypographyVariantsOptio
       letterSpacing: isFa ? '0.04em' : '0.12em',
       textTransform: isFa ? 'none' : 'uppercase',
     },
-  };
-}
-
-/** Navigation label style — use via theme.typography or sx */
-export function getNavTypography(theme: Theme) {
-  return {
-    fontFamily: theme.typography.fontFamily,
-    fontWeight: 400,
-    fontSize: '0.6875rem',
-    letterSpacing: theme.direction === 'rtl' ? '0' : '0.14em',
-    textTransform: theme.direction === 'rtl' ? ('none' as const) : ('uppercase' as const),
   };
 }

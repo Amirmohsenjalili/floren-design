@@ -9,7 +9,3 @@ export const ROUTES = {
   about: '/about',
   contact: '/contact',
 } as const;
-
-export function portfolioDetailPath(slug: string) {
-  return `/portfolio/${slug}`;
-}

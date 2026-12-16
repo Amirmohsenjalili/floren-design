@@ -1,6 +1,5 @@
 import type { ReactNode } from 'react';
 import { LanguageProvider } from './LanguageProvider';
-import { QueryProvider } from './QueryProvider';
 import { ThemeProvider } from './ThemeProvider';
 
 interface AppProvidersProps {
@@ -9,10 +8,8 @@ interface AppProvidersProps {
 
 export function AppProviders({ children }: AppProvidersProps) {
   return (
-    <QueryProvider>
-      <LanguageProvider>
-        <ThemeProvider>{children}</ThemeProvider>
-      </LanguageProvider>
-    </QueryProvider>
+    <LanguageProvider>
+      <ThemeProvider>{children}</ThemeProvider>
+    </LanguageProvider>
   );
 }
