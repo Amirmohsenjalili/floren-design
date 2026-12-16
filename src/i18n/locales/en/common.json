@@ -30,7 +30,7 @@
   },
   "footer": {
     "atelier": "Atelier",
-    "enquiries": "Enquiries",
+    "enquiries": "Connect us",
     "navigate": "Navigate",
     "follow": "Follow",
     "addressLine1": "",
@@ -97,7 +97,7 @@
       "intro": "Six people in Tehran, a studio in , and twelve commissions a year."
     },
     "contact": {
-      "label": "Inquiry",
+      "label": "CONTACT US",
       "index": "Replies within three working days",
       "title": "Begin a\nconversation.",
       "intro": "Tell us the date, the venue and roughly how many guests. Amirmohsen reads every message and replies within three working days."
@@ -143,7 +143,7 @@
     "hours": "Hours",
     "hoursLine1": "Saturday — Thursday, 10:00 — 18:00",
     "hoursLine2": "By appointment only",
-    "formLabel": "Inquiry form",
+    "formLabel": "CONTACT US form",
     "fields": {
       "name": "Your name",
       "email": "Email",
@@ -160,7 +160,7 @@
       "occasion": "Wedding · Celebration · Memorial · Styling",
       "story": "A few lines about the day, the room and the feeling you are after."
     },
-    "submit": "Send inquiry",
+    "submit": "Send",
     "submitNote": "or write to amirmohsen.jalili2016@gmail.com",
     "signoff": "With care, always.",
     "imageAlt": "Atelier floral arrangement"
@@ -212,88 +212,89 @@
     },
     "noteWork": {
       "label": "A NOTE ON THE WORK",
-      "title": "The flowers last five days. The room is remembered for years.",
-      "description": "Every installation is built on site by the team that designed it."
+      "title": "Let's create something worth remembering.",
+      "description": "Every meaningful occasion deserves more than beautiful flowers. It deserves an atmosphere that feels personal, thoughtful, and uniquely yours."
     },
     "aboutUs": {
       "num": "02",
       "label": "ABOUT US",
-      "title": "We design from the room outward: the doorway guests walk through, , the table where the evening actually happens.",
-      "body": "Floren was founded in Tehran in 2014 by Amirmohsen Jalili, after ten years designing gardens and interiors with architects. We are six people, and we take on twelve commissions a year — a calendar we keep small on purpose.",
-      "description": "We buy from four growers we know by name, and we cut and condition every stem ourselves. Nothing is subcontracted, which is why we can tell you exactly what will be on your table three months from now.",
+      "title": "We bring every detail together to create a space that feels as beautiful as the moments shared within it.",
+      "body": "At Floren, we believe the smallest details can make the biggest difference. From the first impression at the entrance to the flowers on each table, we bring every element together to create a space that feels harmonious, welcoming, and unforgettable.",
+      "description": "We take the time to understand your ideas, your venue, and the feeling you want your guests to experience. Then we turn those details into a floral design that tells your story.",
+      "body2": "Floren's story began in 2014 at Tashrifat Farsi, located on Kollahdooz Street in Gholhak, Tehran. It started with a fresh perspective on beauty, personal style, and the art of transforming spaces. Our journey began with learning and professional training, building a foundation of knowledge and experience. Through our early designs and projects, we gradually turned what we learned into practice, bringing our ideas to life through floral design and event styling. From the beginning, we believed that beauty lives in the details and that every occasion deserves its own identity and story. This belief has inspired us to continually grow, explore new techniques, and embrace contemporary design approaches from around the world. Today, Floren carries that journey forward — shaped by creativity, experience, continuous learning, and a passion for creating beautiful and memorable spaces. We remain curious, open to new ideas, and committed to evolving, because we believe that the art of beauty never stands still.",
       "founder": "Amirmohsen Jalili",
       "role": "FOUNDER & CREATIVE DIRECTOR"
     },
     "services": {
       "num": "03",
       "label": "SERVICES",
-      "title": "A vocabulary\nof occasions.",
-      "description": "From one bouquet to a full ceremony, everything is drawn in the studio and installed by our own team.",
+      "title": "Designed around\nyour moments.",
+      "description": "From intimate gatherings to unforgettable celebrations, we create floral arrangements and event settings that feel naturally connected to the occasion.",
       "imgDec": "ATELIER — TEHRAN, 2025",
       "items": {
         "01": {
           "num": "01",
           "title": "Weddings & Ceremonies",
-          "description": "The arch, the aisle, the bouquets and the head table — designed as one set, so nothing looks borrowed from another wedding."
+          "description": "A day filled with meaningful moments deserves a setting just as special. From the ceremony backdrop and bridal flowers to the aisle and reception tables, every detail is thoughtfully designed to bring your vision to life."
         },
         "02": {
           "num": "02",
           "title": "Private Celebrations",
-          "description": "Low flowers and candles for long tables, so people can see each other across them. Dinners from ten to a hundred guests."
+          "description": "Birthdays, anniversaries, family gatherings, and special dinners deserve their own atmosphere. We create warm and beautiful settings that make every moment feel a little more special."
         },
         "03": {
           "num": "03",
           "title": "Memorial Ceremonies",
-          "description": "White, silver and pale blue, arranged low and quiet. We install the evening before and return the next morning."
+          "description": "Some moments call for simplicity, grace, and quiet beauty. We create thoughtful floral arrangements that express respect, love, and remembrance with care and sensitivity."
         },
         "04": {
           "num": "04",
           "title": "Event Styling",
-          "description": "Linen, tableware, candles and flowers chosen together — one palette from the entrance to the last table."
+          "description": "Beautiful events are made of details that work together. We bring flowers, fabrics, table settings, candles, and decorative elements into one cohesive design that reflects your style."
         },
         "05": {
           "num": "05",
           "title": "Balloon Installations",
-          "description": "Sculptural balloon pieces on a hidden frame, matte finish, matched to your palette. For launches, birthdays and brand events."
+          "description": "From playful celebrations to elegant brand events, our balloon installations add a distinctive touch to your space. Each design is created to complement your event's colors, mood, and overall aesthetic."
         }
       }
     },
     "process": {
       "num": "04",
       "label": "OUR PROCESS",
-      "title": "How it works,\n in four steps.",
-      "description": "Most commissions take four to six weeks from first call to installation. Peak dates are usually taken six to nine months ahead.",
-      "summary": "COMMISSIONS TYPICALLY BEGIN SIX TO TWELVE MONTHS IN ADVANCE",
-      "finalSummery": "Twelve commissions a year — that is the whole calendar.",
+      "title": "From the first idea\n to the final detail.",
+      "description": "Every event is different, but our approach is always personal. We guide you through each step to make the experience simple, clear, and enjoyable.",
+      "summary": "Your date deserves thoughtful planning.",
+      "finalSummery": "Whether you have a clear vision or just the beginning of an idea, we'd love to hear about it.",
       "items": {
         "01": {
           "index": "I",
           "title": "Conversation",
-          "description": "A 40-minute call or a studio visit. Bring the date, the venue and an approximate guest count."
+          "description": "We start by getting to know you, your ideas, and the occasion. Share your date, venue, approximate guest count, and any inspiration you have in mind."
         },
         "02": {
           "index": "II",
           "title": "Composition",
-          "description": "Within a week you get a drawn concept, a fixed price and a stem count. Two rounds of changes are included."
+          "description": "We turn your ideas into a thoughtful design proposal, bringing together colors, flowers, materials, and details that suit your event and your budget."
         },
         "03": {
           "index": "III",
           "title": "Installation",
-          "description": "We build on site the day before, in the room's own light, and check every table before guests arrive."
+          "description": "Once everything is approved, our team takes care of the setup and styling, making sure every detail comes together beautifully before your guests arrive."
         },
         "04": {
           "index": "IV",
           "title": "After",
-          "description": "We return the next morning to clear everything, and send the photographs two weeks later."
+          "description": "After the celebration, we take care of the final details so you can enjoy the memories without worrying about the cleanup."
         }
       }
     },
     "inquiry": {
-      "label": "INQUIRY",
+      "label": "CONTACT US",
       "num": "05",
       "title": "Tell us about your day and your venue.",
-      "description": "Send the date, the venue and the number of guests. Amirmohsen replies within three working days with a budget range, before any meeting.",
-      "summery": "WE REPLY TO EVERY INQUIRY WITHIN THREE WORKING DAYS"
+      "description": "Send the date, the venue and the number of guests. we replies within three working days with a budget range, before any meeting.",
+      "summery": "WE REPLY TO EVERY CONTACT US WITHIN THREE WORKING DAYS"
     }
   },
   "services": {
@@ -509,25 +510,25 @@
     "portfolio": {
       "eyebrow": "Commissions — 2026",
       "headline": "Every commission begins with a conversation — and a fixed price.",
-      "linkLabel": "Begin an inquiry",
+      "linkLabel": "Begin a contact us",
       "note": "Twelve commissions a year; summer Saturdays go first."
     },
     "portfolioDetail": {
       "eyebrow": "This commission",
       "headline": "A project like this begins with one conversation — and a fixed price.",
-      "linkLabel": "Begin an inquiry",
+      "linkLabel": "Begin a contact us",
       "note": "Ask for the next available Saturday."
     },
     "services": {
       "eyebrow": "Ready to begin",
       "headline": "Choose a service, then tell us the date and the room.",
-      "linkLabel": "Begin an inquiry",
+      "linkLabel": "Begin a contact us",
       "note": "Quoted as a fixed price after the first visit."
     },
     "about": {
       "eyebrow": "Work with the studio",
       "headline": "Twelve commissions a year. Ask for the next open Saturday.",
-      "linkLabel": "Begin an inquiry",
+      "linkLabel": "Begin a contact us",
       "note": "Replies within three working days."
     }
   },

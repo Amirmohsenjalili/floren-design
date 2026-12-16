@@ -38,10 +38,7 @@ export function AboutUs() {
             <Typography variant="caption" color="secondary">
               {t('home.aboutUs.num')}
             </Typography>
-            <Box
-              aria-hidden
-              sx={{ width: 26, height: 1, bgcolor: 'rgba(179, 185, 162, 0.4)' }}
-            />
+            <Box aria-hidden sx={{ width: 26, height: 1, bgcolor: 'rgba(179, 185, 162, 0.4)' }} />
             <Typography variant="caption" sx={{ color: '#B3B9A2' }}>
               {t('home.aboutUs.label')}
             </Typography>
@@ -59,6 +56,10 @@ export function AboutUs() {
               {t('home.aboutUs.description')}
             </Typography>
           </Stack>
+
+          <Typography variant="h6" sx={{ color: brandColors.ivory }}>
+            {t('home.aboutUs.body2')}
+          </Typography>
 
           <Stack spacing={1} sx={{ pt: { xs: 1, md: 2 } }}>
             <Typography

@@ -26,7 +26,7 @@ export function Services() {
                 {t('home.services.label')}
               </Typography>
             </Stack>
-            <Typography variant="h3" sx={{ whiteSpace: 'pre-line' }}>
+            <Typography variant="h3" sx={{ whiteSpace: 'pre-line', fontStyle: 'italic' }}>
               {t('home.services.title')}
             </Typography>
             <Typography variant="caption" color="text.secondary">
@@ -75,7 +75,12 @@ export function Services() {
                   <Typography variant="h4" color="text.primary" sx={{ flex: 1 }}>
                     {t(`home.services.items.${key}.title`)}
                   </Typography>
-                  <IconButton aria-hidden tabIndex={-1} disableRipple sx={{ color: 'text.primary' }}>
+                  <IconButton
+                    aria-hidden
+                    tabIndex={-1}
+                    disableRipple
+                    sx={{ color: 'text.primary' }}
+                  >
                     <Arrow size={16} strokeWidth={1.5} />
                   </IconButton>
                 </Stack>
