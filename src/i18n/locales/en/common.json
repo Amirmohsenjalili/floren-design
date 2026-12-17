@@ -111,6 +111,7 @@
     "fields": {
       "name": "Your name",
       "email": "Email",
+      "phone": "Phone",
       "date": "Event date",
       "location": "Location",
       "occasion": "Occasion",
@@ -119,6 +120,7 @@
     "placeholders": {
       "name": "Full name",
       "email": "name@email.com",
+      "phone": "09xx xxx xxxx",
       "date": "Month / Year",
       "location": "City & venue",
       "occasion": "Wedding · Celebration · Memorial · Styling",
@@ -127,7 +129,13 @@
     "submit": "Send",
     "submitNote": "or write to amirmohsen.jalili2016@gmail.com",
     "signoff": "With care, always.",
-    "imageAlt": "Atelier floral arrangement"
+    "imageAlt": "Atelier floral arrangement",
+    "status": {
+      "sending": "Sending…",
+      "success": "Thank you — your message is on its way to the atelier. We’ll reply within three working days.",
+      "validation": "Please add your name, phone number, and a valid email so we can reply.",
+      "error": "Something went wrong while sending. Please try again, or email us directly."
+    }
   },
   "home": {
     "hero": {

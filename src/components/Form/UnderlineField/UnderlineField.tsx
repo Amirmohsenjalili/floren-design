@@ -1,17 +1,26 @@
-import { useLanguage } from '@/hooks';
 import { Box } from '@mui/material';
+import { useLanguage } from '@/hooks';
 import { FieldLabel } from '../FormLabel';
 
 export function UnderlineField({
   id,
+  name,
   label,
   placeholder,
   multiline = false,
+  required = false,
+  type = 'text',
+  disabled = false,
 }: {
   id: string;
+  /** Form field name for FormData (defaults to `id`). */
+  name?: string;
   label: string;
   placeholder: string;
   multiline?: boolean;
+  required?: boolean;
+  type?: string;
+  disabled?: boolean;
 }) {
   const { language } = useLanguage();
   const isFa = language === 'fa';
@@ -22,8 +31,11 @@ export function UnderlineField({
       <Box
         component={multiline ? 'textarea' : 'input'}
         id={id}
-        name={id}
+        name={name ?? id}
+        type={multiline ? undefined : type}
         placeholder={placeholder}
+        required={required}
+        disabled={disabled}
         {...(multiline ? { rows: 3 } : {})}
         sx={{
           display: 'block',
@@ -45,6 +57,10 @@ export function UnderlineField({
           textAlign: isFa ? 'right' : 'left',
           '&:focus': {
             borderColor: 'text.primary',
+          },
+          '&:disabled': {
+            opacity: 0.55,
+            cursor: 'not-allowed',
           },
         }}
       />
