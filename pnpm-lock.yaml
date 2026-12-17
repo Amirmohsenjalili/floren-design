@@ -17,6 +17,18 @@ importers:
       '@emotion/styled':
         specifier: ^11.14.1
         version: 11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1))(@types/react@19.3.3)(react@19.3.1)
+      '@fontsource/amiri':
+        specifier: ^5.3.1
+        version: 5.3.1
+      '@fontsource/cormorant-garamond':
+        specifier: ^5.3.1
+        version: 5.3.1
+      '@fontsource/jost':
+        specifier: ^5.3.1
+        version: 5.3.1
+      '@fontsource/vazirmatn':
+        specifier: ^5.3.1
+        version: 5.3.1
       '@mui/material':
         specifier: ^9.6.0
         version: 9.6.0(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1))(@types/react@19.3.3)(react@19.3.1))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -651,6 +663,18 @@ packages:
   '@eslint/plugin-kit@0.4.1':
     resolution: {integrity: sha512-43/qtrDUokr7LJqoF2c3+RInu/t4zfrpYdoSDfYyhg52rwLV6TnOvdG4fXm7IkSB3wErkcmJS9iEhjVtOSEjjA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+
+  '@fontsource/amiri@5.3.1':
+    resolution: {integrity: sha512-WJyNWpCMseN5D6Mazjw+4uomW6pf5dceZ4s+O8Rgpx1a1wrUxphOltmY9PYvuQWULWPKu5bswfmcX+vD5uRKVQ==}
+
+  '@fontsource/cormorant-garamond@5.3.1':
+    resolution: {integrity: sha512-p4s1hwOL1LRi3yttsa53gytDm1PwcBI7ImJ5K/IRtLOxajZCCaQKLsNPE6VBs4e2YL3WkB6vEMon5ocHqPeO6w==}
+
+  '@fontsource/jost@5.3.1':
+    resolution: {integrity: sha512-6UPWMmnf1toSJKwYy/h1bVrUo+ORtkOwlJWwfxQHGpdPc1306UKajSAEAEVU0OKVila82QMdj2Am5ckzkhW+Bw==}
+
+  '@fontsource/vazirmatn@5.3.1':
+    resolution: {integrity: sha512-FLDgsKsNRbybRT36LLUfHra3EOWqMM5ZFhnjEdZSmWmXtGq6k/ZtHqUhxQHu2ZajjSiQK9x/XGmtmk45dDkHqA==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -2632,6 +2656,14 @@ snapshots:
     dependencies:
       '@eslint/core': 0.17.0
       levn: 0.4.1
+
+  '@fontsource/amiri@5.3.1': {}
+
+  '@fontsource/cormorant-garamond@5.3.1': {}
+
+  '@fontsource/jost@5.3.1': {}
+
+  '@fontsource/vazirmatn@5.3.1': {}
 
   '@humanfs/core@0.19.2':
     dependencies:

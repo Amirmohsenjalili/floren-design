@@ -146,7 +146,7 @@ export function Story() {
               flexShrink: 0,
             }}
           >
-            <ImageFrame src="/jaliliFamily.png" alt={t('about.story.imageAlt')} ratio={500 / 540} />
+            <ImageFrame src="/jaliliFamily.webp" alt={t('about.story.imageAlt')} ratio={500 / 540} />
             <Typography
               sx={{
                 m: 0,

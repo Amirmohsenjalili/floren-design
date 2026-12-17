@@ -4,15 +4,15 @@ import { Container, ImageFrame } from '@/components/common';
 import { useLanguage } from '@/hooks';
 
 const PROJECTS = [
-  { id: '01', image: '/portfolio/01.png' },
-  { id: '02', image: '/portfolio/02.png' },
-  { id: '03', image: '/portfolio/03.png' },
-  { id: '04', image: '/portfolio/04.png' },
-  { id: '05', image: '/portfolio/05.png' },
-  { id: '06', image: '/portfolio/06.png' },
-  { id: '07', image: '/portfolio/07.png' },
-  { id: '08', image: '/portfolio/08.png' },
-  { id: '09', image: '/portfolio/09.png' },
+  { id: '01', image: '/portfolio/01.webp' },
+  { id: '02', image: '/portfolio/02.webp' },
+  { id: '03', image: '/portfolio/03.webp' },
+  { id: '04', image: '/portfolio/04.webp' },
+  { id: '05', image: '/portfolio/05.webp' },
+  { id: '06', image: '/portfolio/06.webp' },
+  { id: '07', image: '/portfolio/07.webp' },
+  { id: '08', image: '/portfolio/08.webp' },
+  { id: '09', image: '/portfolio/09.webp' },
 ] as const;
 
 /** Pencil Portfolio Gallery — project grid without filter tabs. */

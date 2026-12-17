@@ -116,9 +116,10 @@ export function SelectedWork() {
         >
           <Box
             component="img"
-            src="/home-hero.png"
+            src="/home-hero.webp"
             alt={t('home.selectedWork.items.01.title')}
             loading="lazy"
+            decoding="async"
             sx={{
               display: 'block',
               gridColumn: { md: 'span 8' },
@@ -146,9 +147,10 @@ export function SelectedWork() {
           </Box>
           <Box
             component="img"
-            src="/selected-3.png"
+            src="/selected-3.webp"
             alt={t('home.selectedWork.items.02.title')}
             loading="lazy"
+            decoding="async"
             sx={{
               display: 'block',
               gridColumn: { md: 'span 3' },
@@ -159,9 +161,10 @@ export function SelectedWork() {
           />
           <Box
             component="img"
-            src="/selected-2.png"
+            src="/selected-2.webp"
             alt={t('home.selectedWork.items.03.title')}
             loading="lazy"
+            decoding="async"
             sx={{
               display: 'block',
               gridColumn: { md: 'span 3' },
@@ -189,9 +192,10 @@ export function SelectedWork() {
           </Box>
           <Box
             component="img"
-            src="/selected-4.png"
+            src="/selected-4.webp"
             alt={t('home.selectedWork.items.04.title')}
             loading="lazy"
+            decoding="async"
             sx={{
               display: 'block',
               gridColumn: { md: 'span 6' },

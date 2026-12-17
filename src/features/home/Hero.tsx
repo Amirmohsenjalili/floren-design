@@ -41,9 +41,10 @@ export function Hero() {
       >
         <Box
           component="img"
-          src="/home-hero.png"
+          src="/home-hero.webp"
           alt={t('home.hero.imageAlt')}
           fetchPriority="high"
+          decoding="async"
           sx={{
             display: 'block',
             width: '100%',
@@ -286,9 +287,10 @@ export function Hero() {
           >
             <Box
               component="img"
-              src="/home-hero.png"
+              src="/home-hero.webp"
               alt={t('home.hero.imageAlt')}
               fetchPriority="high"
+              decoding="async"
               sx={{
                 display: 'block',
                 width: '100%',
@@ -361,7 +363,7 @@ export function Hero() {
           >
             <Box
               component="img"
-              src="/home-hero-detail.png"
+              src="/home-hero-detail.webp"
               alt={t('home.hero.detailAlt')}
               loading="lazy"
               sx={{

@@ -18,7 +18,7 @@ export function AboutUs() {
     >
       <Box
         component="img"
-        src="/about-atelier.png"
+        src="/about-atelier.webp"
         alt={t('about.atelierImageAlt')}
         loading="lazy"
         sx={{

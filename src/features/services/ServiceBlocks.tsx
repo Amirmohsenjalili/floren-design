@@ -44,7 +44,7 @@ export function ServiceBlocks() {
                   }}
                 >
                   <ImageFrame
-                    src={`/service-blocks/${id}.png`}
+                    src={`/service-blocks/${id}.webp`}
                     alt={t(`services.items.${id}.title`)}
                     ratio={540 / 380}
                   />

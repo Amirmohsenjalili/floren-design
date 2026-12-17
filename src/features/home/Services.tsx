@@ -43,7 +43,7 @@ export function Services() {
 
           <Box
             component="img"
-            src="/services.png"
+            src="/services.webp"
             alt={t('home.services.imgDec')}
             loading="lazy"
             sx={{

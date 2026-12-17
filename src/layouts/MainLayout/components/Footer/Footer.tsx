@@ -122,7 +122,7 @@ export function Footer() {
         mt: 'auto',
         color: '#F6F2EA',
         overflow: 'hidden',
-        backgroundImage: 'url(/bg-footer-photo.jpg)',
+        backgroundImage: 'url(/bg-footer-photo.webp)',
         backgroundSize: 'cover',
         backgroundPosition: 'center',
       }}
@@ -210,7 +210,7 @@ export function Footer() {
 
           <Box
             component="img"
-            src="/logo-monogram.png"
+            src="/logo-monogram.webp"
             alt=""
             sx={{
               width: { xs: 76, md: 168 },

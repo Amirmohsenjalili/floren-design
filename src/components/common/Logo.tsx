@@ -46,7 +46,7 @@ export function Logo({ size = 'desktop' }: LogoProps) {
     >
       <Box
         component="img"
-        src="/logo-monogram.png"
+        src="/logo-monogram.webp"
         alt=""
         width={monogram.width}
         height={monogram.height}

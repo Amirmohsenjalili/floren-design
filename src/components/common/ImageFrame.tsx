@@ -5,6 +5,7 @@ interface ImageFrameProps extends Omit<BoxProps, 'component'> {
   alt: string;
   ratio?: `${number}/${number}` | number;
   objectFit?: 'cover' | 'contain';
+  priority?: boolean;
 }
 
 export function ImageFrame({
@@ -12,6 +13,7 @@ export function ImageFrame({
   alt,
   ratio = '4/5',
   objectFit = 'cover',
+  priority = false,
   sx,
   ...props
 }: ImageFrameProps) {
@@ -40,6 +42,9 @@ export function ImageFrame({
         component="img"
         src={src}
         alt={alt}
+        loading={priority ? 'eager' : 'lazy'}
+        decoding="async"
+        fetchPriority={priority ? 'high' : 'auto'}
         sx={{
           position: 'absolute',
           inset: 0,

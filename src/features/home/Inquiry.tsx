@@ -17,7 +17,7 @@ export function Inquiry() {
     >
       <Box
         component="img"
-        src="/Inquiry.png"
+        src="/Inquiry.webp"
         alt={t('home.inquiry.title')}
         loading="lazy"
         sx={{

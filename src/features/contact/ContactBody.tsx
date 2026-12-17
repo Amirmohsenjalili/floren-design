@@ -145,7 +145,7 @@ export function ContactBody() {
             </Stack>
 
             <ImageFrame
-              src="/contact-atelier.png"
+              src="/contact-atelier.webp"
               alt={t('contactBody.imageAlt')}
               ratio={1.3636}
               sx={{ mt: { xs: 1, md: 2 } }}
@@ -157,7 +157,7 @@ export function ContactBody() {
               footer={
                 <Box
                   component="img"
-                  src="/floren-logo-lockup.png"
+                  src="/floren-logo-lockup.webp"
                   alt={t('brand.name')}
                   sx={{
                     display: 'block',

@@ -59,7 +59,7 @@ export function Process() {
               <Stack key={key} spacing={2}>
                 <Box
                   component="img"
-                  src={`/process-${key}.png`}
+                  src={`/process-${key}.webp`}
                   alt={t(`home.process.items.${key}.title`)}
                   loading="lazy"
                   sx={{
