@@ -1,9 +1,8 @@
 import { Box, Typography, type BoxProps } from '@mui/material';
 import { ArrowUpLeft, ArrowUpRight } from 'lucide-react';
-import { Link as RouterLink } from 'react-router-dom';
-import { Container } from './Container';
-import { ROUTES } from '@/constants/routes';
+import { CONTACT_INFO } from '@/constants/navigation';
 import { useLanguage } from '@/hooks';
+import { Container } from './Container';
 
 export interface CommissionCtaProps extends BoxProps {
   /** Small overline — Pencil "CTA Eyebrow". */
@@ -14,8 +13,8 @@ export interface CommissionCtaProps extends BoxProps {
   linkLabel: string;
   /** Supporting note — Pencil "CTA Note". */
   note?: string;
-  /** Defaults to contact. */
-  to?: string;
+  /** Defaults to phone call while forms are offline. */
+  href?: string;
 }
 
 /**
@@ -27,7 +26,7 @@ export function CommissionCta({
   headline,
   linkLabel,
   note,
-  to = ROUTES.contact,
+  href = CONTACT_INFO.phoneHref,
   sx,
   ...props
 }: CommissionCtaProps) {
@@ -98,8 +97,8 @@ export function CommissionCta({
 
           <Box sx={{ justifySelf: { md: isFa ? 'start' : 'end' }, maxWidth: { md: 280 } }}>
             <Box
-              component={RouterLink}
-              to={to}
+              component="a"
+              href={href}
               sx={{
                 display: 'inline-flex',
                 alignItems: 'center',

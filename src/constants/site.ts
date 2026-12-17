@@ -7,16 +7,33 @@ export const SITE_NAME_FA = 'فلورن دیزاین';
 /** Default social / OG image (absolute path on SITE_URL). */
 export const SITE_OG_IMAGE = '/home-hero.webp';
 
+/** Brand + local intent keywords (helps brand SERP queries for Floren). */
 export const SITE_KEYWORDS = [
   'Floren',
   'Floren Design',
   'florendesign',
   'florendesign.ir',
+  'www.florendesign.ir',
+  'The Floren Design',
   'فلورن',
   'فلورن دیزاین',
-  'گل آرایی',
-  'گل‌آرایی عروسی',
+  'سایت فلورن',
+  'آتلیه فلورن',
+  'گل آرایی فلورن',
+  'گل‌آرایی عروسی تهران',
+  'گل آرایی مراسم تهران',
   'طراحی گل تهران',
   'floral design Tehran',
   'wedding flowers Tehran',
+  'event florist Tehran',
 ].join(', ');
+
+export const SITE_ALTERNATE_NAMES = [
+  SITE_NAME_FA,
+  'Floren',
+  'florendesign',
+  'florendesign.ir',
+  'The Floren Design',
+  'آتلیه فلورن',
+  'استودیو فلورن دیزاین',
+] as const;

@@ -5,10 +5,9 @@ import { useTranslation } from 'react-i18next';
 import { Link as RouterLink } from 'react-router-dom';
 import { layout } from '@/app/theme/layout';
 import { brandColors } from '@/app/theme/tokens';
-import { Divider } from '@/components/common';
+import { Divider, SmartImage } from '@/components/common';
 import { ROUTES } from '@/constants/routes';
 import { useLanguage } from '@/hooks';
-import { responsiveWebp } from '@/utils/images';
 
 /** Pencil Home Hero — editorial split layout with inset detail frame (ZY0Cx / R3zuwR / nr0cR). */
 export function Hero() {
@@ -21,22 +20,23 @@ export function Hero() {
     .split('\n')
     .map((line) => line.trim())
     .filter(Boolean);
-  const heroImg = responsiveWebp('/home-hero.webp');
-  const detailImg = responsiveWebp('/home-hero-detail.webp');
 
   useEffect(() => {
     const link = document.createElement('link');
     link.rel = 'preload';
     link.as = 'image';
     link.href = '/home-hero-1200.webp';
-    link.setAttribute('imagesrcset', heroImg.srcSet);
+    link.setAttribute(
+      'imagesrcset',
+      '/home-hero-800.webp 800w, /home-hero-1200.webp 1200w, /home-hero.webp 1800w',
+    );
     link.setAttribute('imagesizes', '(max-width: 900px) 100vw, 55vw');
     link.setAttribute('fetchpriority', 'high');
     document.head.appendChild(link);
     return () => {
       link.remove();
     };
-  }, [heroImg.srcSet]);
+  }, []);
 
   return (
     <Box
@@ -57,19 +57,14 @@ export function Hero() {
           bgcolor: 'background.paper',
         }}
       >
-        <Box
-          component="img"
-          src={heroImg.src}
-          srcSet={heroImg.srcSet}
-          sizes="100vw"
+        <SmartImage
+          src="/home-hero.webp"
           alt={t('home.hero.imageAlt')}
-          fetchPriority="high"
-          decoding="async"
+          priority
+          sizes="100vw"
           sx={{
-            display: 'block',
             width: '100%',
             height: '100%',
-            objectFit: 'cover',
           }}
         />
         <Box
@@ -305,19 +300,14 @@ export function Hero() {
               bgcolor: 'background.paper',
             }}
           >
-            <Box
-              component="img"
-              src={heroImg.src}
-              srcSet={heroImg.srcSet}
-              sizes="(max-width: 900px) 100vw, 55vw"
+            <SmartImage
+              src="/home-hero.webp"
               alt={t('home.hero.imageAlt')}
-              fetchPriority="high"
-              decoding="async"
+              priority
+              sizes="(max-width: 900px) 100vw, 55vw"
               sx={{
-                display: 'block',
                 width: '100%',
                 height: '100%',
-                objectFit: 'cover',
               }}
             />
             <Box
@@ -383,19 +373,13 @@ export function Hero() {
               bgcolor: 'background.default',
             }}
           >
-            <Box
-              component="img"
-              src={detailImg.src}
-              srcSet={detailImg.srcSet}
-              sizes="252px"
+            <SmartImage
+              src="/home-hero-detail.webp"
               alt={t('home.hero.detailAlt')}
-              loading="lazy"
-              decoding="async"
+              sizes="252px"
               sx={{
-                display: 'block',
                 width: '100%',
                 height: '100%',
-                objectFit: 'cover',
               }}
             />
           </Box>

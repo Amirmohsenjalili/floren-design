@@ -1,6 +1,7 @@
 import { Box, Stack, Typography } from '@mui/material';
 import { useTranslation } from 'react-i18next';
 import { brandColors } from '@/app/theme/tokens';
+import { SmartImage } from '@/components/common';
 
 /** Pencil Studio Statement — olive band with portrait + copy. */
 export function AboutUs() {
@@ -16,16 +17,14 @@ export function AboutUs() {
         color: brandColors.ivory,
       }}
     >
-      <Box
-        component="img"
+      <SmartImage
         src="/about-atelier.webp"
+        sizes="(max-width: 900px) 100vw, 42vw"
         alt={t('about.atelierImageAlt')}
-        loading="lazy"
         sx={{
           display: 'block',
           width: '100%',
           maxHeight: { md: 940 },
-          objectFit: 'cover',
         }}
       />
 

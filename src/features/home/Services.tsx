@@ -2,7 +2,7 @@ import { Box, Stack, Typography } from '@mui/material';
 import { ArrowUpLeft, ArrowUpRight } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { Link as RouterLink } from 'react-router-dom';
-import { Container } from '@/components/common';
+import { Container, SmartImage } from '@/components/common';
 import { ROUTES } from '@/constants/routes';
 import { useLanguage } from '@/hooks';
 
@@ -41,17 +41,15 @@ export function Services() {
             </Typography>
           </Stack>
 
-          <Box
-            component="img"
+          <SmartImage
             src="/services.webp"
             alt={t('home.services.imgDec')}
-            loading="lazy"
+            sizes="(max-width: 900px) 100vw, 70vw"
             sx={{
               mt: { xs: 4, md: 10 },
               display: 'block',
               width: '100%',
               minHeight: { md: 530 },
-              objectFit: 'cover',
             }}
           />
           <Typography variant="caption" color="text.disabled" sx={{ mt: 1.5, display: 'block' }}>

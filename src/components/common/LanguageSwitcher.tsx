@@ -88,10 +88,7 @@ export function LanguageSwitcher({ invert = false }: LanguageSwitcherProps) {
         <Typography
           component="span"
           sx={{
-            fontFamily:
-              language === 'fa'
-                ? '"Vazirmatn", Tahoma, sans-serif'
-                : (theme) => theme.typography.fontFamily,
+            fontFamily: (theme) => theme.typography.fontFamily,
             fontSize: language === 'fa' ? '0.6875rem' : '0.65625rem',
             letterSpacing: language === 'fa' ? 0 : '0.08em',
             lineHeight: 1.2,

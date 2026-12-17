@@ -8,3 +8,6 @@ export { PageHeader } from './PageHeader';
 export { CommissionCta } from './CommissionCta';
 export { Divider } from './Divider';
 export { ImageFrame } from './ImageFrame';
+export { SmartImage } from './SmartImage';
+export { ContactPrompt } from './ContactPrompt';
+export { FloatingCall } from './FloatingCall';

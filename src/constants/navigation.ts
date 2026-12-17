@@ -28,16 +28,17 @@ export const FOOTER_NAVIGATE: FooterNavItem[] = [
 export const FOOTER_FOLLOW: FooterNavItem[] = [
   {
     labelKey: 'footer.instagram',
-    href: 'https://www.instagram.com/theflorendesign?evlk=cHQ5M29wZWdnbzR0',
+    href: 'https://www.instagram.com/theflorendesign/',
   },
 ];
 
 export const SOCIAL_LINKS = {
-  instagram: 'https://www.instagram.com/theflorendesign?evlk=cHQ5M29wZWdnbzR0',
+  instagram: 'https://www.instagram.com/theflorendesign/',
 } as const;
 
 export const CONTACT_INFO = {
   emailAtelier: 'amirmohsen.jalili2016@gmail.com',
   emailPress: 'tabatabaei.mona@gmail.com',
+  phoneDisplay: '0991 204 4915',
   phoneHref: 'tel:+989912044915',
 } as const;

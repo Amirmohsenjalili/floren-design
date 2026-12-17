@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { Box, type BoxProps } from '@mui/material';
 import { responsiveWebp } from '@/utils/images';
 
@@ -12,6 +13,7 @@ interface ImageFrameProps extends Omit<BoxProps, 'component'> {
   sizes?: string;
 }
 
+/** Aspect-ratio frame with lazy fade-in — no backend required. */
 export function ImageFrame({
   src,
   alt,
@@ -23,7 +25,11 @@ export function ImageFrame({
   sx,
   ...props
 }: ImageFrameProps) {
-  const img = responsive && src.endsWith('.webp') ? responsiveWebp(src) : { src, srcSet: undefined, sizes: undefined };
+  const [loaded, setLoaded] = useState(false);
+  const img =
+    responsive && src.endsWith('.webp')
+      ? responsiveWebp(src, { preferSmall: !priority })
+      : { src, srcSet: undefined, sizes: undefined };
 
   return (
     <Box
@@ -40,7 +46,8 @@ export function ImageFrame({
                   const [w, h] = ratio.split('/').map(Number);
                   return w && h ? String(w / h) : '1';
                 })(),
-          bgcolor: 'background.paper',
+          bgcolor: 'action.hover',
+          contentVisibility: priority ? 'visible' : 'auto',
         },
         ...(Array.isArray(sx) ? sx : sx ? [sx] : []),
       ]}
@@ -53,7 +60,8 @@ export function ImageFrame({
         alt={alt}
         loading={priority ? 'eager' : 'lazy'}
         decoding="async"
-        fetchPriority={priority ? 'high' : 'auto'}
+        fetchPriority={priority ? 'high' : 'low'}
+        onLoad={() => setLoaded(true)}
         sx={{
           position: 'absolute',
           inset: 0,
@@ -61,6 +69,9 @@ export function ImageFrame({
           height: '100%',
           objectFit,
           display: 'block',
+          opacity: loaded || priority ? 1 : 0,
+          transition: 'opacity 420ms ease',
+          willChange: 'opacity',
         }}
       />
     </Box>

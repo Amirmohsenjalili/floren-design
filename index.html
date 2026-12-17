@@ -4,19 +4,23 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/favicon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#2C3325" />
+    <meta name="application-name" content="Floren Design" />
     <meta
       name="description"
-      content="فلورن دیزاین (Floren Design) — استودیو گل‌آرایی رویداد در تهران. عروسی، جشن، یادبود و چیدمان‌های سفارشی. florendesign.ir"
+      content="فلورن دیزاین (Floren Design) — استودیو گل‌آرایی رویداد در تهران. عروسی، جشن، یادبود و چیدمان‌های سفارشی. www.florendesign.ir"
     />
     <meta
       name="keywords"
-      content="Floren, Floren Design, florendesign, florendesign.ir, فلورن, فلورن دیزاین, گل آرایی تهران, گل‌آرایی عروسی"
+      content="Floren, Floren Design, florendesign, florendesign.ir, فلورن, فلورن دیزاین, سایت فلورن, آتلیه فلورن, گل آرایی تهران, گل‌آرایی عروسی"
     />
     <meta name="author" content="Floren Design" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="googlebot" content="index, follow" />
     <link rel="canonical" href="https://www.florendesign.ir/" />
+    <link rel="alternate" hreflang="x-default" href="https://www.florendesign.ir/" />
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Floren Design" />
@@ -29,12 +33,13 @@
       content="استودیو Floren Design در تهران — طراحی و اجرای گل‌آرایی برای عروسی، جشن و لحظه‌های ماندگار."
     />
     <meta property="og:image" content="https://www.florendesign.ir/home-hero.webp" />
+    <meta property="og:image:alt" content="Floren Design | فلورن دیزاین" />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Floren Design | فلورن دیزاین" />
     <meta
       name="twitter:description"
-      content="گل‌آرایی رویدادهای ممتاز در تهران — Floren Design · florendesign.ir"
+      content="گل‌آرایی رویدادهای ممتاز در تهران — Floren Design · www.florendesign.ir"
     />
     <meta name="twitter:image" content="https://www.florendesign.ir/home-hero.webp" />
 
@@ -48,16 +53,19 @@
         "@graph": [
           {
             "@type": "WebSite",
+            "@id": "https://www.florendesign.ir/#website",
             "url": "https://www.florendesign.ir/",
             "name": "Floren Design",
-            "alternateName": ["فلورن دیزاین", "Floren", "florendesign", "florendesign.ir"]
+            "alternateName": ["فلورن دیزاین", "Floren", "florendesign", "florendesign.ir", "آتلیه فلورن"]
           },
           {
             "@type": ["Florist", "LocalBusiness"],
+            "@id": "https://www.florendesign.ir/#organization",
             "name": "Floren Design",
-            "alternateName": "فلورن دیزاین",
+            "alternateName": ["فلورن دیزاین", "Floren", "آتلیه فلورن"],
             "url": "https://www.florendesign.ir/",
             "image": "https://www.florendesign.ir/home-hero.webp",
+            "logo": "https://www.florendesign.ir/logo-monogram.webp",
             "telephone": "+98-991-204-4915",
             "email": "amirmohsen.jalili2016@gmail.com",
             "address": {
@@ -65,7 +73,8 @@
               "addressLocality": "Tehran",
               "addressCountry": "IR"
             },
-            "areaServed": "Tehran"
+            "areaServed": "Tehran",
+            "sameAs": ["https://www.instagram.com/theflorendesign/"]
           }
         ]
       }

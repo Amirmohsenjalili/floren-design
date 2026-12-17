@@ -1,6 +1,6 @@
 import { Box, Stack, Typography } from '@mui/material';
 import { useTranslation } from 'react-i18next';
-import { Container } from '@/components/common';
+import { Container, SmartImage } from '@/components/common';
 
 const STEP_KEYS = ['01', '02', '03', '04'] as const;
 
@@ -57,16 +57,14 @@ export function Process() {
           >
             {STEP_KEYS.map((key) => (
               <Stack key={key} spacing={2}>
-                <Box
-                  component="img"
+                <SmartImage
                   src={`/process-${key}.webp`}
                   alt={t(`home.process.items.${key}.title`)}
-                  loading="lazy"
+                  sizes="(max-width: 600px) 100vw, 25vw"
                   sx={{
                     display: 'block',
                     width: '100%',
                     aspectRatio: '300 / 210',
-                    objectFit: 'cover',
                   }}
                 />
                 <Typography variant="body1" color="secondary">

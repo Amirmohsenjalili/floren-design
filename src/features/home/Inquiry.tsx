@@ -1,6 +1,6 @@
 import { Box, Stack, Typography } from '@mui/material';
 import { useTranslation } from 'react-i18next';
-import { InquiryForm } from '@/components/Form/InquiryForm';
+import { ContactPrompt, SmartImage } from '@/components/common';
 import { useLanguage } from '@/hooks';
 
 export function Inquiry() {
@@ -15,16 +15,15 @@ export function Inquiry() {
         gridTemplateColumns: { xs: '1fr', md: '5fr 7fr' },
       }}
     >
-      <Box
-        component="img"
+      <SmartImage
         src="/Inquiry.webp"
         alt={t('home.inquiry.title')}
-        loading="lazy"
+        sizes="(max-width: 900px) 100vw, 42vw"
         sx={{
-          display: 'block',
           width: '100%',
           maxHeight: 1040,
-          objectFit: 'cover',
+          height: '100%',
+          minHeight: { xs: 280, md: 520 },
         }}
       />
 
@@ -45,7 +44,7 @@ export function Inquiry() {
           {t('home.inquiry.description')}
         </Typography>
 
-        <InquiryForm idPrefix="home" />
+        <ContactPrompt />
       </Stack>
     </Box>
   );

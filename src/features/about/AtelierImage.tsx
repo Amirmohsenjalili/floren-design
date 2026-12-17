@@ -1,5 +1,6 @@
 import { Box } from '@mui/material';
 import { useTranslation } from 'react-i18next';
+import { SmartImage } from '@/components/common';
 
 /** Pencil Atelier Image — full-bleed band under the About header. */
 export function AtelierImage() {
@@ -16,15 +17,13 @@ export function AtelierImage() {
         bgcolor: 'background.paper',
       }}
     >
-      <Box
-        component="img"
+      <SmartImage
         src="/about-atelier.webp"
         alt={t('about.atelierImageAlt')}
+        sizes="100vw"
         sx={{
-          display: 'block',
           width: '100%',
           height: '100%',
-          objectFit: 'cover',
           objectPosition: 'center',
         }}
       />

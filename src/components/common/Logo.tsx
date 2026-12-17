@@ -61,8 +61,7 @@ export function Logo({ size = 'desktop' }: LogoProps) {
         <Typography
           component="span"
           sx={{
-            fontFamily: (theme) =>
-              isFa ? '"Amiri", "Vazirmatn", serif' : theme.typography.h1.fontFamily,
+            fontFamily: (theme) => theme.typography.h1.fontFamily,
             fontWeight: 400,
             fontSize: wordmarkSize,
             lineHeight: 1.05,

@@ -3,7 +3,7 @@ import { Box, Link as MuiLink, Stack, Typography } from '@mui/material';
 import { useTranslation } from 'react-i18next';
 import { Link as RouterLink } from 'react-router-dom';
 import { Container, Divider, ImageFrame } from '@/components/common';
-import { InquiryForm } from '@/components/Form/InquiryForm';
+import { ContactPrompt } from '@/components/common/ContactPrompt';
 import { FieldLabel } from '@/components/Form/FormLabel';
 import { CONTACT_INFO, FOOTER_FOLLOW, SOCIAL_LINKS } from '@/constants/navigation';
 import { useLanguage } from '@/hooks';
@@ -153,23 +153,22 @@ export function ContactBody() {
           </Stack>
 
           <Box sx={{ flex: 1, width: '100%', order: { xs: 1, md: 2 } }}>
-            <InquiryForm
-              footer={
-                <Box
-                  component="img"
-                  src="/floren-logo-lockup.webp"
-                  alt={t('brand.name')}
-                  sx={{
-                    display: 'block',
-                    mt: { xs: 3, md: 4 },
-                    width: { xs: 220, md: 300 },
-                    height: 'auto',
-                    aspectRatio: '1.5',
-                    objectFit: 'contain',
-                    objectPosition: isFa ? 'right center' : 'left center',
-                  }}
-                />
-              }
+            <ContactPrompt />
+            <Box
+              component="img"
+              src="/floren-logo-lockup.webp"
+              alt={t('brand.name')}
+              loading="lazy"
+              decoding="async"
+              sx={{
+                display: 'block',
+                mt: { xs: 3, md: 4 },
+                width: { xs: 220, md: 300 },
+                height: 'auto',
+                aspectRatio: '1.5',
+                objectFit: 'contain',
+                objectPosition: isFa ? 'right center' : 'left center',
+              }}
             />
           </Box>
         </Stack>

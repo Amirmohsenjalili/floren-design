@@ -14,14 +14,15 @@
     "home": "Home"
   },
   "actions": {
-    "inquire": "Inquire",
+    "inquire": "Call",
     "viewWork": "View our work",
     "getInTouch": "Get in touch",
     "learnMore": "Learn more",
     "switchLanguage": "Switch language",
     "switchTheme": "Switch theme",
     "openMenu": "Open menu",
-    "closeMenu": "Close menu"
+    "closeMenu": "Close menu",
+    "call": "Call the atelier"
   },
   "footer": {
     "atelier": "Atelier",
@@ -135,6 +136,10 @@
       "success": "Thank you — your message is on its way to the atelier. We’ll reply within three working days.",
       "validation": "Please add your name, phone number, and a valid email so we can reply.",
       "error": "Something went wrong while sending. Please try again, or email us directly."
+    },
+    "offline": {
+      "note": "The inquiry form is temporarily offline. Call the atelier — we reply quickly.",
+      "call": "Call"
     }
   },
   "home": {
@@ -506,27 +511,27 @@
   "seo": {
     "home": {
       "title": "Floren Design | Floren — Floral Event Design in Tehran",
-      "description": "Floren Design (florendesign.ir) — wedding flowers, ceremonies, memorials and custom floral installations in Tehran. Book Floren for your next celebration."
+      "description": "Official site of Floren Design (www.florendesign.ir) — wedding flowers, ceremonies, memorials and custom floral installations in Tehran."
     },
     "portfolio": {
-      "title": "Portfolio | Floren Design — Selected Work",
-      "description": "Browse Floren Design portfolio — floral installations and event styling by Floren in Tehran."
+      "title": "Floren Design Portfolio | Selected Floral Work",
+      "description": "Browse the Floren Design portfolio — floral installations and event styling by Floren in Tehran."
     },
     "portfolioDetail": {
-      "title": "Project | Floren Design",
-      "description": "Project details from the Floren Design portfolio."
+      "title": "Floren Design Project | Portfolio",
+      "description": "Project details from the Floren Design atelier portfolio."
     },
     "services": {
-      "title": "Services | Floren Design — Weddings & Events",
+      "title": "Floren Design Services | Weddings & Events",
       "description": "Floren Design services: wedding flowers, private celebrations, memorials, event styling and balloon installations in Tehran."
     },
     "about": {
-      "title": "About Floren Design — Studio Story",
+      "title": "About Floren Design | Tehran Floral Atelier",
       "description": "Meet Floren Design — a Tehran floral atelier creating memorable spaces since 2014."
     },
     "contact": {
-      "title": "Contact Floren Design — Inquire",
-      "description": "Contact Floren Design (florendesign.ir) about your wedding or event. Replies within three working days."
+      "title": "Contact Floren Design | www.florendesign.ir",
+      "description": "Contact Floren Design (www.florendesign.ir) about your wedding or event. Replies within three working days."
     },
     "notFound": {
       "title": "Page not found | Floren Design",

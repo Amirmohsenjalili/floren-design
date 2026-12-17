@@ -53,11 +53,11 @@ export const radii = {
 } as const;
 
 export const fontFamilies = {
-  displayEn: '"Cormorant Garamond", "Times New Roman", serif',
+  /** Clean sans (Donse-like) — no decorative serif / nastaliq display. */
+  displayEn: '"Jost", "Helvetica Neue", Arial, sans-serif',
   bodyEn: '"Jost", "Helvetica Neue", Arial, sans-serif',
-  /** Persian brand wordmark (Pencil: Amiri) */
-  displayFa: '"Amiri", "Vazirmatn", "Times New Roman", serif',
-  bodyFa: '"Vazirmatn", "Tahoma", sans-serif',
+  displayFa: '"Vazirmatn", Tahoma, sans-serif',
+  bodyFa: '"Vazirmatn", Tahoma, sans-serif',
 } as const;
 
 export const zIndex = {

@@ -15,14 +15,14 @@ export function createTypography(language: AppLanguage): TypographyVariantsOptio
     fontWeightBold: 600,
     h1: {
       fontFamily: display,
-      fontWeight: isFa ? 500 : 300,
+      fontWeight: isFa ? 600 : 500,
       fontSize: 'clamp(2.75rem, 6vw, 7rem)',
       lineHeight: 1.05,
       letterSpacing: isFa ? '0' : '-0.02em',
     },
     h2: {
       fontFamily: display,
-      fontWeight: isFa ? 500 : 300,
+      fontWeight: isFa ? 600 : 500,
       fontSize: 'clamp(2rem, 4vw, 3.5rem)',
       lineHeight: 1.15,
       letterSpacing: isFa ? '0' : '-0.015em',

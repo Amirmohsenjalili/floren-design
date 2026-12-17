@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { SITE_KEYWORDS, SITE_NAME, SITE_OG_IMAGE, SITE_URL } from '@/constants/site';
+import { SITE_KEYWORDS, SITE_NAME, SITE_NAME_FA, SITE_OG_IMAGE, SITE_URL } from '@/constants/site';
 import { useLanguage } from './useLanguage';
 
 export interface DocumentMetaOptions {
@@ -93,8 +93,8 @@ export function useDocumentMeta({
     upsertMeta('name', 'twitter:image', absoluteImage);
 
     upsertLink('canonical', canonical);
-    upsertLink('alternate', canonical, { hreflang: 'fa-IR' });
-    upsertLink('alternate', canonical, { hreflang: 'en-US' });
+    // Language is client-side (no /fa|/en paths) — only declare x-default to avoid duplicate hreflang.
     upsertLink('alternate', canonical, { hreflang: 'x-default' });
+    upsertMeta('property', 'og:image:alt', `${SITE_NAME} | ${SITE_NAME_FA}`);
   }, [absoluteImage, canonical, description, language, noIndex, title]);
 }

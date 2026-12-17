@@ -166,10 +166,8 @@ export function Footer() {
               component="p"
               sx={{
                 m: 0,
-                fontFamily: isFa
-                  ? '"Amiri", "Vazirmatn", serif'
-                  : '"Cormorant Garamond", "Times New Roman", serif',
-                fontWeight: 400,
+                fontFamily: (theme) => theme.typography.h1.fontFamily,
+                fontWeight: 600,
                 fontSize: { xs: '2rem', md: isFa ? '6.5rem' : '7rem' },
                 lineHeight: 1.05,
                 letterSpacing: isFa ? 0 : '0.02em',
@@ -196,9 +194,7 @@ export function Footer() {
                 mt: { xs: 2, md: 0 },
                 display: { xs: 'block', md: 'none' },
                 maxWidth: 320,
-                fontFamily: isFa
-                  ? '"Amiri", "Vazirmatn", serif'
-                  : '"Cormorant Garamond", "Times New Roman", serif',
+                fontFamily: (theme) => theme.typography.h1.fontFamily,
                 fontSize: '1.0625rem',
                 lineHeight: 1.35,
                 color: 'rgba(246, 242, 234, 0.85)',
@@ -228,9 +224,7 @@ export function Footer() {
               maxWidth: 494,
               textAlign: 'end',
               alignSelf: 'center',
-              fontFamily: isFa
-                ? '"Amiri", "Vazirmatn", serif'
-                : '"Cormorant Garamond", "Times New Roman", serif',
+              fontFamily: (theme) => theme.typography.h1.fontFamily,
               fontSize: isFa ? '1.4375rem' : '1.375rem',
               lineHeight: 1.4,
               color: 'rgba(246, 242, 234, 0.85)',

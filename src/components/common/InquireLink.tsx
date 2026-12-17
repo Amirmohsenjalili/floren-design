@@ -1,15 +1,14 @@
 import { Box, Typography } from '@mui/material';
 import { ArrowUpLeft, ArrowUpRight } from 'lucide-react';
-import { Link as RouterLink } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { ROUTES } from '@/constants/routes';
+import { CONTACT_INFO } from '@/constants/navigation';
 import { useLanguage } from '@/hooks';
 
 interface InquireLinkProps {
   onNavigate?: () => void;
 }
 
-/** Pencil Inquire CTA — label + directional arrow. */
+/** Header CTA — starts a phone call (forms temporarily offline). */
 export function InquireLink({ onNavigate }: InquireLinkProps) {
   const { t } = useTranslation();
   const { language } = useLanguage();
@@ -18,8 +17,8 @@ export function InquireLink({ onNavigate }: InquireLinkProps) {
 
   return (
     <Box
-      component={RouterLink}
-      to={ROUTES.contact}
+      component="a"
+      href={CONTACT_INFO.phoneHref}
       onClick={onNavigate}
       sx={{
         display: 'inline-flex',

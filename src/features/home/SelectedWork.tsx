@@ -2,10 +2,9 @@ import { Box, Stack, Typography } from '@mui/material';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { Link as RouterLink } from 'react-router-dom';
-import { Container } from '@/components/common';
+import { Container, SmartImage } from '@/components/common';
 import { ROUTES } from '@/constants/routes';
 import { useLanguage } from '@/hooks';
-import { responsiveWebp } from '@/utils/images';
 
 function WorkMeta({
   index,
@@ -35,10 +34,6 @@ export function SelectedWork() {
   const { t } = useTranslation();
   const { language } = useLanguage();
   const isFa = language === 'fa';
-  const img01 = responsiveWebp('/home-hero.webp');
-  const img02 = responsiveWebp('/selected-3.webp');
-  const img03 = responsiveWebp('/selected-2.webp');
-  const img04 = responsiveWebp('/selected-4.webp');
 
   return (
     <Box
@@ -119,20 +114,15 @@ export function SelectedWork() {
             gap: 4,
           }}
         >
-          <Box
-            component="img"
-            src={img01.src}
-            srcSet={img01.srcSet}
+          <SmartImage
+            src="/home-hero.webp"
             sizes="(max-width: 900px) 100vw, 66vw"
             alt={t('home.selectedWork.items.01.title')}
-            loading="lazy"
-            decoding="async"
             sx={{
               display: 'block',
               gridColumn: { md: 'span 8' },
               width: '100%',
               height: '80%',
-              objectFit: 'cover',
             }}
           />
           <Box sx={{ gridColumn: { md: 'span 4' } }}>
@@ -152,36 +142,26 @@ export function SelectedWork() {
               height="90%"
             />
           </Box>
-          <Box
-            component="img"
-            src={img02.src}
-            srcSet={img02.srcSet}
+          <SmartImage
+            src="/selected-3.webp"
             sizes="(max-width: 900px) 100vw, 25vw"
             alt={t('home.selectedWork.items.02.title')}
-            loading="lazy"
-            decoding="async"
             sx={{
               display: 'block',
               gridColumn: { md: 'span 3' },
               width: '100%',
               height: '90%',
-              objectFit: 'cover',
             }}
           />
-          <Box
-            component="img"
-            src={img03.src}
-            srcSet={img03.srcSet}
+          <SmartImage
+            src="/selected-2.webp"
             sizes="(max-width: 900px) 100vw, 25vw"
             alt={t('home.selectedWork.items.03.title')}
-            loading="lazy"
-            decoding="async"
             sx={{
               display: 'block',
               gridColumn: { md: 'span 3' },
               width: '100%',
               height: '80%',
-              objectFit: 'cover',
             }}
           />
           <Box sx={{ gridColumn: { md: 'span 3' } }}>
@@ -201,20 +181,15 @@ export function SelectedWork() {
               height="70%"
             />
           </Box>
-          <Box
-            component="img"
-            src={img04.src}
-            srcSet={img04.srcSet}
+          <SmartImage
+            src="/selected-4.webp"
             sizes="(max-width: 900px) 100vw, 50vw"
             alt={t('home.selectedWork.items.04.title')}
-            loading="lazy"
-            decoding="async"
             sx={{
               display: 'block',
               gridColumn: { md: 'span 6' },
               width: '100%',
               height: '70%',
-              objectFit: 'cover',
             }}
           />
         </Box>

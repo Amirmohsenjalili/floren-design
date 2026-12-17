@@ -1,5 +1,6 @@
 import { Box } from '@mui/material';
 import { Outlet } from 'react-router-dom';
+import { FloatingCall } from '@/components/common/FloatingCall';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { Header } from './components/Header/Header';
 import { Footer } from './components/Footer/Footer';
@@ -31,6 +32,7 @@ export function MainLayout() {
         <Outlet />
       </Box>
       <Footer />
+      <FloatingCall />
     </Box>
   );
 }
