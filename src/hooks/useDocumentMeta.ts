@@ -1,22 +1,62 @@
 import { useEffect } from 'react';
+import { SITE_KEYWORDS, SITE_NAME, SITE_OG_IMAGE, SITE_URL } from '@/constants/site';
 import { useLanguage } from './useLanguage';
 
 export interface DocumentMetaOptions {
   title?: string;
   description?: string;
+  /** Pathname only, e.g. `/about` — used for canonical + og:url */
+  path?: string;
+  image?: string;
+  noIndex?: boolean;
+}
+
+function upsertMeta(attr: 'name' | 'property', key: string, content: string) {
+  let el = document.head.querySelector(`meta[${attr}="${key}"]`);
+  if (!el) {
+    el = document.createElement('meta');
+    el.setAttribute(attr, key);
+    document.head.appendChild(el);
+  }
+  el.setAttribute('content', content);
+}
+
+function upsertLink(rel: string, href: string, extra?: Record<string, string>) {
+  const hreflang = extra?.['hreflang'];
+  const selector = hreflang
+    ? `link[rel="${rel}"][hreflang="${hreflang}"]`
+    : `link[rel="${rel}"]:not([hreflang])`;
+  let el = document.head.querySelector(selector) as HTMLLinkElement | null;
+  if (!el) {
+    el = document.createElement('link');
+    el.rel = rel;
+    if (extra) {
+      Object.entries(extra).forEach(([k, v]) => el!.setAttribute(k, v));
+    }
+    document.head.appendChild(el);
+  }
+  el.href = href;
 }
 
 /**
- * Lightweight SEO helper — updates document title, description, lang and dir.
- * No heavy SEO packages; suitable for a marketing site foundation.
+ * SEO helper — title, description, Open Graph, Twitter, canonical, robots.
  */
-export function useDocumentMeta({ title, description }: DocumentMetaOptions = {}) {
+export function useDocumentMeta({
+  title,
+  description,
+  path = '/',
+  image = SITE_OG_IMAGE,
+  noIndex = false,
+}: DocumentMetaOptions = {}) {
   const { language, direction, meta } = useLanguage();
+  const canonical = `${SITE_URL}${path === '/' ? '/' : path}`;
+  const absoluteImage = image.startsWith('http') ? image : `${SITE_URL}${image}`;
 
   useEffect(() => {
     document.documentElement.lang = meta.locale;
     document.documentElement.dir = direction;
-  }, [direction, meta.locale]);
+    document.documentElement.setAttribute('data-language', language);
+  }, [direction, language, meta.locale]);
 
   useEffect(() => {
     if (title) {
@@ -25,20 +65,36 @@ export function useDocumentMeta({ title, description }: DocumentMetaOptions = {}
   }, [title]);
 
   useEffect(() => {
-    if (!description) {
-      return;
+    if (description) {
+      upsertMeta('name', 'description', description);
+    }
+    upsertMeta('name', 'keywords', SITE_KEYWORDS);
+    upsertMeta('name', 'author', SITE_NAME);
+    upsertMeta('name', 'robots', noIndex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large');
+    upsertMeta('name', 'googlebot', noIndex ? 'noindex, nofollow' : 'index, follow');
+
+    if (title) {
+      upsertMeta('property', 'og:title', title);
+      upsertMeta('name', 'twitter:title', title);
+    }
+    if (description) {
+      upsertMeta('property', 'og:description', description);
+      upsertMeta('name', 'twitter:description', description);
     }
 
-    let element = document.querySelector('meta[name="description"]');
-    if (!element) {
-      element = document.createElement('meta');
-      element.setAttribute('name', 'description');
-      document.head.appendChild(element);
-    }
-    element.setAttribute('content', description);
-  }, [description]);
+    upsertMeta('property', 'og:type', 'website');
+    upsertMeta('property', 'og:site_name', SITE_NAME);
+    upsertMeta('property', 'og:url', canonical);
+    upsertMeta('property', 'og:image', absoluteImage);
+    upsertMeta('property', 'og:locale', language === 'fa' ? 'fa_IR' : 'en_US');
+    upsertMeta('property', 'og:locale:alternate', language === 'fa' ? 'en_US' : 'fa_IR');
 
-  useEffect(() => {
-    document.documentElement.setAttribute('data-language', language);
-  }, [language]);
+    upsertMeta('name', 'twitter:card', 'summary_large_image');
+    upsertMeta('name', 'twitter:image', absoluteImage);
+
+    upsertLink('canonical', canonical);
+    upsertLink('alternate', canonical, { hreflang: 'fa-IR' });
+    upsertLink('alternate', canonical, { hreflang: 'en-US' });
+    upsertLink('alternate', canonical, { hreflang: 'x-default' });
+  }, [absoluteImage, canonical, description, language, noIndex, title]);
 }

@@ -497,32 +497,32 @@
   },
   "seo": {
     "home": {
-      "title": "Floren Design — Premium Floral Event Design",
-      "description": "Wedding, celebration, memorial, and custom floral installations by Floren Design."
+      "title": "Floren Design | Floren — Floral Event Design in Tehran",
+      "description": "Floren Design (florendesign.ir) — wedding flowers, ceremonies, memorials and custom floral installations in Tehran. Book Floren for your next celebration."
     },
     "portfolio": {
-      "title": "Portfolio — Floren Design",
-      "description": "Selected floral design projects and installations."
+      "title": "Portfolio | Floren Design — Selected Work",
+      "description": "Browse Floren Design portfolio — floral installations and event styling by Floren in Tehran."
     },
     "portfolioDetail": {
-      "title": "Project — Floren Design",
+      "title": "Project | Floren Design",
       "description": "Project details from the Floren Design portfolio."
     },
     "services": {
-      "title": "Services — Floren Design",
-      "description": "Floral design, event styling, balloon decoration, and custom installations."
+      "title": "Services | Floren Design — Weddings & Events",
+      "description": "Floren Design services: wedding flowers, private celebrations, memorials, event styling and balloon installations in Tehran."
     },
     "about": {
-      "title": "About — Floren Design",
-      "description": "The story and philosophy behind Floren Design."
+      "title": "About Floren Design — Studio Story",
+      "description": "Meet Floren Design — a Tehran floral atelier creating memorable spaces since 2014."
     },
     "contact": {
-      "title": "Contact — Floren Design",
-      "description": "Start a conversation about your floral event design."
+      "title": "Contact Floren Design — Inquire",
+      "description": "Contact Floren Design (florendesign.ir) about your wedding or event. Replies within three working days."
     },
     "notFound": {
-      "title": "Not found — Floren Design",
-      "description": "The requested page could not be found."
+      "title": "Page not found | Floren Design",
+      "description": "The requested page could not be found on Floren Design."
     }
   }
 }

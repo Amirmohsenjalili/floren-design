@@ -6,17 +6,29 @@ interface PageWrapperProps {
   children: ReactNode;
   title?: string;
   description?: string;
-  /** Optional landmark label for accessibility */
+  /** Route path for canonical, e.g. `/about` */
+  path?: string;
+  image?: string;
+  noIndex?: boolean;
   ariaLabel?: string;
 }
 
-/**
- * Page shell: applies SEO meta and provides a semantic main landmark.
- */
-export function PageWrapper({ children, title, description, ariaLabel }: PageWrapperProps) {
+/** Page shell: SEO meta + semantic main landmark. */
+export function PageWrapper({
+  children,
+  title,
+  description,
+  path = '/',
+  image,
+  noIndex,
+  ariaLabel,
+}: PageWrapperProps) {
   useDocumentMeta({
     ...(title !== undefined ? { title } : {}),
     ...(description !== undefined ? { description } : {}),
+    path,
+    ...(image !== undefined ? { image } : {}),
+    ...(noIndex !== undefined ? { noIndex } : {}),
   });
 
   return (

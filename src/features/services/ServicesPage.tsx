@@ -13,6 +13,8 @@ export function ServicesPage() {
     <PageWrapper
       title={t('seo.services.title')}
       description={t('seo.services.description')}
+      path="/services"
+      image="/service-blocks/01.webp"
       ariaLabel={t('scaffold.services')}
     >
       <PageHeader

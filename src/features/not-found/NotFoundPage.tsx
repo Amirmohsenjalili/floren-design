@@ -11,6 +11,8 @@ export function NotFoundPage() {
     <PageWrapper
       title={t('seo.notFound.title')}
       description={t('seo.notFound.description')}
+      path="/"
+      noIndex
       ariaLabel={t('scaffold.notFound')}
     >
       <Container>

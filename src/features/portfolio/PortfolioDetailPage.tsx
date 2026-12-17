@@ -12,6 +12,8 @@ export function PortfolioDetailPage() {
     <PageWrapper
       title={t('seo.portfolioDetail.title')}
       description={t('seo.portfolioDetail.description')}
+      path={slug ? `/portfolio/${slug}` : '/portfolio'}
+      noIndex
       ariaLabel={t('scaffold.portfolioDetail')}
     >
       <PageHeader

@@ -12,6 +12,8 @@ export function AboutPage() {
     <PageWrapper
       title={t('seo.about.title')}
       description={t('seo.about.description')}
+      path="/about"
+      image="/about-atelier.webp"
       ariaLabel={t('scaffold.about')}
     >
       <PageHeader

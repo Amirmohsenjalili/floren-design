@@ -11,6 +11,8 @@ export function ContactPage() {
     <PageWrapper
       title={t('seo.contact.title')}
       description={t('seo.contact.description')}
+      path="/contact"
+      image="/contact-atelier.webp"
       ariaLabel={t('scaffold.contact')}
     >
       <PageHeader

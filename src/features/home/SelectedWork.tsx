@@ -5,6 +5,7 @@ import { Link as RouterLink } from 'react-router-dom';
 import { Container } from '@/components/common';
 import { ROUTES } from '@/constants/routes';
 import { useLanguage } from '@/hooks';
+import { responsiveWebp } from '@/utils/images';
 
 function WorkMeta({
   index,
@@ -34,6 +35,10 @@ export function SelectedWork() {
   const { t } = useTranslation();
   const { language } = useLanguage();
   const isFa = language === 'fa';
+  const img01 = responsiveWebp('/home-hero.webp');
+  const img02 = responsiveWebp('/selected-3.webp');
+  const img03 = responsiveWebp('/selected-2.webp');
+  const img04 = responsiveWebp('/selected-4.webp');
 
   return (
     <Box
@@ -116,7 +121,9 @@ export function SelectedWork() {
         >
           <Box
             component="img"
-            src="/home-hero.webp"
+            src={img01.src}
+            srcSet={img01.srcSet}
+            sizes="(max-width: 900px) 100vw, 66vw"
             alt={t('home.selectedWork.items.01.title')}
             loading="lazy"
             decoding="async"
@@ -147,7 +154,9 @@ export function SelectedWork() {
           </Box>
           <Box
             component="img"
-            src="/selected-3.webp"
+            src={img02.src}
+            srcSet={img02.srcSet}
+            sizes="(max-width: 900px) 100vw, 25vw"
             alt={t('home.selectedWork.items.02.title')}
             loading="lazy"
             decoding="async"
@@ -161,7 +170,9 @@ export function SelectedWork() {
           />
           <Box
             component="img"
-            src="/selected-2.webp"
+            src={img03.src}
+            srcSet={img03.srcSet}
+            sizes="(max-width: 900px) 100vw, 25vw"
             alt={t('home.selectedWork.items.03.title')}
             loading="lazy"
             decoding="async"
@@ -192,7 +203,9 @@ export function SelectedWork() {
           </Box>
           <Box
             component="img"
-            src="/selected-4.webp"
+            src={img04.src}
+            srcSet={img04.srcSet}
+            sizes="(max-width: 900px) 100vw, 50vw"
             alt={t('home.selectedWork.items.04.title')}
             loading="lazy"
             decoding="async"

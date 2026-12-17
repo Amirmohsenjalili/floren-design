@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import { Box, Typography } from '@mui/material';
 import { ArrowUpLeft, ArrowUpRight } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
@@ -7,6 +8,7 @@ import { brandColors } from '@/app/theme/tokens';
 import { Divider } from '@/components/common';
 import { ROUTES } from '@/constants/routes';
 import { useLanguage } from '@/hooks';
+import { responsiveWebp } from '@/utils/images';
 
 /** Pencil Home Hero — editorial split layout with inset detail frame (ZY0Cx / R3zuwR / nr0cR). */
 export function Hero() {
@@ -19,6 +21,22 @@ export function Hero() {
     .split('\n')
     .map((line) => line.trim())
     .filter(Boolean);
+  const heroImg = responsiveWebp('/home-hero.webp');
+  const detailImg = responsiveWebp('/home-hero-detail.webp');
+
+  useEffect(() => {
+    const link = document.createElement('link');
+    link.rel = 'preload';
+    link.as = 'image';
+    link.href = '/home-hero-1200.webp';
+    link.setAttribute('imagesrcset', heroImg.srcSet);
+    link.setAttribute('imagesizes', '(max-width: 900px) 100vw, 55vw');
+    link.setAttribute('fetchpriority', 'high');
+    document.head.appendChild(link);
+    return () => {
+      link.remove();
+    };
+  }, [heroImg.srcSet]);
 
   return (
     <Box
@@ -41,7 +59,9 @@ export function Hero() {
       >
         <Box
           component="img"
-          src="/home-hero.webp"
+          src={heroImg.src}
+          srcSet={heroImg.srcSet}
+          sizes="100vw"
           alt={t('home.hero.imageAlt')}
           fetchPriority="high"
           decoding="async"
@@ -287,7 +307,9 @@ export function Hero() {
           >
             <Box
               component="img"
-              src="/home-hero.webp"
+              src={heroImg.src}
+              srcSet={heroImg.srcSet}
+              sizes="(max-width: 900px) 100vw, 55vw"
               alt={t('home.hero.imageAlt')}
               fetchPriority="high"
               decoding="async"
@@ -363,9 +385,12 @@ export function Hero() {
           >
             <Box
               component="img"
-              src="/home-hero-detail.webp"
+              src={detailImg.src}
+              srcSet={detailImg.srcSet}
+              sizes="252px"
               alt={t('home.hero.detailAlt')}
               loading="lazy"
+              decoding="async"
               sx={{
                 display: 'block',
                 width: '100%',

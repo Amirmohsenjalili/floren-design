@@ -1,11 +1,10 @@
 import { Box } from '@mui/material';
 import { Outlet } from 'react-router-dom';
+import { JsonLd } from '@/components/seo/JsonLd';
 import { Header } from './components/Header/Header';
 import { Footer } from './components/Footer/Footer';
 
-/**
- * Shared website shell from Pencil Nav + Footer components.
- */
+/** Shared website shell from Pencil Nav + Footer components. */
 export function MainLayout() {
   return (
     <Box
@@ -17,6 +16,7 @@ export function MainLayout() {
         color: 'text.primary',
       }}
     >
+      <JsonLd />
       <Header />
       <Box
         component="div"

@@ -13,6 +13,8 @@ export function PortfolioPage() {
     <PageWrapper
       title={t('seo.portfolio.title')}
       description={t('seo.portfolio.description')}
+      path="/portfolio"
+      image="/portfolio/01.webp"
       ariaLabel={t('scaffold.portfolio')}
     >
       <PageHeader

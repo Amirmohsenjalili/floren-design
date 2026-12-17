@@ -1,4 +1,5 @@
 import { Box, type BoxProps } from '@mui/material';
+import { responsiveWebp } from '@/utils/images';
 
 interface ImageFrameProps extends Omit<BoxProps, 'component'> {
   src: string;
@@ -6,6 +7,9 @@ interface ImageFrameProps extends Omit<BoxProps, 'component'> {
   ratio?: `${number}/${number}` | number;
   objectFit?: 'cover' | 'contain';
   priority?: boolean;
+  /** Use generated -800/-1200 WebP variants when available. */
+  responsive?: boolean;
+  sizes?: string;
 }
 
 export function ImageFrame({
@@ -14,9 +18,13 @@ export function ImageFrame({
   ratio = '4/5',
   objectFit = 'cover',
   priority = false,
+  responsive = true,
+  sizes,
   sx,
   ...props
 }: ImageFrameProps) {
+  const img = responsive && src.endsWith('.webp') ? responsiveWebp(src) : { src, srcSet: undefined, sizes: undefined };
+
   return (
     <Box
       {...props}
@@ -25,7 +33,6 @@ export function ImageFrame({
           position: 'relative',
           overflow: 'hidden',
           width: '100%',
-          // Avoid bare `n/m` strings — stylis/emotion crashes on `/` in values.
           aspectRatio:
             typeof ratio === 'number'
               ? String(ratio)
@@ -40,7 +47,9 @@ export function ImageFrame({
     >
       <Box
         component="img"
-        src={src}
+        src={img.src}
+        srcSet={img.srcSet}
+        sizes={sizes ?? img.sizes}
         alt={alt}
         loading={priority ? 'eager' : 'lazy'}
         decoding="async"

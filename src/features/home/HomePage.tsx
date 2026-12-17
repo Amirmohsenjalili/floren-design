@@ -18,6 +18,8 @@ export function HomePage() {
     <PageWrapper
       title={t('seo.home.title')}
       description={t('seo.home.description')}
+      path="/"
+      image="/home-hero.webp"
       ariaLabel={t('scaffold.home')}
     >
       <Hero />
