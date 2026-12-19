@@ -44,10 +44,13 @@ export function Logo({ size = 'desktop', invert = false }: LogoProps) {
     >
       <Box
         component="img"
-        src="/logo-monogram.webp"
+        src="/logo-monogram-96.webp"
+        srcSet="/logo-monogram-96.webp 96w, /logo-monogram.webp 384w"
+        sizes={isMobile ? '34px' : '44px'}
         alt=""
         width={monogram.width}
         height={monogram.height}
+        decoding="async"
         sx={{
           width: monogram.width,
           height: monogram.height,

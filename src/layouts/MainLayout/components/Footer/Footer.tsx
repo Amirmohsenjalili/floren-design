@@ -87,7 +87,6 @@ export function Footer() {
   const { t } = useTranslation();
   const { language } = useLanguage();
   const isFa = language === 'fa';
-
   const bodySx = {
     m: 0,
     fontFamily: 'inherit',
@@ -122,7 +121,8 @@ export function Footer() {
         mt: 'auto',
         color: '#F6F2EA',
         overflow: 'hidden',
-        backgroundImage: 'url(/bg-footer-photo.webp)',
+        bgcolor: '#1E2419',
+        backgroundImage: 'url(/bg-footer-photo-800.webp)',
         backgroundSize: 'cover',
         backgroundPosition: 'center',
       }}
@@ -207,7 +207,13 @@ export function Footer() {
           <Box
             component="img"
             src="/logo-monogram.webp"
+            srcSet="/logo-monogram-96.webp 96w, /logo-monogram.webp 384w"
+            sizes="(max-width: 900px) 76px, 168px"
             alt=""
+            loading="lazy"
+            decoding="async"
+            width={168}
+            height={150}
             sx={{
               width: { xs: 76, md: 168 },
               height: { xs: 68, md: 150 },

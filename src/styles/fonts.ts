@@ -1,17 +1,21 @@
-/**
- * Clean sans stack — closer to Donse (IRANYekanX) without commercial fonts.
- * FA + EN display/body both use the same modern sans (no Amiri / Cormorant).
- */
-import '@fontsource/vazirmatn/arabic-300.css';
-import '@fontsource/vazirmatn/arabic-400.css';
-import '@fontsource/vazirmatn/arabic-500.css';
-import '@fontsource/vazirmatn/arabic-600.css';
-import '@fontsource/vazirmatn/arabic-700.css';
+import type { AppLanguage } from '@/app/config/appConfig';
+import './fonts.css';
 
-import '@fontsource/jost/latin-300.css';
-import '@fontsource/jost/latin-400.css';
-import '@fontsource/jost/latin-500.css';
-import '@fontsource/jost/latin-600.css';
-import '@fontsource/jost/latin-700.css';
-import '@fontsource/jost/latin-ext-400.css';
-import '@fontsource/jost/latin-ext-600.css';
+const JOST_STYLESHEET_ID = 'floren-jost-fonts';
+
+/** Load the English display face only when that language is active. */
+export function ensureLanguageFonts(language: AppLanguage) {
+  if (language !== 'en' || typeof document === 'undefined') {
+    return;
+  }
+
+  if (document.getElementById(JOST_STYLESHEET_ID)) {
+    return;
+  }
+
+  const link = document.createElement('link');
+  link.id = JOST_STYLESHEET_ID;
+  link.rel = 'stylesheet';
+  link.href = '/fonts/jost.css';
+  document.head.appendChild(link);
+}

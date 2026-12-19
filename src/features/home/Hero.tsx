@@ -1,4 +1,3 @@
-import { useEffect } from 'react';
 import { Box, Button, Typography } from '@mui/material';
 import { ArrowUpLeft, ArrowUpRight } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
@@ -20,23 +19,6 @@ export function Hero() {
     .split('\n')
     .map((line) => line.trim())
     .filter(Boolean);
-
-  useEffect(() => {
-    const link = document.createElement('link');
-    link.rel = 'preload';
-    link.as = 'image';
-    link.href = '/home-hero-1200.webp';
-    link.setAttribute(
-      'imagesrcset',
-      '/home-hero-800.webp 800w, /home-hero-1200.webp 1024w, /home-hero.webp 1024w',
-    );
-    link.setAttribute('imagesizes', '100vw');
-    link.setAttribute('fetchpriority', 'high');
-    document.head.appendChild(link);
-    return () => {
-      link.remove();
-    };
-  }, []);
 
   return (
     <Box

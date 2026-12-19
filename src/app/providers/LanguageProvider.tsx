@@ -2,6 +2,7 @@ import { useEffect, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import { appConfig } from '@/app/config/appConfig';
 import { getDirection, isAppLanguage } from '@/i18n';
+import { ensureLanguageFonts } from '@/styles/fonts';
 
 interface LanguageProviderProps {
   children: ReactNode;
@@ -21,6 +22,7 @@ export function LanguageProvider({ children }: LanguageProviderProps) {
     document.documentElement.lang = language;
     document.documentElement.dir = direction;
     window.localStorage.setItem(appConfig.storageKeys.language, language);
+    ensureLanguageFonts(language);
   }, [i18n.language]);
 
   return children;
