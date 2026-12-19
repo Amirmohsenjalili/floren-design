@@ -31,7 +31,7 @@ function ProjectCard({
         minWidth: 0,
         textDecoration: 'none',
         color: 'inherit',
-        '&:hover img': { transform: 'scale(1.045)' },
+        '&:hover img': { transform: 'scale(1.04)' },
         '&:hover .project-open': { color: 'primary.main' },
         '&:focus-visible': {
           outline: '1px solid',
@@ -46,7 +46,12 @@ function ProjectCard({
           bgcolor: 'background.paper',
           width: '100%',
           aspectRatio: featured ? { xs: '4 / 5', md: '16 / 9' } : '4 / 5',
-          '& img': { width: '100%', height: '100%', maxWidth: 'none' },
+          '& img': {
+            width: '100%',
+            height: '100%',
+            maxWidth: 'none',
+            transition: 'transform 560ms ease',
+          },
         }}
       >
         <SmartImage
