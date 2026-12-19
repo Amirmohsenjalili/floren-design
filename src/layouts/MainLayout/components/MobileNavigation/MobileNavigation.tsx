@@ -68,7 +68,8 @@ export function MobileNavigation({ id, open, onClose }: MobileNavigationProps) {
         spacing={4}
         sx={{
           px: `${layout.gutter.xs}px`,
-          py: 4,
+          pt: 4,
+          pb: 12,
           minHeight: '100%',
         }}
       >

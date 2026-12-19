@@ -18,12 +18,16 @@ export function Header() {
   const isFa = language === 'fa';
   const isDesktop = useMediaQuery(theme.breakpoints.up('md'));
   const location = useLocation();
-  const isHome = location.pathname === ROUTES.home;
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const menuId = useId();
   const isMenuVisible = menuOpen && !isDesktop;
-  const overlay = isHome && !scrolled && !isMenuVisible;
+  const overlay = !scrolled && !isMenuVisible;
+
+  useEffect(() => {
+    setMenuOpen(false);
+    setScrolled(window.scrollY > 24);
+  }, [location.pathname]);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
@@ -52,7 +56,7 @@ export function Header() {
       <Box
         component="header"
         sx={{
-          position: isHome ? 'fixed' : 'sticky',
+          position: 'fixed',
           top: 0,
           insetInline: 0,
           zIndex: (t) => t.zIndex.appBar,
@@ -89,7 +93,7 @@ export function Header() {
                   flex: 1,
                   display: 'flex',
                   justifyContent: 'center',
-                  gap: isFa ? `${layout.navLinkGap.desktopFa}px` : `${layout.navLinkGap.desktop}px`,
+                      gap: isFa ? '28px' : '32px',
                   minWidth: 0,
                 }}
               >

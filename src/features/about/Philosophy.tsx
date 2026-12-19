@@ -114,9 +114,9 @@ export function Philosophy() {
 
         <Typography
           sx={{
-            display: { xs: 'none', md: 'block' },
+            display: 'block',
             m: 0,
-            mt: 8,
+            mt: { xs: 5, md: 8 },
             maxWidth: 900,
             fontFamily: (theme) => theme.typography.h1.fontFamily,
             fontStyle: isFa ? 'normal' : 'italic',

@@ -5,6 +5,7 @@ export { ThemeSwitcher } from './ThemeSwitcher';
 export { Logo } from './Logo';
 export { InquireLink } from './InquireLink';
 export { PageHeader } from './PageHeader';
+export { PageMasthead } from './PageMasthead';
 export { CommissionCta } from './CommissionCta';
 export { Divider } from './Divider';
 export { ImageFrame } from './ImageFrame';

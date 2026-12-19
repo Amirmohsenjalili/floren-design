@@ -269,7 +269,7 @@ export function Footer() {
             </MuiLink>
             <MuiLink
               href={`mailto:${CONTACT_INFO.emailPress}`}
-              sx={{ ...bodyLinkSx, display: { xs: 'none', md: 'block' } }}
+              sx={bodyLinkSx}
             >
               {t('footer.emailPress')}
             </MuiLink>

@@ -1,11 +1,8 @@
 import { useTranslation } from 'react-i18next';
-import { CommissionCta, PageHeader, PageWrapper } from '@/components/common';
+import { CommissionCta, PageMasthead, PageWrapper } from '@/components/common';
 import { ProcessSummary } from './ProcessSummary';
 import { ServiceBlocks } from './ServiceBlocks';
 
-/**
- * Services page — Pencil Services (header → blocks → process summary → CTA).
- */
 export function ServicesPage() {
   const { t } = useTranslation();
 
@@ -17,11 +14,13 @@ export function ServicesPage() {
       image="/service-blocks/01.webp"
       ariaLabel={t('scaffold.services')}
     >
-      <PageHeader
+      <PageMasthead
         label={t('pageHeader.services.label')}
         index={t('pageHeader.services.index')}
         title={t('pageHeader.services.title')}
         intro={t('pageHeader.services.intro')}
+        image="/services.webp"
+        imageAlt={t('home.services.imgDec')}
       />
       <ServiceBlocks />
       <ProcessSummary />

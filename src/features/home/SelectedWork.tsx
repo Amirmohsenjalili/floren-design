@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { Link as RouterLink } from 'react-router-dom';
 import { Container, SmartImage } from '@/components/common';
 import { ROUTES } from '@/constants/routes';
+import { portfolioProjectPath } from '@/features/portfolio/projects';
 import { useLanguage } from '@/hooks';
 
 const FEATURED = {
@@ -12,8 +13,8 @@ const FEATURED = {
 } as const;
 
 const GRID_ITEMS = [
-  { src: '/selected-3.webp', key: '02' },
-  { src: '/selected-2.webp', key: '03' },
+  { src: '/selected-2.webp', key: '02' },
+  { src: '/selected-3.webp', key: '03' },
   { src: '/selected-4.webp', key: '04' },
 ] as const;
 
@@ -22,18 +23,20 @@ function WorkCard({
   index,
   title,
   description,
+  projectId,
   featured = false,
 }: {
   src: string;
   index: string;
   title: string;
   description: string;
+  projectId: string;
   featured?: boolean;
 }) {
   return (
     <Box
       component={RouterLink}
-      to={ROUTES.portfolio}
+      to={portfolioProjectPath(projectId)}
       sx={{
         display: 'flex',
         flexDirection: 'column',
@@ -150,6 +153,7 @@ export function SelectedWork() {
             index={t('home.selectedWork.items.01.index')}
             title={t('home.selectedWork.items.01.title')}
             description={t('home.selectedWork.items.01.description')}
+            projectId="01"
           />
 
           <Box
@@ -166,6 +170,7 @@ export function SelectedWork() {
                 index={t(`home.selectedWork.items.${item.key}.index`)}
                 title={t(`home.selectedWork.items.${item.key}.title`)}
                 description={t(`home.selectedWork.items.${item.key}.description`)}
+                projectId={item.key}
               />
             ))}
           </Box>

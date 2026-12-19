@@ -34,6 +34,8 @@ export function PageWrapper({
   return (
     <Box
       component="main"
+      id="main-content"
+      tabIndex={-1}
       aria-label={ariaLabel}
       sx={{
         flex: 1,

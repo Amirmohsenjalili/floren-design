@@ -91,7 +91,7 @@ export function Hero() {
             lg: `${layout.gutter.lg}px`,
           },
           pt: { xs: 14, md: 16 },
-          pb: { xs: 6, md: 8 },
+          pb: { xs: 11, md: 8 },
         }}
       >
         <Typography

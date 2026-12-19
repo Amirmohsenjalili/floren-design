@@ -134,10 +134,11 @@ export function Story() {
 
           <Box
             sx={{
-              display: { xs: 'none', md: 'block' },
-              width: 400,
-              maxWidth: '32%',
+              display: 'block',
+              width: { xs: '100%', md: 400 },
+              maxWidth: { md: '32%' },
               flexShrink: 0,
+              mt: { xs: 4, md: 0 },
             }}
           >
             <ImageFrame

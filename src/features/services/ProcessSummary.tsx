@@ -1,5 +1,6 @@
 import { Box, Typography } from '@mui/material';
 import { useTranslation } from 'react-i18next';
+import { brandColors } from '@/app/theme/tokens';
 import { Container, Divider } from '@/components/common';
 import { useLanguage } from '@/hooks';
 
@@ -16,9 +17,9 @@ export function ProcessSummary() {
       component="section"
       aria-labelledby="services-process-title"
       sx={{
-        bgcolor: 'background.default',
-        pt: { xs: 4, md: 5.5 },
-        pb: { xs: 6, md: 8 },
+        bgcolor: brandColors.olive,
+        pt: { xs: 6.5, md: 10 },
+        pb: { xs: 7, md: 10 },
       }}
     >
       <Container>
@@ -31,7 +32,7 @@ export function ProcessSummary() {
             fontSize: isFa ? '0.75rem' : '0.75rem',
             letterSpacing: isFa ? 0 : '0.14em',
             textTransform: isFa ? 'none' : 'uppercase',
-            color: 'text.secondary',
+            color: '#B3B9A2',
             lineHeight: 1.4,
           }}
         >
@@ -50,13 +51,13 @@ export function ProcessSummary() {
             fontSize: { xs: isFa ? '1.75rem' : '1.875rem', md: isFa ? '2.25rem' : '2.5rem' },
             lineHeight: 1.2,
             letterSpacing: isFa ? 0 : '-0.015em',
-            color: 'text.primary',
+            color: brandColors.ivory,
           }}
         >
           {t('services.process.title')}
         </Typography>
 
-        <Divider sx={{ mb: { xs: 3.5, md: 4.5 } }} />
+        <Divider tone="inverse" sx={{ mb: { xs: 3.5, md: 4.5 } }} />
 
         <Box
           component="ol"
@@ -79,7 +80,7 @@ export function ProcessSummary() {
                 borderInlineStart: {
                   md: index === 0 ? 'none' : '1px solid',
                 },
-                borderColor: { md: 'divider' },
+                borderColor: { md: 'rgba(246, 242, 234, 0.16)' },
               }}
             >
               <Typography
@@ -90,7 +91,7 @@ export function ProcessSummary() {
                   fontFamily: (theme) => theme.typography.h1.fontFamily,
                   fontSize: '1.0625rem',
                   lineHeight: 1.2,
-                  color: 'text.disabled',
+                  color: 'rgba(246, 242, 234, 0.55)',
                 }}
               >
                 {t(`services.process.steps.${key}.numeral`)}
@@ -104,7 +105,7 @@ export function ProcessSummary() {
                   fontWeight: isFa ? 400 : 300,
                   fontSize: { xs: '1.25rem', md: '1.5625rem' },
                   lineHeight: 1.2,
-                  color: 'text.primary',
+                  color: brandColors.ivory,
                 }}
               >
                 {t(`services.process.steps.${key}.title`)}
@@ -116,7 +117,7 @@ export function ProcessSummary() {
                   fontFamily: 'inherit',
                   fontSize: { xs: '0.9375rem', md: '1rem' },
                   lineHeight: isFa ? 1.9 : 1.7,
-                  color: 'text.secondary',
+                  color: 'rgba(246, 242, 234, 0.74)',
                 }}
               >
                 {t(`services.process.steps.${key}.body`)}

@@ -16,9 +16,28 @@ function scrollPageToTop() {
   body.style.scrollBehavior = previousBody;
 }
 
-/** Open every in-app navigation at the top of the destination page. */
+function scrollToHash(hash: string) {
+  const id = decodeURIComponent(hash.replace(/^#/, ''));
+  if (!id) {
+    return false;
+  }
+
+  const target = document.getElementById(id);
+  if (!target) {
+    return false;
+  }
+
+  const html = document.documentElement;
+  const previous = html.style.scrollBehavior;
+  html.style.scrollBehavior = 'auto';
+  target.scrollIntoView({ block: 'start' });
+  html.style.scrollBehavior = previous;
+  return true;
+}
+
+/** Open every in-app navigation at the top, unless the link points at a section. */
 export function ScrollToTop() {
-  const { key, pathname } = useLocation();
+  const { key, pathname, hash } = useLocation();
 
   useLayoutEffect(() => {
     if ('scrollRestoration' in window.history) {
@@ -27,16 +46,38 @@ export function ScrollToTop() {
   }, []);
 
   useLayoutEffect(() => {
-    scrollPageToTop();
+    if (!hash) {
+      scrollPageToTop();
+      const frame = window.requestAnimationFrame(scrollPageToTop);
+      const timeout = window.setTimeout(scrollPageToTop, 0);
 
-    const frame = window.requestAnimationFrame(scrollPageToTop);
-    const timeout = window.setTimeout(scrollPageToTop, 0);
+      return () => {
+        window.cancelAnimationFrame(frame);
+        window.clearTimeout(timeout);
+      };
+    }
+
+    let tries = 0;
+    let timer = 0;
+
+    const attempt = () => {
+      if (scrollToHash(hash) || tries >= 20) {
+        if (tries >= 20 && !document.getElementById(decodeURIComponent(hash.replace(/^#/, '')))) {
+          scrollPageToTop();
+        }
+        return;
+      }
+
+      tries += 1;
+      timer = window.setTimeout(attempt, 50);
+    };
+
+    attempt();
 
     return () => {
-      window.cancelAnimationFrame(frame);
-      window.clearTimeout(timeout);
+      window.clearTimeout(timer);
     };
-  }, [key, pathname]);
+  }, [hash, key, pathname]);
 
   return null;
 }

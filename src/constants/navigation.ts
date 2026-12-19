@@ -1,7 +1,7 @@
 import { ROUTES } from './routes';
 
 export interface NavItem {
-  key: 'home' | 'work' | 'aboutUs' | 'services';
+  key: 'home' | 'work' | 'aboutUs' | 'services' | 'contact';
   path: string;
 }
 
@@ -11,18 +11,27 @@ export const PRIMARY_NAV: NavItem[] = [
   { key: 'work', path: ROUTES.portfolio },
   { key: 'aboutUs', path: ROUTES.about },
   { key: 'services', path: ROUTES.services },
+  { key: 'contact', path: ROUTES.contact },
 ];
 
 export interface FooterNavItem {
-  labelKey: 'footer.selectedWork' | 'footer.aboutUs' | 'footer.services' | 'footer.instagram';
+  labelKey:
+    | 'footer.home'
+    | 'footer.selectedWork'
+    | 'footer.aboutUs'
+    | 'footer.services'
+    | 'footer.contact'
+    | 'footer.instagram';
   path?: string;
   href?: string;
 }
 
 export const FOOTER_NAVIGATE: FooterNavItem[] = [
+  { labelKey: 'footer.home', path: ROUTES.home },
   { labelKey: 'footer.selectedWork', path: ROUTES.portfolio },
   { labelKey: 'footer.aboutUs', path: ROUTES.about },
   { labelKey: 'footer.services', path: ROUTES.services },
+  { labelKey: 'footer.contact', path: ROUTES.contact },
 ];
 
 export const FOOTER_FOLLOW: FooterNavItem[] = [

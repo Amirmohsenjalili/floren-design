@@ -34,7 +34,7 @@ export function Services() {
                 {t('home.services.label')}
               </Typography>
             </Stack>
-            <Typography variant="h3" sx={{ whiteSpace: 'pre-line', fontStyle: 'italic' }}>
+            <Typography variant="h3" sx={{ whiteSpace: 'pre-line', fontStyle: isFa ? 'normal' : 'italic' }}>
               {t('home.services.title')}
             </Typography>
             <Typography variant="body2" color="text.secondary">
@@ -75,7 +75,7 @@ export function Services() {
             <Box
               key={key}
               component={RouterLink}
-              to={ROUTES.services}
+              to={`${ROUTES.services}#service-${key}`}
               sx={{
                 display: 'block',
                 pt: { xs: 2, md: 4 },

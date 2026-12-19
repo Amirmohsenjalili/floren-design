@@ -1,25 +1,88 @@
-import { Box, Typography } from '@mui/material';
+import { Box, Stack, Typography } from '@mui/material';
+import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
-import { Container, ImageFrame } from '@/components/common';
+import { Link as RouterLink } from 'react-router-dom';
+import { Container, SmartImage } from '@/components/common';
 import { useLanguage } from '@/hooks';
+import { PORTFOLIO_PROJECTS, portfolioProjectPath } from './projects';
 
-const PROJECTS = [
-  { id: '01', image: '/portfolio/01.webp' },
-  { id: '02', image: '/portfolio/02.webp' },
-  { id: '03', image: '/portfolio/03.webp' },
-  { id: '04', image: '/portfolio/04.webp' },
-  { id: '05', image: '/portfolio/05.webp' },
-  { id: '06', image: '/portfolio/06.webp' },
-  { id: '07', image: '/portfolio/07.webp' },
-  { id: '08', image: '/portfolio/08.webp' },
-  { id: '09', image: '/portfolio/09.webp' },
-] as const;
-
-/** Pencil Portfolio Gallery — project grid without filter tabs. */
-export function Gallery() {
+function ProjectCard({
+  id,
+  image,
+  featured = false,
+}: {
+  id: (typeof PORTFOLIO_PROJECTS)[number]['id'];
+  image: string;
+  featured?: boolean;
+}) {
   const { t } = useTranslation();
   const { language } = useLanguage();
   const isFa = language === 'fa';
+  const title = t(`portfolio.gallery.items.${id}.title`);
+  const Arrow = isFa ? ArrowLeft : ArrowRight;
+
+  return (
+    <Box
+      component={RouterLink}
+      to={portfolioProjectPath(id)}
+      sx={{
+        display: 'flex',
+        flexDirection: 'column',
+        minWidth: 0,
+        textDecoration: 'none',
+        color: 'inherit',
+        '&:hover img': { transform: 'scale(1.045)' },
+        '&:hover .project-open': { color: 'primary.main' },
+        '&:focus-visible': {
+          outline: '1px solid',
+          outlineColor: 'primary.main',
+          outlineOffset: 4,
+        },
+      }}
+    >
+      <Box
+        sx={{
+          overflow: 'hidden',
+          bgcolor: 'background.paper',
+          width: '100%',
+          aspectRatio: featured ? { xs: '4 / 5', md: '16 / 9' } : '4 / 5',
+          '& img': { width: '100%', height: '100%', maxWidth: 'none' },
+        }}
+      >
+        <SmartImage
+          src={image}
+          alt={title}
+          sizes={featured ? '100vw' : '(max-width: 900px) 100vw, 30vw'}
+          sx={{ width: '100%', height: '100%' }}
+        />
+      </Box>
+
+      <Stack spacing={1} sx={{ pt: { xs: 2, md: featured ? 3 : 2.25 }, maxWidth: featured ? 720 : 'none' }}>
+        <Typography variant="caption" color="secondary">
+          {t(`portfolio.gallery.items.${id}.index`)}
+        </Typography>
+        <Typography variant={featured ? 'h2' : 'h4'}>{title}</Typography>
+        <Typography variant="body1" color="text.secondary">
+          {t(`portfolio.gallery.items.${id}.kind`)}
+        </Typography>
+        <Stack
+          className="project-open"
+          direction="row"
+          spacing={1}
+          sx={{ alignItems: 'center', pt: 0.5, color: 'text.primary' }}
+        >
+          <Typography sx={{ m: 0, fontSize: '0.875rem' }}>{t('portfolio.gallery.open')}</Typography>
+          <Arrow size={15} strokeWidth={1.5} aria-hidden />
+        </Stack>
+      </Stack>
+    </Box>
+  );
+}
+
+/** Portfolio lookbook — featured opening project, then an even grid. */
+export function Gallery() {
+  const { t } = useTranslation();
+  const [featured, ...rest] = PORTFOLIO_PROJECTS;
 
   return (
     <Box
@@ -27,110 +90,43 @@ export function Gallery() {
       aria-label={t('portfolio.gallery.label')}
       sx={{
         bgcolor: 'background.default',
-        pt: { xs: 2, md: 1 },
+        pt: { xs: 6.5, md: 10 },
         pb: { xs: 6, md: 8 },
       }}
     >
       <Container>
         <Box
-          component="ul"
           sx={{
-            m: 0,
-            p: 0,
-            listStyle: 'none',
-            display: 'grid',
-            gridTemplateColumns: { xs: '1fr', md: 'repeat(3, minmax(0, 1fr))' },
-            columnGap: { md: 5 },
-            rowGap: { xs: 4.5, md: 5.5 },
-            alignItems: 'start',
+            display: 'flex',
+            justifyContent: 'space-between',
+            alignItems: 'baseline',
+            gap: 2,
+            mb: { xs: 2, md: 2.75 },
           }}
         >
-          {PROJECTS.map((project) => (
-            <Box key={project.id} component="li">
-              <Box
-                sx={{
-                  display: 'block',
-                  color: 'inherit',
-                }}
-              >
-                <ImageFrame
-                  src={project.image}
-                  alt={t(`portfolio.gallery.items.${project.id}.title`)}
-                />
-                <Typography
-                  component="p"
-                  sx={{
-                    m: 0,
-                    mt: { xs: 2, md: 2.25 },
-                    mb: 0.75,
-                    fontFamily: 'inherit',
-                    fontSize: {
-                      xs: isFa ? '0.75rem' : '0.75rem',
-                      md: isFa ? '0.75rem' : '0.75rem',
-                    },
-                    letterSpacing: isFa ? 0 : '0.15em',
-                    textTransform: isFa ? 'none' : 'uppercase',
-                    color: 'secondary.main',
-                    lineHeight: 1.4,
-                  }}
-                >
-                  {t(`portfolio.gallery.items.${project.id}.index`)}
-                </Typography>
-                <Typography
-                  component="h2"
-                  sx={{
-                    m: 0,
-                    mb: 1,
-                    fontFamily: (theme) => theme.typography.h1.fontFamily,
-                    fontWeight: isFa ? 400 : 300,
-                    fontSize: {
-                      xs: isFa ? '1.25rem' : '1.375rem',
-                      md: isFa ? '1.5rem' : '1.5625rem',
-                    },
-                    letterSpacing: isFa ? 0 : '-0.01em',
-                    lineHeight: 1.2,
-                    color: 'text.primary',
-                  }}
-                >
-                  {t(`portfolio.gallery.items.${project.id}.title`)}
-                </Typography>
-                <Typography
-                  component="p"
-                  sx={{
-                    m: 0,
-                    fontFamily: 'inherit',
-                    fontSize: {
-                      xs: isFa ? '0.75rem' : '0.75rem',
-                      md: isFa ? '0.75rem' : '0.75rem',
-                    },
-                    letterSpacing: isFa ? 0 : '0.14em',
-                    textTransform: isFa ? 'none' : 'uppercase',
-                    color: 'text.secondary',
-                    lineHeight: 1.4,
-                  }}
-                >
-                  {t(`portfolio.gallery.items.${project.id}.kind`)}
-                </Typography>
-              </Box>
-            </Box>
-          ))}
+          <Typography variant="caption" color="secondary">
+            {t('portfolio.gallery.label')}
+          </Typography>
+          <Typography variant="caption" color="text.secondary">
+            {t('portfolio.gallery.count')}
+          </Typography>
         </Box>
+        <Box aria-hidden sx={{ width: '100%', height: '1px', bgcolor: 'divider', mb: { xs: 3.5, md: 5 } }} />
 
-        <Typography
-          component="p"
-          sx={{
-            m: 0,
-            mt: { xs: 5, md: 6 },
-            fontFamily: 'inherit',
-            fontSize: { xs: isFa ? '0.75rem' : '0.75rem', md: isFa ? '0.75rem' : '0.75rem' },
-            letterSpacing: isFa ? 0 : '0.15em',
-            textTransform: isFa ? 'none' : 'uppercase',
-            color: 'text.secondary',
-            lineHeight: 1.4,
-          }}
-        >
-          {t('portfolio.gallery.count')}
-        </Typography>
+        <Stack spacing={{ xs: 5, md: 7 }}>
+          <ProjectCard id={featured.id} image={featured.image} featured />
+          <Box
+            sx={{
+              display: 'grid',
+              gridTemplateColumns: { xs: '1fr', sm: '1fr 1fr', md: 'repeat(3, minmax(0, 1fr))' },
+              gap: { xs: 4, md: 3.5 },
+            }}
+          >
+            {rest.map((project) => (
+              <ProjectCard key={project.id} id={project.id} image={project.image} />
+            ))}
+          </Box>
+        </Stack>
       </Container>
     </Box>
   );
