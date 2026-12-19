@@ -28,7 +28,7 @@ export function ProcessSummary() {
             m: 0,
             mb: 1.25,
             fontFamily: 'inherit',
-            fontSize: isFa ? '0.5625rem' : '0.5625rem',
+            fontSize: isFa ? '0.75rem' : '0.75rem',
             letterSpacing: isFa ? 0 : '0.14em',
             textTransform: isFa ? 'none' : 'uppercase',
             color: 'text.secondary',
@@ -114,7 +114,7 @@ export function ProcessSummary() {
                   m: 0,
                   maxWidth: 270,
                   fontFamily: 'inherit',
-                  fontSize: { xs: isFa ? '0.75rem' : '0.75rem', md: '0.78125rem' },
+                  fontSize: { xs: '0.9375rem', md: '1rem' },
                   lineHeight: isFa ? 1.9 : 1.7,
                   color: 'text.secondary',
                 }}

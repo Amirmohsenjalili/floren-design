@@ -185,7 +185,7 @@ export function InquiryForm({ idPrefix, footer }: InquiryFormProps) {
                 bgcolor: 'primary.main',
                 color: 'primary.contrastText',
                 fontFamily: 'inherit',
-                fontSize: isFa ? '0.6875rem' : '0.625rem',
+                fontSize: isFa ? '0.75rem' : '0.75rem',
                 letterSpacing: isFa ? 0 : '0.175em',
                 textTransform: isFa ? 'none' : 'uppercase',
                 '&.Mui-disabled': {
@@ -202,7 +202,7 @@ export function InquiryForm({ idPrefix, footer }: InquiryFormProps) {
               sx={{
                 m: 0,
                 fontFamily: 'inherit',
-                fontSize: { xs: '0.6875rem', md: '0.75rem' },
+                fontSize: { xs: '0.75rem', md: '0.75rem' },
                 color: 'text.secondary',
               }}
             >

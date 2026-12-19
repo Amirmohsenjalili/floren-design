@@ -2,7 +2,7 @@ import type { ReactNode } from 'react';
 import { Box, Link as MuiLink, Stack, Typography } from '@mui/material';
 import { useTranslation } from 'react-i18next';
 import { Link as RouterLink } from 'react-router-dom';
-import { Container, Divider, ImageFrame } from '@/components/common';
+import { Container, Divider, ImageFrame, PhoneAction } from '@/components/common';
 import { ContactPrompt } from '@/components/common/ContactPrompt';
 import { FieldLabel } from '@/components/Form/FormLabel';
 import { CONTACT_INFO, FOOTER_FOLLOW, SOCIAL_LINKS } from '@/constants/navigation';
@@ -27,7 +27,7 @@ function DetailBlock({
           sx={{
             m: 0,
             fontFamily: 'inherit',
-            fontSize: { xs: '0.8125rem', md: '0.84375rem' },
+            fontSize: { xs: '0.875rem', md: '0.875rem' },
             lineHeight: 1.55,
             color: 'text.primary',
             letterSpacing: isFa ? 0 : '0.01em',
@@ -49,7 +49,7 @@ export function ContactBody() {
   const linkSx = {
     display: 'block',
     fontFamily: 'inherit',
-    fontSize: { xs: '0.8125rem', md: '0.84375rem' },
+    fontSize: { xs: '0.875rem', md: '0.875rem' },
     lineHeight: 1.55,
     color: 'text.primary',
     textDecoration: 'none',
@@ -101,9 +101,9 @@ export function ContactBody() {
               label={t('contactBody.telephone')}
               isFa={isFa}
               lines={[
-                <MuiLink key="tel" href={CONTACT_INFO.phoneHref} sx={linkSx}>
+                <PhoneAction key="tel" sx={{ ...linkSx, textAlign: 'start' }}>
                   {t('footer.phone')}
-                </MuiLink>,
+                </PhoneAction>,
               ]}
             />
 
@@ -120,7 +120,7 @@ export function ContactBody() {
               <Stack direction="row" spacing={3.75} sx={{ flexWrap: 'wrap' }} useFlexGap>
                 {FOOTER_FOLLOW.map((item) => {
                   const label = t(item.labelKey);
-                  const sx = { ...linkSx, fontSize: { xs: '0.75rem', md: '0.78125rem' } };
+                  const sx = { ...linkSx, fontSize: { xs: '0.875rem', md: '0.9375rem' } };
                   if (item.path) {
                     return (
                       <Typography key={item.labelKey} component={RouterLink} to={item.path} sx={sx}>

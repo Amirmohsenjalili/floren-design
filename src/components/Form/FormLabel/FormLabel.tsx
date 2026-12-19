@@ -13,7 +13,7 @@ export function FieldLabel({ children }: { children: string }) {
         m: 0,
         mb: 1.5,
         fontFamily: 'inherit',
-        fontSize: isFa ? '0.5625rem' : '0.53125rem',
+        fontSize: isFa ? '0.75rem' : '0.75rem',
         letterSpacing: isFa ? 0 : '0.15em',
         textTransform: isFa ? 'none' : 'uppercase',
         color: 'text.secondary',

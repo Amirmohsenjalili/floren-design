@@ -34,8 +34,8 @@ export function Story() {
                 mb: { xs: 1.75, md: 2.25 },
                 fontFamily: 'inherit',
                 fontSize: {
-                  xs: isFa ? '0.5625rem' : '0.5rem',
-                  md: isFa ? '0.625rem' : '0.5625rem',
+                  xs: isFa ? '0.75rem' : '0.75rem',
+                  md: isFa ? '0.75rem' : '0.75rem',
                 },
                 letterSpacing: isFa ? 0 : { xs: '0.15em', md: '0.175em' },
                 textTransform: isFa ? 'none' : 'uppercase',
@@ -77,10 +77,7 @@ export function Story() {
                   m: 0,
                   flex: 1,
                   fontFamily: 'inherit',
-                  fontSize: {
-                    xs: isFa ? '0.78125rem' : '0.75rem',
-                    md: isFa ? '0.78125rem' : '0.84375rem',
-                  },
+                  fontSize: { xs: '0.9375rem', md: '1rem' },
                   lineHeight: { xs: isFa ? 2 : 1.95, md: isFa ? 2.1 : 1.9 },
                   color: 'text.secondary',
                 }}
@@ -92,10 +89,7 @@ export function Story() {
                   m: 0,
                   flex: 1,
                   fontFamily: 'inherit',
-                  fontSize: {
-                    xs: isFa ? '0.78125rem' : '0.75rem',
-                    md: isFa ? '0.78125rem' : '0.84375rem',
-                  },
+                  fontSize: { xs: '0.9375rem', md: '1rem' },
                   lineHeight: { xs: isFa ? 2 : 1.95, md: isFa ? 2.1 : 1.9 },
                   color: 'text.secondary',
                 }}
@@ -124,8 +118,8 @@ export function Story() {
                   mt: 1,
                   fontFamily: 'inherit',
                   fontSize: {
-                    xs: isFa ? '0.5625rem' : '0.4375rem',
-                    md: isFa ? '0.5625rem' : '0.53125rem',
+                    xs: isFa ? '0.75rem' : '0.75rem',
+                    md: isFa ? '0.75rem' : '0.75rem',
                   },
                   letterSpacing: isFa ? 0 : { xs: '0.14em', md: '0.16em' },
                   textTransform: isFa ? 'none' : 'uppercase',
@@ -156,7 +150,7 @@ export function Story() {
                 m: 0,
                 mt: 2.5,
                 fontFamily: 'inherit',
-                fontSize: isFa ? '0.53125rem' : '0.53125rem',
+                fontSize: isFa ? '0.75rem' : '0.75rem',
                 letterSpacing: isFa ? 0 : '0.15em',
                 textTransform: isFa ? 'none' : 'uppercase',
                 color: 'text.secondary',

@@ -11,3 +11,6 @@ export { ImageFrame } from './ImageFrame';
 export { SmartImage } from './SmartImage';
 export { ContactPrompt } from './ContactPrompt';
 export { FloatingCall } from './FloatingCall';
+export { ScrollToTop } from './ScrollToTop';
+export { PhoneAction } from './PhoneAction';
+export { ContactInfoDialog } from './ContactInfoDialog';

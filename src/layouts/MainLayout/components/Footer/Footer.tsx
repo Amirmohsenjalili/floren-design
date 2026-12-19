@@ -2,7 +2,7 @@ import type { ReactNode } from 'react';
 import { Box, Link as MuiLink, Stack, Typography } from '@mui/material';
 import { Link as RouterLink } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { Container, LanguageSwitcher } from '@/components/common';
+import { Container, LanguageSwitcher, PhoneAction } from '@/components/common';
 import {
   CONTACT_INFO,
   FOOTER_FOLLOW,
@@ -20,7 +20,7 @@ function FooterColumnLabel({ children }: { children: string }) {
       sx={{
         m: 0,
         fontFamily: 'inherit',
-        fontSize: { xs: '0.46875rem', md: language === 'fa' ? '0.5625rem' : '0.53125rem' },
+        fontSize: { xs: '0.75rem', md: language === 'fa' ? '0.75rem' : '0.75rem' },
         letterSpacing: language === 'fa' ? '0.02em' : '0.16em',
         textTransform: language === 'fa' ? 'none' : 'uppercase',
         color: '#C4C9B2',
@@ -40,7 +40,7 @@ function FooterTextLink({ item }: { item: FooterNavItem }) {
   const sx = {
     display: 'block',
     fontFamily: 'inherit',
-    fontSize: { xs: '0.6875rem', md: '0.78125rem' },
+    fontSize: { xs: '0.875rem', md: '0.9375rem' },
     lineHeight: 1.45,
     color: 'rgba(246, 242, 234, 0.9)',
     textDecoration: 'none',
@@ -91,7 +91,7 @@ export function Footer() {
   const bodySx = {
     m: 0,
     fontFamily: 'inherit',
-    fontSize: { xs: '0.6875rem', md: '0.78125rem' },
+    fontSize: { xs: '0.875rem', md: '0.9375rem' },
     lineHeight: 1.45,
     color: 'rgba(246, 242, 234, 0.9)',
   };
@@ -107,7 +107,7 @@ export function Footer() {
   const metaSx = {
     m: 0,
     fontFamily: 'inherit',
-    fontSize: { xs: '0.46875rem', md: '0.53125rem' },
+    fontSize: { xs: '0.75rem', md: '0.75rem' },
     letterSpacing: isFa ? '0.02em' : '0.08em',
     textTransform: isFa ? ('none' as const) : ('uppercase' as const),
     color: '#C4C9B2',
@@ -168,7 +168,7 @@ export function Footer() {
                 m: 0,
                 fontFamily: (theme) => theme.typography.h1.fontFamily,
                 fontWeight: 600,
-                fontSize: { xs: '2rem', md: isFa ? '6.5rem' : '7rem' },
+                fontSize: { xs: '1.75rem', md: isFa ? '3.25rem' : '3.5rem' },
                 lineHeight: 1.05,
                 letterSpacing: isFa ? 0 : '0.02em',
                 color: '#F6F2EA',
@@ -181,7 +181,7 @@ export function Footer() {
                 display: { xs: 'block', md: 'none' },
                 mt: 0.75,
                 fontFamily: 'inherit',
-                fontSize: '0.4375rem',
+                fontSize: '0.75rem',
                 letterSpacing: isFa ? 0 : '0.14em',
                 textTransform: isFa ? 'none' : 'uppercase',
                 color: '#C4C9B2',
@@ -258,9 +258,9 @@ export function Footer() {
         >
           <FooterColumn label={t('footer.atelier')}>
             <Typography sx={bodySx}>{t('footer.addressLine2')}</Typography>
-            <MuiLink href={CONTACT_INFO.phoneHref} sx={bodyLinkSx}>
+            <PhoneAction sx={{ ...bodyLinkSx, textAlign: 'start' }}>
               {t('footer.phone')}
-            </MuiLink>
+            </PhoneAction>
           </FooterColumn>
 
           <FooterColumn label={t('footer.enquiries')}>

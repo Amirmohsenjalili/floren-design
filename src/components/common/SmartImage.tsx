@@ -48,7 +48,7 @@ export function SmartImage({
           display: 'block',
           objectFit,
           opacity: loaded || priority ? 1 : 0,
-          transition: 'opacity 420ms ease',
+          transition: 'opacity 420ms ease, transform 560ms ease',
           bgcolor: 'action.hover',
           contentVisibility: priority ? 'visible' : 'auto',
         },

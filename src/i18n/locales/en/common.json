@@ -142,6 +142,12 @@
       "call": "Call"
     }
   },
+  "contactDialog": {
+    "title": "Contact details",
+    "note": "Atelier phone, email, and Instagram.",
+    "callNow": "Call",
+    "close": "Close"
+  },
   "home": {
     "hero": {
       "eyebrow": "Tehran · Floral design studio",

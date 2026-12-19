@@ -48,6 +48,12 @@ export function ImageFrame({
                 })(),
           bgcolor: 'action.hover',
           contentVisibility: priority ? 'visible' : 'auto',
+          '& img': {
+            transition: 'opacity 420ms ease, transform 560ms ease',
+          },
+          '&:hover img': {
+            transform: 'scale(1.045)',
+          },
         },
         ...(Array.isArray(sx) ? sx : sx ? [sx] : []),
       ]}
@@ -70,8 +76,8 @@ export function ImageFrame({
           objectFit,
           display: 'block',
           opacity: loaded || priority ? 1 : 0,
-          transition: 'opacity 420ms ease',
-          willChange: 'opacity',
+          transition: 'opacity 420ms ease, transform 560ms ease',
+          willChange: 'opacity, transform',
         }}
       />
     </Box>

@@ -1,34 +1,32 @@
 import { Box, Stack, Typography } from '@mui/material';
 import { Link as RouterLink } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
+import { brandColors } from '@/app/theme/tokens';
 import { ROUTES } from '@/constants/routes';
 import { useLanguage } from '@/hooks';
 
+const brandIvory = brandColors.ivory;
+
 interface LogoProps {
   size?: 'desktop' | 'mobile';
+  invert?: boolean;
 }
 
-export function Logo({ size = 'desktop' }: LogoProps) {
+export function Logo({ size = 'desktop', invert = false }: LogoProps) {
   const { t } = useTranslation();
   const { language } = useLanguage();
   const isFa = language === 'fa';
   const isMobile = size === 'mobile';
 
-  const monogram = isMobile ? { width: 36, height: 32 } : { width: 52, height: 46 };
+  const monogram = isMobile ? { width: 34, height: 30 } : { width: 44, height: 40 };
   const wordmarkSize = isMobile
     ? isFa
       ? '1.375rem'
       : '1.0625rem'
     : isFa
-      ? '1.8125rem'
-      : '1.4375rem';
-  const studioSize = isMobile
-    ? isFa
-      ? '0.46875rem'
-      : '0.40625rem'
-    : isFa
-      ? '0.5625rem'
-      : '0.53125rem';
+      ? '1.5rem'
+      : '1.25rem';
+  const studioSize = '0.75rem';
   const studioLabel = isMobile && isFa ? 'استودیو طراحی گل' : t('brand.studio');
 
   return (
@@ -41,7 +39,7 @@ export function Logo({ size = 'desktop' }: LogoProps) {
         alignItems: 'center',
         gap: isMobile ? 1.125 : 1.75,
         textDecoration: 'none',
-        color: 'text.primary',
+        color: invert ? brandIvory : 'text.primary',
       }}
     >
       <Box
@@ -66,7 +64,7 @@ export function Logo({ size = 'desktop' }: LogoProps) {
             fontSize: wordmarkSize,
             lineHeight: 1.05,
             letterSpacing: isFa ? 0 : '0.04em',
-            color: 'text.primary',
+            color: invert ? brandIvory : 'text.primary',
             textTransform: isFa ? 'none' : 'uppercase',
           }}
         >
@@ -80,7 +78,7 @@ export function Logo({ size = 'desktop' }: LogoProps) {
             fontSize: studioSize,
             lineHeight: 1.3,
             letterSpacing: isFa ? 0 : '0.14em',
-            color: 'text.secondary',
+            color: invert ? 'rgba(246, 242, 234, 0.72)' : 'text.secondary',
             textTransform: isFa ? 'none' : 'uppercase',
             whiteSpace: 'nowrap',
           }}

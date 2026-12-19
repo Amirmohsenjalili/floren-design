@@ -1,4 +1,4 @@
-import { Box, Stack, Typography } from '@mui/material';
+import { Box, Button, Stack, Typography } from '@mui/material';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { Link as RouterLink } from 'react-router-dom';
@@ -6,27 +6,89 @@ import { Container, SmartImage } from '@/components/common';
 import { ROUTES } from '@/constants/routes';
 import { useLanguage } from '@/hooks';
 
-function WorkMeta({
+const FEATURED = {
+  src: '/home-hero.webp',
+  key: '01',
+} as const;
+
+const GRID_ITEMS = [
+  { src: '/selected-3.webp', key: '02' },
+  { src: '/selected-2.webp', key: '03' },
+  { src: '/selected-4.webp', key: '04' },
+] as const;
+
+function WorkCard({
+  src,
   index,
   title,
   description,
-  height,
+  featured = false,
 }: {
+  src: string;
   index: string;
   title: string;
   description: string;
-  height?: string | { md?: string };
+  featured?: boolean;
 }) {
   return (
-    <Stack spacing={2} sx={{ justifyContent: 'space-between', height }}>
-      <Typography variant="caption" color="secondary">
-        {index}
-      </Typography>
-      <Stack spacing={2}>
-        <Typography variant="h2">{title}</Typography>
-        <Typography variant="body1">{description}</Typography>
+    <Box
+      component={RouterLink}
+      to={ROUTES.portfolio}
+      sx={{
+        display: 'flex',
+        flexDirection: 'column',
+        minWidth: 0,
+        textDecoration: 'none',
+        color: 'inherit',
+        '&:hover img': {
+          transform: 'scale(1.045)',
+        },
+        '&:focus-visible': {
+          outline: '1px solid',
+          outlineColor: 'primary.main',
+          outlineOffset: 4,
+        },
+      }}
+    >
+      <Box
+        sx={{
+          overflow: 'hidden',
+          bgcolor: 'background.paper',
+          width: '100%',
+          minWidth: 0,
+          aspectRatio: featured ? { xs: '4 / 5', md: '16 / 9' } : '4 / 5',
+          '& img': {
+            width: '100%',
+            height: '100%',
+            maxWidth: 'none',
+          },
+        }}
+      >
+        <SmartImage
+          src={src}
+          alt={title}
+          sizes={featured ? '100vw' : '(max-width: 900px) 100vw, 30vw'}
+          sx={{ width: '100%', height: '100%' }}
+        />
+      </Box>
+
+      <Stack
+        spacing={1.25}
+        sx={{
+          minWidth: 0,
+          pt: { xs: 2, md: featured ? 3 : 2.25 },
+          maxWidth: featured ? { md: 720 } : 'none',
+        }}
+      >
+        <Typography variant="caption" color="secondary">
+          {index}
+        </Typography>
+        <Typography variant={featured ? 'h2' : 'h4'}>{title}</Typography>
+        <Typography variant="body1" color="text.secondary">
+          {description}
+        </Typography>
       </Stack>
-    </Stack>
+    </Box>
   );
 }
 
@@ -40,7 +102,7 @@ export function SelectedWork() {
       component="section"
       sx={{
         bgcolor: 'background.default',
-        pt: { xs: 6.5, md: 13 },
+        pt: { xs: 6.5, md: 12 },
         pb: { xs: 5, md: 8 },
       }}
     >
@@ -58,192 +120,87 @@ export function SelectedWork() {
             component="p"
             sx={{
               m: 0,
-              fontFamily: (theme) => theme.typography.fontFamily,
-              fontSize: {
-                xs: isFa ? '0.65625rem' : '0.53125rem',
-                md: isFa ? '0.65625rem' : '0.625rem',
-              },
-              fontWeight: 400,
-              letterSpacing: isFa ? 0 : { xs: '0.16em', md: '0.175em' },
+              fontSize: '0.8125rem',
+              letterSpacing: isFa ? 0 : '0.12em',
               textTransform: isFa ? 'none' : 'uppercase',
               color: 'secondary.main',
-              lineHeight: 1.4,
             }}
           >
             {t('home.selectedWork.label')}
           </Typography>
-
-          {t('home.selectedWork.index') ? (
-            <Typography
-              component="p"
-              sx={{
-                m: 0,
-                fontFamily: (theme) => theme.typography.fontFamily,
-                fontSize: {
-                  xs: isFa ? '0.59375rem' : '0.5rem',
-                  md: isFa ? '0.59375rem' : '0.59375rem',
-                },
-                fontWeight: 400,
-                letterSpacing: isFa ? 0 : { xs: '0.14em', md: '0.15em' },
-                textTransform: isFa ? 'none' : 'uppercase',
-                color: 'secondary.main',
-                lineHeight: 1.4,
-                textAlign: 'end',
-                maxWidth: { md: 480 },
-              }}
-            >
-              {t('home.selectedWork.index')}
-            </Typography>
-          ) : null}
-        </Box>
-
-        <Box
-          aria-hidden
-          sx={{
-            width: '100%',
-            height: '1px',
-            bgcolor: 'divider',
-            mb: { xs: 3.5, md: 5.5 },
-          }}
-        />
-
-        <Box
-          sx={{
-            display: 'grid',
-            gridTemplateColumns: { xs: '1fr', md: 'repeat(12, minmax(0, 1fr))' },
-            gap: 4,
-          }}
-        >
-          <SmartImage
-            src="/home-hero.webp"
-            sizes="(max-width: 900px) 100vw, 66vw"
-            alt={t('home.selectedWork.items.01.title')}
-            sx={{
-              display: 'block',
-              gridColumn: { md: 'span 8' },
-              width: '100%',
-              height: '80%',
-            }}
-          />
-          <Box sx={{ gridColumn: { md: 'span 4' } }}>
-            <WorkMeta
-              index={t('home.selectedWork.items.01.index')}
-              title={t('home.selectedWork.items.01.title')}
-              description={t('home.selectedWork.items.01.description')}
-              height={{ md: '80%' }}
-            />
-          </Box>
-
-          <Box sx={{ gridColumn: { md: 'span 3' } }}>
-            <WorkMeta
-              index={t('home.selectedWork.items.02.index')}
-              title={t('home.selectedWork.items.02.title')}
-              description={t('home.selectedWork.items.02.description')}
-              height="90%"
-            />
-          </Box>
-          <SmartImage
-            src="/selected-3.webp"
-            sizes="(max-width: 900px) 100vw, 25vw"
-            alt={t('home.selectedWork.items.02.title')}
-            sx={{
-              display: 'block',
-              gridColumn: { md: 'span 3' },
-              width: '100%',
-              height: '90%',
-            }}
-          />
-          <SmartImage
-            src="/selected-2.webp"
-            sizes="(max-width: 900px) 100vw, 25vw"
-            alt={t('home.selectedWork.items.03.title')}
-            sx={{
-              display: 'block',
-              gridColumn: { md: 'span 3' },
-              width: '100%',
-              height: '80%',
-            }}
-          />
-          <Box sx={{ gridColumn: { md: 'span 3' } }}>
-            <WorkMeta
-              index={t('home.selectedWork.items.03.index')}
-              title={t('home.selectedWork.items.03.title')}
-              description={t('home.selectedWork.items.03.description')}
-              height="80%"
-            />
-          </Box>
-
-          <Box sx={{ gridColumn: { md: 'span 6' } }}>
-            <WorkMeta
-              index={t('home.selectedWork.items.04.index')}
-              title={t('home.selectedWork.items.04.title')}
-              description={t('home.selectedWork.items.04.description')}
-              height="70%"
-            />
-          </Box>
-          <SmartImage
-            src="/selected-4.webp"
-            sizes="(max-width: 900px) 100vw, 50vw"
-            alt={t('home.selectedWork.items.04.title')}
-            sx={{
-              display: 'block',
-              gridColumn: { md: 'span 6' },
-              width: '100%',
-              height: '70%',
-            }}
-          />
-        </Box>
-
-        <Box
-          sx={{
-            mb: { xs: 4 },
-            borderBlockStart: '1px solid',
-            borderColor: 'divider',
-          }}
-        />
-
-        <Box
-          component={RouterLink}
-          to={ROUTES.portfolio}
-          sx={{
-            display: 'inline-flex',
-            alignItems: 'center',
-            gap: 1.5,
-            textDecoration: 'none',
-            color: 'text.primary',
-            transition: (theme) =>
-              theme.transitions.create('color', {
-                duration: theme.transitions.duration.short,
-              }),
-            '&:hover': { color: 'secondary.main' },
-            '&:focus-visible': {
-              outline: '1px solid',
-              outlineColor: 'primary.main',
-              outlineOffset: 4,
-            },
-          }}
-        >
           <Typography
-            component="span"
+            component="p"
             sx={{
-              fontFamily: (theme) => theme.typography.fontFamily,
-              fontSize: {
-                xs: isFa ? '0.6875rem' : '0.53125rem',
-                md: isFa ? '0.6875rem' : '0.65625rem',
-              },
-              fontWeight: 400,
-              letterSpacing: isFa ? 0 : '0.16em',
+              m: 0,
+              fontSize: '0.8125rem',
+              color: 'text.secondary',
+              textAlign: 'end',
+            }}
+          >
+            {t('home.selectedWork.index')}
+          </Typography>
+        </Box>
+
+        <Box aria-hidden sx={{ width: '100%', height: '1px', bgcolor: 'divider', mb: { xs: 3.5, md: 5 } }} />
+
+        <Stack spacing={{ xs: 5, md: 7 }}>
+          <WorkCard
+            featured
+            src={FEATURED.src}
+            index={t('home.selectedWork.items.01.index')}
+            title={t('home.selectedWork.items.01.title')}
+            description={t('home.selectedWork.items.01.description')}
+          />
+
+          <Box
+            sx={{
+              display: 'grid',
+              gridTemplateColumns: { xs: '1fr', sm: '1fr 1fr', md: 'repeat(3, minmax(0, 1fr))' },
+              gap: { xs: 4, md: 3.5 },
+            }}
+          >
+            {GRID_ITEMS.map((item) => (
+              <WorkCard
+                key={item.key}
+                src={item.src}
+                index={t(`home.selectedWork.items.${item.key}.index`)}
+                title={t(`home.selectedWork.items.${item.key}.title`)}
+                description={t(`home.selectedWork.items.${item.key}.description`)}
+              />
+            ))}
+          </Box>
+        </Stack>
+
+        <Box sx={{ mt: { xs: 5, md: 6 } }}>
+          <Button
+            component={RouterLink}
+            to={ROUTES.portfolio}
+            variant="outlined"
+            endIcon={
+              isFa ? (
+                <ArrowLeft size={16} strokeWidth={1.5} aria-hidden />
+              ) : (
+                <ArrowRight size={16} strokeWidth={1.5} aria-hidden />
+              )
+            }
+            sx={{
+              minHeight: 48,
+              px: 2.75,
+              borderColor: 'primary.main',
+              color: 'primary.main',
+              fontSize: '0.875rem',
+              fontWeight: 500,
+              letterSpacing: isFa ? 0 : '0.08em',
               textTransform: isFa ? 'none' : 'uppercase',
-              lineHeight: 1.2,
+              '&:hover': {
+                borderColor: 'primary.dark',
+                bgcolor: 'primary.main',
+                color: 'primary.contrastText',
+              },
             }}
           >
             {t('home.selectedWork.viewAll')}
-          </Typography>
-          {isFa ? (
-            <ArrowLeft size={16} strokeWidth={1.5} aria-hidden />
-          ) : (
-            <ArrowRight size={16} strokeWidth={1.5} aria-hidden />
-          )}
+          </Button>
         </Box>
       </Container>
     </Box>
