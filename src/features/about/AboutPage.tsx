@@ -1,10 +1,8 @@
 import { useTranslation } from 'react-i18next';
-import { CommissionCta, PageHeader, PageWrapper } from '@/components/common';
-import { AtelierImage } from './AtelierImage';
+import { CommissionCta, PageMasthead, PageWrapper } from '@/components/common';
 import { Philosophy } from './Philosophy';
 import { Story } from './Story';
 
-/** About page — Pencil About (header → atelier → story → philosophy → milestones → press → CTA). */
 export function AboutPage() {
   const { t } = useTranslation();
 
@@ -16,16 +14,16 @@ export function AboutPage() {
       image="/about-atelier.webp"
       ariaLabel={t('scaffold.about')}
     >
-      <PageHeader
+      <PageMasthead
         label={t('pageHeader.about.label')}
         index={t('pageHeader.about.index')}
         title={t('pageHeader.about.title')}
         intro={t('pageHeader.about.intro')}
+        image="/about-atelier.webp"
+        imageAlt={t('about.atelierImageAlt')}
       />
-      <AtelierImage />
       <Story />
       <Philosophy />
-
       <CommissionCta
         eyebrow={t('commissionCta.about.eyebrow')}
         headline={t('commissionCta.about.headline')}

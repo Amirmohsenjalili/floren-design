@@ -1,11 +1,7 @@
 import { useTranslation } from 'react-i18next';
-import { CommissionCta, PageHeader, PageWrapper } from '@/components/common';
+import { CommissionCta, PageMasthead, PageWrapper } from '@/components/common';
 import { Gallery } from './Gallery';
 
-/**
- * Portfolio page — Pencil Portfolio (header → gallery → CTA).
- * Filter tabs are intentionally skipped for now.
- */
 export function PortfolioPage() {
   const { t } = useTranslation();
 
@@ -17,11 +13,13 @@ export function PortfolioPage() {
       image="/portfolio/01.webp"
       ariaLabel={t('scaffold.portfolio')}
     >
-      <PageHeader
+      <PageMasthead
         label={t('pageHeader.portfolio.label')}
         index={t('pageHeader.portfolio.index')}
         title={t('pageHeader.portfolio.title')}
         intro={t('pageHeader.portfolio.intro')}
+        image="/portfolio/04.webp"
+        imageAlt={t('portfolio.gallery.items.04.title')}
       />
       <Gallery />
       <CommissionCta

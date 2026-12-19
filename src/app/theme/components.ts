@@ -56,9 +56,16 @@ export const createComponentOverrides = (): Components<Theme> => ({
         paddingInline: theme.spacing(3),
         paddingBlock: theme.spacing(1.25),
         minHeight: 44,
-        transition: theme.transitions.create(['background-color', 'color', 'border-color'], {
-          duration: theme.transitions.duration.short,
-        }),
+        transition: theme.transitions.create(
+          ['background-color', 'color', 'border-color', 'transform', 'box-shadow'],
+          { duration: theme.transitions.duration.short },
+        ),
+        '&:hover': {
+          transform: 'translateY(-2px)',
+        },
+        '@media (prefers-reduced-motion: reduce)': {
+          '&:hover': { transform: 'none' },
+        },
       }),
       contained: ({ theme }) => ({
         backgroundColor: theme.palette.primary.main,

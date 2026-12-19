@@ -3,7 +3,7 @@ import { Moon, Sun } from 'lucide-react';
 import { useLanguage, useThemeMode } from '@/hooks';
 
 /** Compact theme toggle for header utilities and mobile menu. */
-export function ThemeSwitcher() {
+export function ThemeSwitcher({ invert = false }: { invert?: boolean }) {
   const { t } = useLanguage();
   const { isDark, toggleTheme } = useThemeMode();
 
@@ -17,7 +17,7 @@ export function ThemeSwitcher() {
         sx={{
           borderRadius: 0,
           p: 0.5,
-          color: 'text.primary',
+          color: invert ? '#F6F2EA' : 'text.primary',
           '&:hover': {
             bgcolor: 'transparent',
             color: 'secondary.main',

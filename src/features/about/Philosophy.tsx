@@ -30,7 +30,7 @@ export function Philosophy() {
             m: 0,
             mb: { xs: 1.5, md: 2 },
             fontFamily: 'inherit',
-            fontSize: { xs: isFa ? '0.5625rem' : '0.5rem', md: isFa ? '0.625rem' : '0.5625rem' },
+            fontSize: { xs: isFa ? '0.75rem' : '0.75rem', md: isFa ? '0.75rem' : '0.75rem' },
             letterSpacing: isFa ? 0 : { xs: '0.16em', md: '0.175em' },
             textTransform: isFa ? 'none' : 'uppercase',
             color: '#B3B9A2',
@@ -73,7 +73,7 @@ export function Philosophy() {
                   m: 0,
                   mb: { xs: 1, md: 1.5 },
                   fontFamily: 'inherit',
-                  fontSize: { xs: isFa ? '0.5625rem' : '0.5rem', md: isFa ? '0.5625rem' : '0.5625rem' },
+                  fontSize: { xs: isFa ? '0.75rem' : '0.75rem', md: isFa ? '0.75rem' : '0.75rem' },
                   letterSpacing: isFa ? 0 : { xs: '0.14em', md: '0.16em' },
                   textTransform: isFa ? 'none' : 'uppercase',
                   color: 'secondary.main',
@@ -101,10 +101,7 @@ export function Philosophy() {
                   m: 0,
                   maxWidth: 350,
                   fontFamily: 'inherit',
-                  fontSize: {
-                    xs: isFa ? '0.75rem' : '0.71875rem',
-                    md: isFa ? '0.78125rem' : '0.8125rem',
-                  },
+                  fontSize: { xs: '0.9375rem', md: '1rem' },
                   lineHeight: { xs: isFa ? 2 : 1.9, md: isFa ? 2.05 : 1.9 },
                   color: 'rgba(246, 242, 234, 0.7)',
                 }}
@@ -117,9 +114,9 @@ export function Philosophy() {
 
         <Typography
           sx={{
-            display: { xs: 'none', md: 'block' },
+            display: 'block',
             m: 0,
-            mt: 8,
+            mt: { xs: 5, md: 8 },
             maxWidth: 900,
             fontFamily: (theme) => theme.typography.h1.fontFamily,
             fontStyle: isFa ? 'normal' : 'italic',

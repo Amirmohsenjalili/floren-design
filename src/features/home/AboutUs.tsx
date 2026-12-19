@@ -12,23 +12,44 @@ export function AboutUs() {
       sx={{
         my: { xs: 6, md: 10 },
         display: 'grid',
-        gridTemplateColumns: { xs: '1fr', md: '5fr 7fr' },
+        gridTemplateColumns: { xs: '1fr', md: 'minmax(0, 0.9fr) minmax(0, 1.1fr)' },
+        alignItems: { xs: 'stretch', md: 'center' },
         bgcolor: brandColors.olive,
         color: brandColors.ivory,
       }}
     >
-      <SmartImage
-        src="/about-atelier.webp"
-        sizes="(max-width: 900px) 100vw, 42vw"
-        alt={t('about.atelierImageAlt')}
+      <Box
         sx={{
-          display: 'block',
-          width: '100%',
-          maxHeight: { md: 940 },
+          overflow: 'hidden',
+          minWidth: 0,
+          width: { xs: '100%', md: 'auto' },
+          aspectRatio: { xs: '4 / 5', md: '4 / 5' },
+          height: { md: 640 },
+          mx: { md: 6 },
+          my: { md: 6 },
+          '& img': {
+            width: '100%',
+            height: '100%',
+            maxWidth: 'none',
+            transition: 'transform 560ms ease',
+          },
+          '&:hover img': { transform: 'scale(1.04)' },
         }}
-      />
+      >
+        <SmartImage
+          src="/about-atelier.webp"
+          sizes="(max-width: 900px) 100vw, 42vw"
+          alt={t('about.atelierImageAlt')}
+          sx={{
+            display: 'block',
+            width: '100%',
+            height: '100%',
+            objectFit: 'cover',
+          }}
+        />
+      </Box>
 
-      <Stack spacing={{ xs: 3, md: 4 }} sx={{ p: { xs: 4, md: 8, lg: 12 } }}>
+      <Stack spacing={{ xs: 3, md: 4 }} sx={{ p: { xs: 4, md: 8, lg: 10 } }}>
         <Stack direction="row" spacing={2} sx={{ alignItems: 'center' }}>
           <Typography variant="caption" color="secondary">
             {t('home.aboutUs.num')}
@@ -44,10 +65,10 @@ export function AboutUs() {
         </Typography>
 
         <Stack direction={{ xs: 'column', md: 'row' }} spacing={4}>
-          <Typography variant="body2" sx={{ color: 'rgba(246, 242, 234, 0.7)' }}>
+          <Typography variant="body1" sx={{ color: 'rgba(246, 242, 234, 0.82)' }}>
             {t('home.aboutUs.body')}
           </Typography>
-          <Typography variant="body2" sx={{ color: 'rgba(246, 242, 234, 0.7)' }}>
+          <Typography variant="body1" sx={{ color: 'rgba(246, 242, 234, 0.82)' }}>
             {t('home.aboutUs.description')}
           </Typography>
         </Stack>
@@ -55,22 +76,6 @@ export function AboutUs() {
         <Typography variant="h6" sx={{ color: brandColors.ivory }}>
           {t('home.aboutUs.body2')}
         </Typography>
-
-        {/* <Stack spacing={1} sx={{ pt: { xs: 1, md: 2 } }}>
-          <Typography
-            variant="h3"
-            sx={{
-              fontStyle: 'italic',
-              color: brandColors.ivory,
-              fontSize: { xs: '1.5rem', md: '1.5rem' },
-            }}
-          >
-            {t('home.aboutUs.founder')}
-          </Typography>
-          <Typography variant="caption" sx={{ color: '#B3B9A2' }}>
-            {t('home.aboutUs.role')}
-          </Typography>
-        </Stack> */}
       </Stack>
     </Box>
   );

@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react';
+import { ContactInfoProvider } from './ContactInfoProvider';
 import { LanguageProvider } from './LanguageProvider';
 import { ThemeProvider } from './ThemeProvider';
 
@@ -9,7 +10,9 @@ interface AppProvidersProps {
 export function AppProviders({ children }: AppProvidersProps) {
   return (
     <LanguageProvider>
-      <ThemeProvider>{children}</ThemeProvider>
+      <ThemeProvider>
+        <ContactInfoProvider>{children}</ContactInfoProvider>
+      </ThemeProvider>
     </LanguageProvider>
   );
 }

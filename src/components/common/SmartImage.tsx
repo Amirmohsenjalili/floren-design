@@ -1,4 +1,3 @@
-import { useState } from 'react';
 import { Box, type BoxProps } from '@mui/material';
 import { responsiveWebp } from '@/utils/images';
 
@@ -12,8 +11,8 @@ type SmartImageProps = Omit<BoxProps, 'component'> & {
 };
 
 /**
- * Drop-in img with responsive WebP + lazy fade-in for raw layout images
- * (Hero / SelectedWork / Process / etc.).
+ * Drop-in img with responsive WebP. Priority images stay eager for LCP;
+ * everything else waits until it is near the viewport.
  */
 export function SmartImage({
   src,
@@ -25,10 +24,9 @@ export function SmartImage({
   sx,
   ...props
 }: SmartImageProps) {
-  const [loaded, setLoaded] = useState(false);
   const img =
     responsive && src.endsWith('.webp')
-      ? responsiveWebp(src, { preferSmall: !priority })
+      ? responsiveWebp(src)
       : { src, srcSet: undefined, sizes: undefined };
 
   return (
@@ -40,17 +38,13 @@ export function SmartImage({
       alt={alt}
       loading={priority ? 'eager' : 'lazy'}
       decoding="async"
-      fetchPriority={priority ? 'high' : 'low'}
-      onLoad={() => setLoaded(true)}
+      fetchPriority={priority ? 'high' : 'auto'}
       {...props}
       sx={[
         {
           display: 'block',
           objectFit,
-          opacity: loaded || priority ? 1 : 0,
-          transition: 'opacity 420ms ease',
           bgcolor: 'action.hover',
-          contentVisibility: priority ? 'visible' : 'auto',
         },
         ...(Array.isArray(sx) ? sx : sx ? [sx] : []),
       ]}

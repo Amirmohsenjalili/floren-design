@@ -1,7 +1,9 @@
-import { Box, Typography, type BoxProps } from '@mui/material';
+import { Box, Typography, useMediaQuery, type BoxProps } from '@mui/material';
+import { useTheme } from '@mui/material/styles';
 import { ArrowUpLeft, ArrowUpRight } from 'lucide-react';
+import { brandColors } from '@/app/theme/tokens';
 import { CONTACT_INFO } from '@/constants/navigation';
-import { useLanguage } from '@/hooks';
+import { useContactInfo, useLanguage } from '@/hooks';
 import { Container } from './Container';
 
 export interface CommissionCtaProps extends BoxProps {
@@ -33,6 +35,10 @@ export function CommissionCta({
   const { language } = useLanguage();
   const isFa = language === 'fa';
   const Arrow = isFa ? ArrowUpLeft : ArrowUpRight;
+  const theme = useTheme();
+  const isDesktop = useMediaQuery(theme.breakpoints.up('md'));
+  const { open } = useContactInfo();
+  const isPhoneCta = href === CONTACT_INFO.phoneHref;
 
   return (
     <Box
@@ -40,10 +46,8 @@ export function CommissionCta({
       {...props}
       sx={[
         {
-          bgcolor: 'background.default',
-          borderBlockStart: '1px solid',
-          borderColor: 'divider',
-          py: { xs: 5.5, md: 8 },
+          bgcolor: brandColors.olive,
+          py: { xs: 6.5, md: 9 },
         },
         ...(Array.isArray(sx) ? sx : sx ? [sx] : []),
       ]}
@@ -65,11 +69,11 @@ export function CommissionCta({
                 m: 0,
                 mb: { xs: 1.5, md: 2 },
                 fontFamily: (theme) => theme.typography.fontFamily,
-                fontSize: { xs: isFa ? '0.625rem' : '0.5rem', md: isFa ? '0.625rem' : '0.5625rem' },
+                fontSize: { xs: isFa ? '0.75rem' : '0.75rem', md: isFa ? '0.75rem' : '0.75rem' },
                 fontWeight: 400,
                 letterSpacing: isFa ? 0 : '0.175em',
                 textTransform: isFa ? 'none' : 'uppercase',
-                color: 'secondary.main',
+                color: '#D6A183',
               }}
             >
               {eyebrow}
@@ -83,12 +87,12 @@ export function CommissionCta({
                 fontFamily: (theme) => theme.typography.h1.fontFamily,
                 fontWeight: isFa ? 400 : 300,
                 fontSize: {
-                  xs: isFa ? '1.625rem' : '1.75rem',
-                  md: isFa ? '2.75rem' : '2.875rem',
+                  xs: isFa ? '1.5rem' : '1.625rem',
+                  md: isFa ? '2.25rem' : '2.375rem',
                 },
                 lineHeight: { xs: 1.3, md: 1.2 },
                 letterSpacing: isFa ? 0 : '-0.01em',
-                color: 'text.primary',
+                color: brandColors.ivory,
               }}
             >
               {headline}
@@ -97,23 +101,32 @@ export function CommissionCta({
 
           <Box sx={{ justifySelf: { md: isFa ? 'start' : 'end' }, maxWidth: { md: 280 } }}>
             <Box
-              component="a"
-              href={href}
+              component={isPhoneCta && isDesktop ? 'button' : 'a'}
+              type={isPhoneCta && isDesktop ? 'button' : undefined}
+              href={isPhoneCta && isDesktop ? undefined : href}
+              onClick={isPhoneCta && isDesktop ? open : undefined}
               sx={{
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: 1.5,
                 textDecoration: 'none',
-                color: 'text.primary',
+                color: brandColors.oliveDeep,
+                bgcolor: brandColors.ivory,
+                px: 2.5,
+                minHeight: 48,
                 mb: note ? 1.5 : 0,
-                transition: (theme) =>
-                  theme.transitions.create('color', {
-                    duration: theme.transitions.duration.short,
+                appearance: 'none',
+                border: 0,
+                cursor: 'pointer',
+                font: 'inherit',
+                transition: (th) =>
+                  th.transitions.create(['background-color', 'color'], {
+                    duration: th.transitions.duration.short,
                   }),
-                '&:hover': { color: 'secondary.main' },
+                '&:hover': { bgcolor: brandColors.ivoryWarm },
                 '&:focus-visible': {
                   outline: '1px solid',
-                  outlineColor: 'primary.main',
+                  outlineColor: brandColors.ivory,
                   outlineOffset: 4,
                 },
               }}
@@ -121,10 +134,10 @@ export function CommissionCta({
               <Typography
                 component="span"
                 sx={{
-                  fontFamily: (theme) => theme.typography.fontFamily,
-                  fontSize: { xs: isFa ? '0.6875rem' : '0.53125rem', md: isFa ? '0.6875rem' : '0.65625rem' },
-                  fontWeight: 400,
-                  letterSpacing: isFa ? 0 : '0.16em',
+                  fontFamily: (th) => th.typography.fontFamily,
+                  fontSize: '0.875rem',
+                  fontWeight: 500,
+                  letterSpacing: isFa ? 0 : '0.08em',
                   textTransform: isFa ? 'none' : 'uppercase',
                   lineHeight: 1.2,
                 }}
@@ -140,10 +153,10 @@ export function CommissionCta({
                   m: 0,
                   fontFamily: (theme) =>
                     isFa ? theme.typography.fontFamily : theme.typography.h1.fontFamily,
-                  fontSize: { xs: isFa ? '0.6875rem' : '0.9375rem', md: isFa ? '0.6875rem' : '1.0625rem' },
+                  fontSize: { xs: '0.9375rem', md: '1rem' },
                   fontStyle: isFa ? 'normal' : 'italic',
                   lineHeight: isFa ? 1.9 : 1.45,
-                  color: 'text.secondary',
+                  color: 'rgba(246, 242, 234, 0.72)',
                 }}
               >
                 {note}

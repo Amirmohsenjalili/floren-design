@@ -26,7 +26,7 @@ export function Banner() {
         sx={{
           m: 0,
           fontFamily: 'inherit',
-          fontSize: { xs: '0.5rem', md: isFa ? '0.65625rem' : '0.59375rem' },
+          fontSize: { xs: '0.75rem', md: isFa ? '0.75rem' : '0.75rem' },
           letterSpacing: isFa ? '0.02em' : { xs: '0.1em', md: '0.18em' },
           textTransform: isFa ? 'none' : 'uppercase',
           textAlign: 'center',

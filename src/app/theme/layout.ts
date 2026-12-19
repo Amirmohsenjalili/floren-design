@@ -5,8 +5,8 @@ export const layout = {
   pageMaxWidth: 1440,
   contentMaxWidth: 1280,
   headerHeight: {
-    desktop: 118,
-    mobile: 76,
+    desktop: 88,
+    mobile: 72,
   },
   gutter: {
     xs: 24,

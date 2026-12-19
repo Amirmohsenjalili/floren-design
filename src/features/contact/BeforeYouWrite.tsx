@@ -27,7 +27,7 @@ export function BeforeYouWrite() {
             m: 0,
             mb: 2.5,
             fontFamily: 'inherit',
-            fontSize: '0.5625rem',
+            fontSize: '0.75rem',
             letterSpacing: isFa ? 0 : '0.175em',
             textTransform: isFa ? 'none' : 'uppercase',
             color: 'text.secondary',
@@ -60,7 +60,7 @@ export function BeforeYouWrite() {
                   m: 0,
                   maxWidth: 360,
                   fontFamily: 'inherit',
-                  fontSize: { xs: '0.75rem', md: '0.78125rem' },
+                  fontSize: { xs: '0.9375rem', md: '1rem' },
                   lineHeight: 1.85,
                   color: 'text.secondary',
                 }}

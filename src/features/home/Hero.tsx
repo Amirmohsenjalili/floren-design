@@ -1,15 +1,14 @@
-import { useEffect } from 'react';
-import { Box, Typography } from '@mui/material';
+import { Box, Button, Typography } from '@mui/material';
 import { ArrowUpLeft, ArrowUpRight } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { Link as RouterLink } from 'react-router-dom';
 import { layout } from '@/app/theme/layout';
 import { brandColors } from '@/app/theme/tokens';
-import { Divider, SmartImage } from '@/components/common';
+import { SmartImage } from '@/components/common';
 import { ROUTES } from '@/constants/routes';
 import { useLanguage } from '@/hooks';
 
-/** Pencil Home Hero — editorial split layout with inset detail frame (ZY0Cx / R3zuwR / nr0cR). */
+/** Full-bleed cinematic home hero — photo fills the first viewport. */
 export function Hero() {
   const { t } = useTranslation();
   const { language } = useLanguage();
@@ -21,368 +20,161 @@ export function Hero() {
     .map((line) => line.trim())
     .filter(Boolean);
 
-  useEffect(() => {
-    const link = document.createElement('link');
-    link.rel = 'preload';
-    link.as = 'image';
-    link.href = '/home-hero-1200.webp';
-    link.setAttribute(
-      'imagesrcset',
-      '/home-hero-800.webp 800w, /home-hero-1200.webp 1200w, /home-hero.webp 1800w',
-    );
-    link.setAttribute('imagesizes', '(max-width: 900px) 100vw, 55vw');
-    link.setAttribute('fetchpriority', 'high');
-    document.head.appendChild(link);
-    return () => {
-      link.remove();
-    };
-  }, []);
-
   return (
     <Box
       component="section"
       aria-labelledby="home-hero-heading"
       sx={{
-        bgcolor: 'background.default',
+        position: 'relative',
+        minHeight: { xs: '100svh', md: '100svh' },
+        display: 'flex',
+        alignItems: 'flex-end',
         overflow: 'hidden',
+        bgcolor: brandColors.oliveDeep,
       }}
     >
-      {/* Mobile hero media */}
+      <SmartImage
+        src="/home-hero.webp"
+        alt={t('home.hero.imageAlt')}
+        priority
+        sizes="100vw"
+        sx={{
+          position: 'absolute',
+          inset: 0,
+          width: '100%',
+          height: '100%',
+          objectPosition: 'center',
+        }}
+      />
+
+      <Box
+        aria-hidden
+        sx={{
+          position: 'absolute',
+          inset: 0,
+          background: [
+            'linear-gradient(180deg, rgba(22, 26, 18, 0.58) 0%, rgba(22, 26, 18, 0.22) 28%, rgba(22, 26, 18, 0.28) 52%, rgba(22, 26, 18, 0.78) 100%)',
+            'linear-gradient(90deg, rgba(22, 26, 18, 0.18) 0%, rgba(22, 26, 18, 0.04) 46%, rgba(22, 26, 18, 0.32) 100%)',
+          ].join(', '),
+        }}
+      />
+
       <Box
         sx={{
-          display: { xs: 'block', md: 'none' },
           position: 'relative',
+          zIndex: 1,
           width: '100%',
-          aspectRatio: String(390 / 470),
-          bgcolor: 'background.paper',
+          maxWidth: layout.pageMaxWidth,
+          mx: 'auto',
+          px: {
+            xs: `${layout.gutter.xs}px`,
+            sm: `${layout.gutter.sm}px`,
+            md: `${layout.gutter.md}px`,
+            lg: `${layout.gutter.lg}px`,
+          },
+          pt: { xs: 14, md: 16 },
+          pb: { xs: 11, md: 8 },
         }}
       >
-        <SmartImage
-          src="/home-hero.webp"
-          alt={t('home.hero.imageAlt')}
-          priority
-          sizes="100vw"
-          sx={{
-            width: '100%',
-            height: '100%',
-          }}
-        />
-        <Box
-          aria-hidden
-          sx={{
-            position: 'absolute',
-            insetInline: 0,
-            bottom: 0,
-            height: '34%',
-            background: 'linear-gradient(180deg, rgba(30, 36, 25, 0) 0%, rgba(30, 36, 25, 0.68) 100%)',
-          }}
-        />
         <Typography
+          component="p"
           sx={{
-            position: 'absolute',
-            insetInlineStart: `${layout.gutter.xs}px`,
-            bottom: 22,
             m: 0,
+            mb: { xs: 1.5, md: 2 },
             fontFamily: 'inherit',
-            fontSize: isFa ? '0.5625rem' : '0.46875rem',
-            letterSpacing: isFa ? 0 : '0.12em',
+            fontSize: '0.8125rem',
+            letterSpacing: isFa ? 0 : '0.14em',
             textTransform: isFa ? 'none' : 'uppercase',
             color: 'rgba(246, 242, 234, 0.9)',
             lineHeight: 1.4,
+            textShadow: '0 1px 18px rgba(22, 26, 18, 0.45)',
           }}
         >
-          {t('home.hero.captionIndex')} · {t('home.hero.captionTitle')}
+          {t('home.hero.eyebrow')}
         </Typography>
-      </Box>
 
-      {/* Main split frame */}
-      <Box
-        sx={{
-          maxWidth: layout.pageMaxWidth,
-          mx: 'auto',
-          display: { xs: 'block', md: 'grid' },
-          gridTemplateColumns: { md: 'minmax(0, 700fr) minmax(0, 740fr)' },
-          minHeight: { md: 820, lg: 980 },
-        }}
-      >
-        {/* Text column */}
-        <Box
+        <Typography
+          id="home-hero-heading"
+          component="h1"
           sx={{
-            display: 'flex',
-            flexDirection: 'column',
-            paddingInlineStart: {
-              xs: `${layout.gutter.xs}px`,
-              sm: `${layout.gutter.sm}px`,
-              md: `${layout.gutter.md}px`,
-              lg: `${layout.gutter.lg}px`,
+            m: 0,
+            mb: { xs: 2, md: 2.5 },
+            maxWidth: 820,
+            fontFamily: (theme) => theme.typography.h1.fontFamily,
+            fontWeight: isFa ? 500 : 400,
+            fontSize: {
+              xs: isFa ? '2.25rem' : '2.5rem',
+              md: isFa ? 'clamp(2.75rem, 4.4vw, 4.25rem)' : 'clamp(3rem, 4.8vw, 4.5rem)',
             },
-            paddingInlineEnd: {
-              xs: `${layout.gutter.xs}px`,
-              sm: `${layout.gutter.sm}px`,
-              md: 5,
-              lg: 8,
-            },
-            pt: { xs: 5, md: 14, lg: '186px' },
-            pb: { xs: 7, md: 5, lg: '38px' },
+            lineHeight: isFa ? 1.22 : 1.08,
+            letterSpacing: isFa ? 0 : '-0.02em',
+            color: brandColors.ivory,
+            textShadow: '0 2px 28px rgba(22, 26, 18, 0.4)',
           }}
         >
-          {/* Eyebrow */}
-          <Box
-            sx={{
-              display: 'inline-flex',
-              alignItems: 'center',
-              gap: '15px',
-              mb: { xs: 2, md: 3.5 },
-            }}
-          >
+          {lines.map((line, i) => (
             <Box
-              aria-hidden
+              key={`${line}-${i}`}
+              component="span"
               sx={{
-                display: { xs: 'none', md: 'block' },
-                width: 38,
-                height: '1px',
-                bgcolor: 'secondary.main',
-                flexShrink: 0,
-              }}
-            />
-            <Typography
-              component="p"
-              sx={{
-                m: 0,
-                fontFamily: 'inherit',
-                fontSize: { xs: isFa ? '0.59375rem' : '0.53125rem', md: isFa ? '0.65625rem' : '0.625rem' },
-                letterSpacing: isFa ? 0 : '0.15em',
-                textTransform: isFa ? 'none' : 'uppercase',
-                color: 'text.secondary',
-                lineHeight: 1.4,
+                display: 'block',
+                fontStyle: !isFa && lines.length > 1 && i === lines.length - 1 ? 'italic' : 'normal',
               }}
             >
-              {t('home.hero.eyebrow')}
-            </Typography>
-          </Box>
+              {line}
+            </Box>
+          ))}
+        </Typography>
 
-          {/* Headline */}
-          <Typography
-            id="home-hero-heading"
-            component="h1"
-            sx={{
-              m: 0,
-              mb: { xs: 3, md: 5.5 },
-              fontFamily: (theme) => theme.typography.h1.fontFamily,
-              fontWeight: isFa ? 400 : 300,
-              fontSize: {
-                xs: '2.875rem',
-                md: isFa ? 'clamp(4.25rem, 5.8vw, 6.25rem)' : 'clamp(4.5rem, 6.6vw, 7rem)',
-              },
-              lineHeight: isFa ? 1.12 : 0.94,
-              letterSpacing: isFa ? 0 : '-0.02em',
-              color: 'text.primary',
-            }}
-          >
-            {lines.map((line, i) => (
-              <Box
-                key={`${line}-${i}`}
-                component="span"
-                sx={{
-                  display: 'block',
-                  fontStyle: !isFa && lines.length > 1 && i === lines.length - 1 ? 'italic' : 'normal',
-                }}
-              >
-                {line}
-              </Box>
-            ))}
-          </Typography>
+        <Typography
+          sx={{
+            m: 0,
+            mb: { xs: 3.5, md: 4 },
+            maxWidth: 520,
+            fontFamily: 'inherit',
+            fontSize: { xs: '1rem', md: '1.0625rem' },
+            lineHeight: isFa ? 1.9 : 1.75,
+            color: 'rgba(246, 242, 234, 0.92)',
+            textShadow: '0 1px 16px rgba(22, 26, 18, 0.4)',
+          }}
+        >
+          {t('home.hero.body')}
+        </Typography>
 
-          {/* Paragraph */}
-          <Typography
-            sx={{
-              m: 0,
-              mb: { xs: 4, md: 6 },
-              maxWidth: 388,
-              fontFamily: 'inherit',
-              fontSize: { xs: '0.8125rem', md: isFa ? '0.875rem' : '0.9375rem' },
-              lineHeight: isFa ? 1.95 : 1.75,
-              color: 'text.secondary',
-            }}
-          >
-            {t('home.hero.body')}
-          </Typography>
-
-          {/* CTA link */}
-          <Box
+        <Box sx={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 2.5 }}>
+          <Button
             component={RouterLink}
             to={ROUTES.portfolio}
+            variant="contained"
+            endIcon={<Arrow size={16} strokeWidth={1.5} aria-hidden />}
             sx={{
-              display: 'inline-flex',
-              flexDirection: 'column',
-              gap: '11px',
-              width: { xs: 196, md: 246 },
-              maxWidth: '100%',
-              textDecoration: 'none',
-              color: 'text.primary',
-              transition: (theme) =>
-                theme.transitions.create('color', {
-                  duration: theme.transitions.duration.short,
-                }),
-              '&:hover': { color: 'secondary.main' },
-              '&:focus-visible': {
-                outline: '1px solid',
-                outlineColor: 'primary.main',
-                outlineOffset: 4,
+              minHeight: 52,
+              px: 3.25,
+              bgcolor: brandColors.ivory,
+              color: brandColors.oliveDeep,
+              fontSize: '0.875rem',
+              fontWeight: 500,
+              letterSpacing: isFa ? 0 : '0.08em',
+              textTransform: isFa ? 'none' : 'uppercase',
+              '&:hover': {
+                bgcolor: brandColors.ivoryWarm,
+                transform: 'translateY(-2px)',
               },
             }}
           >
-            <Box sx={{ display: 'inline-flex', alignItems: 'center', gap: '14px' }}>
-              <Typography
-                component="span"
-                sx={{
-                  fontFamily: 'inherit',
-                  fontSize: { xs: isFa ? '0.6875rem' : '0.5625rem', md: isFa ? '0.71875rem' : '0.65625rem' },
-                  letterSpacing: isFa ? 0 : '0.15em',
-                  textTransform: isFa ? 'none' : 'uppercase',
-                  lineHeight: 1.3,
-                }}
-              >
-                {t('home.hero.cta')}
-              </Typography>
-              <Arrow size={15} strokeWidth={1.5} aria-hidden />
-            </Box>
-            <Divider sx={{ bgcolor: 'text.disabled' }} />
-          </Box>
+            {t('home.hero.cta')}
+          </Button>
 
-          {/* Bottom meta (desktop only per Pencil) */}
-          <Box sx={{ display: { xs: 'none', md: 'block' }, mt: 'auto', pt: 6 }}>
-            <Divider sx={{ maxWidth: 300, mb: 2.5 }} />
-            <Typography
-              component="p"
-              sx={{
-                m: 0,
-                mb: 1,
-                fontFamily: 'inherit',
-                fontSize: isFa ? '0.59375rem' : '0.5625rem',
-                letterSpacing: isFa ? 0 : '0.14em',
-                textTransform: isFa ? 'none' : 'uppercase',
-                color: 'text.secondary',
-                lineHeight: 1.4,
-              }}
-            >
-              {t('home.hero.meta')}
-            </Typography>
-            <Typography
-              component="p"
-              sx={{
-                m: 0,
-                fontFamily: 'inherit',
-                fontSize: isFa ? '0.59375rem' : '0.5625rem',
-                letterSpacing: isFa ? 0 : '0.14em',
-                textTransform: isFa ? 'none' : 'uppercase',
-                color: 'text.disabled',
-                lineHeight: 1.4,
-              }}
-            >
-              {t('home.hero.season')}
-            </Typography>
-          </Box>
-        </Box>
-
-        {/* Desktop media column */}
-        <Box
-          sx={{
-            display: { xs: 'none', md: 'block' },
-            position: 'relative',
-          }}
-        >
-          <Box
+          <Typography
             sx={{
-              position: 'absolute',
-              inset: 0,
-              overflow: 'hidden',
-              bgcolor: 'background.paper',
+              m: 0,
+              fontSize: '0.8125rem',
+              letterSpacing: isFa ? 0 : '0.08em',
+              color: 'rgba(246, 242, 234, 0.72)',
             }}
           >
-            <SmartImage
-              src="/home-hero.webp"
-              alt={t('home.hero.imageAlt')}
-              priority
-              sizes="(max-width: 900px) 100vw, 55vw"
-              sx={{
-                width: '100%',
-                height: '100%',
-              }}
-            />
-            <Box
-              aria-hidden
-              sx={{
-                position: 'absolute',
-                insetInline: 0,
-                bottom: 0,
-                height: 300,
-                background:
-                  'linear-gradient(180deg, rgba(30, 36, 25, 0) 0%, rgba(30, 36, 25, 0.68) 100%)',
-              }}
-            />
-            <Box
-              sx={{
-                position: 'absolute',
-                insetInlineEnd: 40,
-                bottom: 56,
-                textAlign: 'end',
-              }}
-            >
-              <Typography
-                component="p"
-                sx={{
-                  m: 0,
-                  mb: 1,
-                  fontFamily: 'inherit',
-                  fontSize: isFa ? '0.59375rem' : '0.5625rem',
-                  letterSpacing: isFa ? 0 : '0.15em',
-                  textTransform: isFa ? 'none' : 'uppercase',
-                  color: 'rgba(246, 242, 234, 0.7)',
-                  lineHeight: 1.4,
-                }}
-              >
-                {t('home.hero.captionIndex')}
-              </Typography>
-              <Typography
-                component="p"
-                sx={{
-                  m: 0,
-                  fontFamily: (theme) => theme.typography.h1.fontFamily,
-                  fontStyle: isFa ? 'normal' : 'italic',
-                  fontWeight: 400,
-                  fontSize: isFa ? '1.375rem' : '1.3125rem',
-                  color: brandColors.ivory,
-                  lineHeight: 1.2,
-                }}
-              >
-                {t('home.hero.captionTitle')}
-              </Typography>
-            </Box>
-          </Box>
-
-          {/* Overlapping detail frame */}
-          <Box
-            sx={{
-              position: 'absolute',
-              insetInlineStart: { md: -56, lg: -134 },
-              bottom: { md: 24, lg: 8 },
-              width: { md: 196, lg: 252 },
-              aspectRatio: String(252 / 312),
-              p: '9px',
-              bgcolor: 'background.default',
-            }}
-          >
-            <SmartImage
-              src="/home-hero-detail.webp"
-              alt={t('home.hero.detailAlt')}
-              sizes="252px"
-              sx={{
-                width: '100%',
-                height: '100%',
-              }}
-            />
-          </Box>
+            {t('home.hero.meta')}
+          </Typography>
         </Box>
       </Box>
     </Box>

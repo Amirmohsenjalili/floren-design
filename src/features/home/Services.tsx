@@ -19,8 +19,9 @@ export function Services() {
       <Box
         sx={{
           display: 'grid',
-          gridTemplateColumns: { xs: '1fr', md: '5fr 7fr' },
-          gap: { xs: 4, md: 6 },
+          gridTemplateColumns: { xs: '1fr', md: 'minmax(0, 0.9fr) minmax(0, 1.1fr)' },
+          gap: { xs: 4, md: 7 },
+          alignItems: 'start',
         }}
       >
         <Box>
@@ -33,25 +34,37 @@ export function Services() {
                 {t('home.services.label')}
               </Typography>
             </Stack>
-            <Typography variant="h3" sx={{ whiteSpace: 'pre-line', fontStyle: 'italic' }}>
+            <Typography variant="h3" sx={{ whiteSpace: 'pre-line', fontStyle: isFa ? 'normal' : 'italic' }}>
               {t('home.services.title')}
             </Typography>
-            <Typography variant="caption" color="text.secondary">
+            <Typography variant="body2" color="text.secondary">
               {t('home.services.description')}
             </Typography>
           </Stack>
 
-          <SmartImage
-            src="/services.webp"
-            alt={t('home.services.imgDec')}
-            sizes="(max-width: 900px) 100vw, 70vw"
+          <Box
             sx={{
-              mt: { xs: 4, md: 10 },
-              display: 'block',
+              mt: { xs: 4, md: 8 },
+              overflow: 'hidden',
+              minWidth: 0,
               width: '100%',
-              minHeight: { md: 530 },
+              maxWidth: { md: 480 },
+              aspectRatio: '4 / 5',
+              '& img': { width: '100%', height: '100%', maxWidth: 'none' },
+              '&:hover img': { transform: 'scale(1.04)' },
             }}
-          />
+          >
+            <SmartImage
+              src="/services.webp"
+              alt={t('home.services.imgDec')}
+              sizes="(max-width: 900px) 100vw, 40vw"
+              sx={{
+                display: 'block',
+                width: '100%',
+                height: '100%',
+              }}
+            />
+          </Box>
           <Typography variant="caption" color="text.disabled" sx={{ mt: 1.5, display: 'block' }}>
             {t('home.services.imgDec')}
           </Typography>
@@ -62,7 +75,7 @@ export function Services() {
             <Box
               key={key}
               component={RouterLink}
-              to={ROUTES.services}
+              to={`${ROUTES.services}#service-${key}`}
               sx={{
                 display: 'block',
                 pt: { xs: 2, md: 4 },
@@ -71,10 +84,13 @@ export function Services() {
                 textDecoration: 'none',
                 color: 'inherit',
                 transition: (theme) =>
-                  theme.transitions.create('opacity', {
+                  theme.transitions.create(['opacity', 'padding'], {
                     duration: theme.transitions.duration.short,
                   }),
-                '&:hover': { opacity: 0.82 },
+                '&:hover': { opacity: 1, paddingInlineStart: { md: 1 } },
+                '&:hover .service-arrow': {
+                  transform: isFa ? 'translateX(-4px)' : 'translateX(4px)',
+                },
                 '&:focus-visible': {
                   outline: '1px solid',
                   outlineColor: 'primary.main',
@@ -93,11 +109,19 @@ export function Services() {
                 <Typography variant="h4" color="text.primary" sx={{ flex: 1 }}>
                   {t(`home.services.items.${key}.title`)}
                 </Typography>
-                <Box sx={{ display: 'inline-flex', color: 'text.primary' }} aria-hidden>
+                <Box
+                  className="service-arrow"
+                  sx={{
+                    display: 'inline-flex',
+                    color: 'text.primary',
+                    transition: 'transform 220ms ease',
+                  }}
+                  aria-hidden
+                >
                   <Arrow size={16} strokeWidth={1.5} />
                 </Box>
               </Stack>
-              <Typography variant="caption" color="text.secondary" sx={{ display: 'block', px: { md: 4 }, mt: 2 }}>
+              <Typography variant="body2" color="text.secondary" sx={{ display: 'block', px: { md: 4 }, mt: 2 }}>
                 {t(`home.services.items.${key}.description`)}
               </Typography>
             </Box>

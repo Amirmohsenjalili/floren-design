@@ -2,10 +2,10 @@
 import { lazy, Suspense, type ReactNode } from 'react';
 import { createBrowserRouter } from 'react-router-dom';
 import { LoadingFallback } from '@/components/feedback';
+import { HomePage } from '@/features/home';
 import { MainLayout } from '@/layouts/MainLayout';
 import { ROUTES } from '@/constants/routes';
 
-const HomePage = lazy(() => import('@/features/home').then((m) => ({ default: m.HomePage })));
 const PortfolioPage = lazy(() =>
   import('@/features/portfolio').then((m) => ({ default: m.PortfolioPage })),
 );
@@ -32,7 +32,7 @@ export const router = createBrowserRouter([
     path: '/',
     element: <MainLayout />,
     children: [
-      { index: true, element: withSuspense(<HomePage />) },
+      { index: true, element: <HomePage /> },
       { path: ROUTES.portfolio.slice(1), element: withSuspense(<PortfolioPage />) },
       {
         path: 'portfolio/:slug',

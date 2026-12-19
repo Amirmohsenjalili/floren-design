@@ -37,7 +37,7 @@ export function Process() {
               </Typography>
             </Box>
             <Typography
-              variant="caption"
+              variant="body2"
               color="text.secondary"
               sx={{ maxWidth: { xs: '100%', md: '30%' } }}
             >
@@ -57,21 +57,31 @@ export function Process() {
           >
             {STEP_KEYS.map((key) => (
               <Stack key={key} spacing={2}>
-                <SmartImage
-                  src={`/process-${key}.webp`}
-                  alt={t(`home.process.items.${key}.title`)}
-                  sizes="(max-width: 600px) 100vw, 25vw"
+                <Box
                   sx={{
-                    display: 'block',
-                    width: '100%',
-                    aspectRatio: '300 / 210',
+                    overflow: 'hidden',
+                    minWidth: 0,
+                    aspectRatio: '3 / 2',
+                    '& img': { width: '100%', height: '100%', maxWidth: 'none' },
+                    '&:hover img': { transform: 'scale(1.045)' },
                   }}
-                />
+                >
+                  <SmartImage
+                    src={`/process-${key}.webp`}
+                    alt={t(`home.process.items.${key}.title`)}
+                    sizes="(max-width: 600px) 100vw, 25vw"
+                    sx={{
+                      display: 'block',
+                      width: '100%',
+                      height: '100%',
+                    }}
+                  />
+                </Box>
                 <Typography variant="body1" color="secondary">
                   {t(`home.process.items.${key}.index`)}
                 </Typography>
                 <Typography variant="h4">{t(`home.process.items.${key}.title`)}</Typography>
-                <Typography variant="caption" color="text.secondary">
+                <Typography variant="body2" color="text.secondary">
                   {t(`home.process.items.${key}.description`)}
                 </Typography>
               </Stack>
@@ -83,10 +93,10 @@ export function Process() {
             spacing={2}
             sx={{ justifyContent: 'space-between' }}
           >
-            <Typography variant="caption" color="text.secondary">
+            <Typography variant="body2" color="text.secondary">
               {t('home.process.summary')}
             </Typography>
-            <Typography variant="caption" color="text.secondary">
+            <Typography variant="body2" color="text.secondary">
               {t('home.process.finalSummary')}
             </Typography>
           </Stack>

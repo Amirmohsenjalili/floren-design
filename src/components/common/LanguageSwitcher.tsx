@@ -11,7 +11,7 @@ interface LanguageSwitcherProps {
 export function LanguageSwitcher({ invert = false }: LanguageSwitcherProps) {
   const { language, setLanguage, t } = useLanguage();
 
-  const muted = invert ? 'rgba(246, 242, 234, 0.4)' : 'text.secondary';
+  const muted = invert ? 'rgba(246, 242, 234, 0.7)' : 'text.secondary';
   const active = invert ? 'common.white' : 'text.primary';
   const divider = invert ? 'rgba(246, 242, 234, 0.4)' : 'rgba(44, 51, 37, 0.4)';
 
@@ -47,7 +47,7 @@ export function LanguageSwitcher({ invert = false }: LanguageSwitcherProps) {
           component="span"
           sx={{
             fontFamily: (theme) => theme.typography.fontFamily,
-            fontSize: '0.65625rem',
+            fontSize: '0.75rem',
             letterSpacing: '0.08em',
             lineHeight: 1.2,
           }}
@@ -60,7 +60,7 @@ export function LanguageSwitcher({ invert = false }: LanguageSwitcherProps) {
         aria-hidden
         sx={{
           fontFamily: (theme) => theme.typography.fontFamily,
-          fontSize: '0.65625rem',
+          fontSize: '0.75rem',
           color: divider,
           lineHeight: 1.2,
         }}
@@ -89,7 +89,7 @@ export function LanguageSwitcher({ invert = false }: LanguageSwitcherProps) {
           component="span"
           sx={{
             fontFamily: (theme) => theme.typography.fontFamily,
-            fontSize: language === 'fa' ? '0.6875rem' : '0.65625rem',
+            fontSize: language === 'fa' ? '0.75rem' : '0.75rem',
             letterSpacing: language === 'fa' ? 0 : '0.08em',
             lineHeight: 1.2,
           }}

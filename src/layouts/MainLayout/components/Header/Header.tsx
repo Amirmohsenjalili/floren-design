@@ -3,7 +3,7 @@ import { Box, ButtonBase, Typography, useMediaQuery } from '@mui/material';
 import { useTheme } from '@mui/material/styles';
 import { Menu, X } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
-import { NavLink } from 'react-router-dom';
+import { NavLink, useLocation } from 'react-router-dom';
 import { Container, InquireLink, LanguageSwitcher, Logo, ThemeSwitcher } from '@/components/common';
 import { PRIMARY_NAV } from '@/constants/navigation';
 import { ROUTES } from '@/constants/routes';
@@ -17,9 +17,24 @@ export function Header() {
   const { language } = useLanguage();
   const isFa = language === 'fa';
   const isDesktop = useMediaQuery(theme.breakpoints.up('md'));
+  const location = useLocation();
   const [menuOpen, setMenuOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const menuId = useId();
   const isMenuVisible = menuOpen && !isDesktop;
+  const overlay = !scrolled && !isMenuVisible;
+
+  useEffect(() => {
+    setMenuOpen(false);
+    setScrolled(window.scrollY > 24);
+  }, [location.pathname]);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 24);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
 
   useEffect(() => {
     if (!isMenuVisible) {
@@ -32,15 +47,25 @@ export function Header() {
     };
   }, [isMenuVisible]);
 
+  const navColor = overlay ? 'rgba(246, 242, 234, 0.92)' : 'rgba(44, 51, 37, 0.8)';
+  const navActive = overlay ? '#F6F2EA' : undefined;
+  const overlayShadow = overlay ? '0 1px 14px rgba(22, 26, 18, 0.45)' : 'none';
+
   return (
     <>
       <Box
         component="header"
         sx={{
-          position: 'sticky',
+          position: 'fixed',
           top: 0,
+          insetInline: 0,
           zIndex: (t) => t.zIndex.appBar,
-          bgcolor: 'background.default',
+          bgcolor: overlay ? 'transparent' : 'background.default',
+          backgroundImage: overlay
+            ? 'linear-gradient(180deg, rgba(22, 26, 18, 0.42) 0%, rgba(22, 26, 18, 0) 100%)'
+            : 'none',
+          color: overlay ? '#F6F2EA' : 'text.primary',
+          transition: 'background-color 220ms ease, color 220ms ease, background-image 220ms ease',
         }}
       >
         <Container
@@ -57,8 +82,8 @@ export function Header() {
         >
           {isDesktop ? (
             <>
-              <Box sx={{ flex: '0 0 380px', maxWidth: '26%', minWidth: 0 }}>
-                <Logo size="desktop" />
+              <Box sx={{ flex: '0 0 auto', minWidth: 0 }}>
+                <Logo size="desktop" invert={overlay} />
               </Box>
 
               <Box
@@ -68,7 +93,7 @@ export function Header() {
                   flex: 1,
                   display: 'flex',
                   justifyContent: 'center',
-                  gap: isFa ? `${layout.navLinkGap.desktopFa}px` : `${layout.navLinkGap.desktop}px`,
+                      gap: isFa ? '28px' : '32px',
                   minWidth: 0,
                 }}
               >
@@ -79,34 +104,37 @@ export function Header() {
                     to={item.path}
                     end={item.path === ROUTES.home}
                     sx={{
-                      fontFamily: (theme) => theme.typography.fontFamily,
-                      fontSize: isFa ? '0.75rem' : '0.6875rem',
+                      fontFamily: (th) => th.typography.fontFamily,
+                      fontSize: '0.875rem',
                       fontWeight: 400,
                       letterSpacing: isFa ? 0 : '0.06em',
                       textDecoration: 'none',
-                      color: 'rgba(44, 51, 37, 0.8)',
+                      color: navColor,
+                      textShadow: overlayShadow,
                       whiteSpace: 'nowrap',
-                      transition: (theme) =>
-                        theme.transitions.create(['color', 'opacity'], {
-                          duration: theme.transitions.duration.short,
+                      transition: (th) =>
+                        th.transitions.create(['color', 'opacity'], {
+                          duration: th.transitions.duration.short,
                         }),
                       '&.active': {
-                        color: 'text.primary',
+                        color: navActive ?? 'text.primary',
                       },
                       '&:hover': {
-                        color: 'text.primary',
+                        color: overlay ? '#F6F2EA' : 'text.primary',
                       },
                       '&:focus-visible': {
                         outline: '1px solid',
-                        outlineColor: 'primary.main',
+                        outlineColor: overlay ? '#F6F2EA' : 'primary.main',
                         outlineOffset: 4,
                       },
-                      '[data-theme="dark"] &': {
-                        color: 'rgba(220, 224, 212, 0.72)',
-                        '&.active, &:hover': {
-                          color: 'text.primary',
-                        },
-                      },
+                      '[data-theme="dark"] &': overlay
+                        ? undefined
+                        : {
+                            color: 'rgba(220, 224, 212, 0.72)',
+                            '&.active, &:hover': {
+                              color: 'text.primary',
+                            },
+                          },
                     }}
                   >
                     {t(`nav.${item.key}`)}
@@ -116,8 +144,7 @@ export function Header() {
 
               <Box
                 sx={{
-                  flex: '0 0 380px',
-                  maxWidth: '26%',
+                  flex: '0 0 auto',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'flex-end',
@@ -125,25 +152,22 @@ export function Header() {
                   minWidth: 0,
                 }}
               >
-                <LanguageSwitcher />
-                <ThemeSwitcher />
+                <LanguageSwitcher invert={overlay} />
+                <ThemeSwitcher invert={overlay} />
                 <Box
                   aria-hidden
                   sx={{
                     width: '1px',
                     height: 14,
-                    bgcolor: 'rgba(44, 51, 37, 0.2)',
-                    '[data-theme="dark"] &': {
-                      bgcolor: 'rgba(220, 224, 212, 0.2)',
-                    },
+                    bgcolor: overlay ? 'rgba(246, 242, 234, 0.28)' : 'rgba(44, 51, 37, 0.2)',
                   }}
                 />
-                <InquireLink />
+                <InquireLink invert={overlay} />
               </Box>
             </>
           ) : (
             <>
-              <Logo size="mobile" />
+              <Logo size="mobile" invert={overlay} />
               <ButtonBase
                 onClick={() => setMenuOpen((open) => !open)}
                 aria-label={isMenuVisible ? t('actions.closeMenu') : t('actions.openMenu')}
@@ -153,13 +177,14 @@ export function Header() {
                   display: 'inline-flex',
                   alignItems: 'center',
                   gap: 1.25,
-                  color: 'text.primary',
+                  color: overlay ? '#F6F2EA' : 'text.primary',
+                  textShadow: overlayShadow,
                   py: 0.5,
                   px: 0.25,
                   borderRadius: 0,
                   '&:focus-visible': {
                     outline: '1px solid',
-                    outlineColor: 'primary.main',
+                    outlineColor: overlay ? '#F6F2EA' : 'primary.main',
                     outlineOffset: 4,
                   },
                 }}
@@ -167,8 +192,8 @@ export function Header() {
                 <Typography
                   component="span"
                   sx={{
-                    fontFamily: (theme) => theme.typography.fontFamily,
-                    fontSize: isFa ? '0.625rem' : '0.5625rem',
+                    fontFamily: (th) => th.typography.fontFamily,
+                    fontSize: '0.8125rem',
                     letterSpacing: isFa ? 0 : '0.14em',
                     textTransform: isFa ? 'none' : 'uppercase',
                   }}
@@ -195,7 +220,7 @@ export function Header() {
               md: `${layout.gutter.md}px`,
               lg: `${layout.gutter.lg}px`,
             },
-            bgcolor: 'divider',
+            bgcolor: overlay ? 'rgba(246, 242, 234, 0.18)' : 'divider',
           }}
         />
       </Box>

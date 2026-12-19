@@ -11,7 +11,8 @@
     "services": "Services",
     "menu": "Menu",
     "close": "Close",
-    "home": "Home"
+    "home": "Home",
+    "contact": "Contact"
   },
   "actions": {
     "inquire": "Call",
@@ -22,7 +23,8 @@
     "switchTheme": "Switch theme",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
-    "call": "Call the atelier"
+    "call": "Call the atelier",
+    "skipToContent": "Skip to content"
   },
   "footer": {
     "atelier": "Atelier",
@@ -33,6 +35,8 @@
     "phone": "+98 991 20 44 915",
     "emailAtelier": "amirmohsen.jalili2016@gmail.com",
     "emailPress": "tabatabaei.mona@gmail.com",
+    "home": "Home",
+    "contact": "Contact",
     "selectedWork": "Selected Work",
     "aboutUs": "About Us",
     "services": "Services",
@@ -51,15 +55,15 @@
     "about": "About",
     "contact": "Contact",
     "notFound": "Page not found",
-    "notFoundHint": "The page you are looking for does not exist.",
+    "notFoundHint": "This address is not on the Floren site. You can return home or view the work.",
     "backHome": "Back to home"
   },
   "pageHeader": {
     "portfolio": {
       "label": "Portfolio",
-      "index": "Nº 01 — 12   /   2019 — 2025",
+      "index": "Nº 01 — 09   /   2019 — 2025",
       "title": "Our Work,\n Space by Space.",
-      "intro": "Filter by occasion, or open a project to see it from the brief to the last candle."
+      "intro": "Open a project to see the installation up close."
     },
     "portfolioDetail": {
       "label": "Project",
@@ -70,28 +74,28 @@
     "services": {
       "label": "Services",
       "index": "Six disciplines   /   One atelier",
-      "title": "What We Create \n& What’s Included.",
-      "intro": "Each service outlines what’s included and the time required. Every project receives a clear, fixed-price proposal following an initial venue visit."
+      "title": "What We Create\n& What’s Included.",
+      "intro": "Six disciplines, from weddings to custom installations. See what each service includes below."
     },
     "about": {
       "label": "About the studio",
-      "index": "Est. 2014   /   Tehran — ",
-      "title": "A Creative Studio.\n A Clear Vision.",
-      "intro": "Five Family Members. One Shared Vision. "
+      "index": "Est. 2014   /   Tehran",
+      "title": "A Creative Studio.\nA Clear Vision.",
+      "intro": "Five family members. One shared vision."
     },
     "contact": {
-      "label": "CONTACT US",
-      "index": "Replies within three working days",
+      "label": "Contact",
+      "index": "Phone and email",
       "title": "Begin a\nconversation.",
-      "intro": "Tell us the date, the venue and roughly how many guests. Amirmohsen reads every message and replies within three working days."
+      "intro": "Call or email the atelier to plan a commission. Share the date and venue, and we will guide you from there."
     }
   },
   "beforeYouWrite": {
-    "label": "Before you write",
+    "label": "Before you call",
     "notes": {
       "reply": {
         "title": "We reply personally",
-        "body": "Every message is read by the studio, not an assistant. You will hear back within three working days."
+        "body": "Calls and emails are read by the studio, not an assistant. You will hear back within three working days."
       },
       "calendar": {
         "title": "A limited calendar",
@@ -106,9 +110,9 @@
   "contactBody": {
     "telephone": "Telephone",
     "hours": "Hours",
-    "hoursLine1": "All Days, 04:00 — 18:00",
+    "hoursLine1": "All Days, 09:00 — 18:00",
     "hoursLine2": "By appointment only",
-    "formLabel": "CONTACT US form",
+    "formLabel": "Direct contact",
     "fields": {
       "name": "Your name",
       "email": "Email",
@@ -138,14 +142,20 @@
       "error": "Something went wrong while sending. Please try again, or email us directly."
     },
     "offline": {
-      "note": "The inquiry form is temporarily offline. Call the atelier — we reply quickly.",
-      "call": "Call"
+      "note": "Call the atelier to talk through the date and venue. We reply quickly.",
+      "call": "Call the atelier"
     }
+  },
+  "contactDialog": {
+    "title": "Contact details",
+    "note": "Atelier phone, email, and Instagram.",
+    "callNow": "Call",
+    "close": "Close"
   },
   "home": {
     "hero": {
       "eyebrow": "Tehran · Floral design studio",
-      "title": "Flowers,\ndesigned for\nyour ceremoney.",
+      "title": "Flowers,\ndesigned for\nyour ceremony.",
       "body": "Flowers for weddings, ceremonies and celebrations — from one bouquet to a full ceremony arch. Every commission starts with a visit to your venue.",
       "cta": "See recent work",
       "meta": "Tehran · We travel for installations",
@@ -162,7 +172,7 @@
       "label": "SELECTED WORK",
       "index": "Nº 01 — 04   /   2019 — 2025",
       "title": "Selected\nwork.",
-      "intro": "Our selected work by our costumers.",
+      "intro": "Selected work from client commissions.",
       "viewAll": "ALL PROJECTS — 2019 / 2025",
       "items": {
         "01": {
@@ -275,6 +285,7 @@
   },
   "services": {
     "includesLabel": "Includes",
+    "jumpLabel": "Jump to a service",
     "items": {
       "01": {
         "index": "01",
@@ -367,7 +378,7 @@
   "portfolio": {
     "gallery": {
       "label": "Selected commissions",
-      "count": "Showing 09 of 12 commissions",
+      "count": "09 projects",
       "items": {
         "01": {
           "index": "No. 01",
@@ -412,9 +423,18 @@
         "09": {
           "index": "No. 09",
           "title": "A Birthday Celebration",
-          "kind": "Memorial — Tehran"
+          "kind": "Birthday — Tehran"
         }
-      }
+      },
+      "open": "View project"
+    },
+    "detail": {
+      "intro": "An installation created by Floren Design.",
+      "body": "This project is part of the studio’s completed commissions. For something similar, call or email with the date and the venue.",
+      "back": "All work",
+      "previous": "Previous project",
+      "next": "Next project",
+      "more": "More work"
     }
   },
   "about": {
@@ -426,8 +446,8 @@
       "body2": "We travel for half of our commissions, working across the Tehran region — from Damavand and Firuzkuh to Lavasan, Karaj, and Shahriar. Every arrangement begins on paper, takes shape in our atelier, and is reviewed a day before the event in the venue’s natural light.",
       "signature": "Amirmohsen Jalili",
       "role": "Founder & creative director",
-      "caption": "The atelier — , Tehran",
-      "imageAlt": "Portrait of Floren founder in the atelier"
+      "caption": "The Floren team — Tehran",
+      "imageAlt": "The Floren team in the atelier"
     },
     "philosophy": {
       "label": "Philosophy",
