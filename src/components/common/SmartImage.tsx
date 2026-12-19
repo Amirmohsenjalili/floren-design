@@ -45,6 +45,8 @@ export function SmartImage({
           display: 'block',
           objectFit,
           bgcolor: 'action.hover',
+          transform: 'scale(1)',
+          transition: 'transform 560ms ease',
         },
         ...(Array.isArray(sx) ? sx : sx ? [sx] : []),
       ]}

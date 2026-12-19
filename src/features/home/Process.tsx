@@ -62,8 +62,13 @@ export function Process() {
                     overflow: 'hidden',
                     minWidth: 0,
                     aspectRatio: '3 / 2',
-                    '& img': { width: '100%', height: '100%', maxWidth: 'none' },
-                    '&:hover img': { transform: 'scale(1.045)' },
+                    '& img': {
+                      width: '100%',
+                      height: '100%',
+                      maxWidth: 'none',
+                      transition: 'transform 560ms ease',
+                    },
+                    '&:hover img': { transform: 'scale(1.04)' },
                   }}
                 >
                   <SmartImage

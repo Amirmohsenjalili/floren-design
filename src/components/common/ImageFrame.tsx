@@ -46,7 +46,7 @@ export function ImageFrame({
                 })(),
           bgcolor: 'action.hover',
           '&:hover img': {
-            transform: 'scale(1.045)',
+            transform: 'scale(1.04)',
           },
         },
         ...(Array.isArray(sx) ? sx : sx ? [sx] : []),
@@ -68,6 +68,7 @@ export function ImageFrame({
           height: '100%',
           objectFit,
           display: 'block',
+          transform: 'scale(1)',
           transition: 'transform 560ms ease',
         }}
       />

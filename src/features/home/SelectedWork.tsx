@@ -44,7 +44,7 @@ function WorkCard({
         textDecoration: 'none',
         color: 'inherit',
         '&:hover img': {
-          transform: 'scale(1.045)',
+          transform: 'scale(1.04)',
         },
         '&:focus-visible': {
           outline: '1px solid',
@@ -64,6 +64,7 @@ function WorkCard({
             width: '100%',
             height: '100%',
             maxWidth: 'none',
+            transition: 'transform 560ms ease',
           },
         }}
       >

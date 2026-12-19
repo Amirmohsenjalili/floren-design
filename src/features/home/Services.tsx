@@ -50,7 +50,12 @@ export function Services() {
               width: '100%',
               maxWidth: { md: 480 },
               aspectRatio: '4 / 5',
-              '& img': { width: '100%', height: '100%', maxWidth: 'none' },
+              '& img': {
+                width: '100%',
+                height: '100%',
+                maxWidth: 'none',
+                transition: 'transform 560ms ease',
+              },
               '&:hover img': { transform: 'scale(1.04)' },
             }}
           >
