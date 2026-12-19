@@ -56,7 +56,7 @@ export function AboutUs() {
           {t('home.aboutUs.body2')}
         </Typography>
 
-        <Stack spacing={1} sx={{ pt: { xs: 1, md: 2 } }}>
+        {/* <Stack spacing={1} sx={{ pt: { xs: 1, md: 2 } }}>
           <Typography
             variant="h3"
             sx={{
@@ -70,7 +70,7 @@ export function AboutUs() {
           <Typography variant="caption" sx={{ color: '#B3B9A2' }}>
             {t('home.aboutUs.role')}
           </Typography>
-        </Stack>
+        </Stack> */}
       </Stack>
     </Box>
   );

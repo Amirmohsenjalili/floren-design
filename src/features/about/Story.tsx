@@ -104,7 +104,7 @@ export function Story() {
               </Typography>
             </Stack>
 
-            <Box sx={{ mt: { xs: 4.5, md: 6 } }}>
+            {/* <Box sx={{ mt: { xs: 4.5, md: 6 } }}>
               <Typography
                 sx={{
                   m: 0,
@@ -135,7 +135,7 @@ export function Story() {
               >
                 {t('about.story.role')}
               </Typography>
-            </Box>
+            </Box> */}
           </Box>
 
           <Box
@@ -146,7 +146,11 @@ export function Story() {
               flexShrink: 0,
             }}
           >
-            <ImageFrame src="/jaliliFamily.webp" alt={t('about.story.imageAlt')} ratio={500 / 540} />
+            <ImageFrame
+              src="/jaliliFamily.webp"
+              alt={t('about.story.imageAlt')}
+              ratio={500 / 540}
+            />
             <Typography
               sx={{
                 m: 0,
