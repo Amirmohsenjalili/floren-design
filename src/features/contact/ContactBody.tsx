@@ -56,8 +56,21 @@ export function ContactBody() {
             <ContactPrompt />
           </Box>
 
-          <Stack spacing={{ xs: 3.5, md: 4 }} sx={{ flex: 1, width: '100%', order: { xs: 2, md: 1 } }}>
-            <DetailBlock label={t('footer.atelier')} lines={[t('footer.addressLine2')]} />
+          <Box
+            component="address"
+            sx={{
+              flex: 1,
+              width: '100%',
+              order: { xs: 2, md: 1 },
+              display: 'flex',
+              flexDirection: 'column',
+              gap: { xs: 3.5, md: 4 },
+            }}
+          >
+            <DetailBlock
+              label={t('footer.atelier')}
+              lines={[t('brand.name'), t('footer.addressLine2')]}
+            />
 
             <DetailBlock
               label={t('footer.enquiries')}
@@ -98,7 +111,7 @@ export function ContactBody() {
                 {t('footer.instagram')}
               </MuiLink>
             </Stack>
-          </Stack>
+          </Box>
         </Stack>
       </Container>
     </Box>

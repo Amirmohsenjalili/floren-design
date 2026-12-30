@@ -19,7 +19,7 @@ export function LanguageProvider({ children }: LanguageProviderProps) {
     const language = isAppLanguage(i18n.language) ? i18n.language : appConfig.defaultLanguage;
     const direction = getDirection(language);
 
-    document.documentElement.lang = language;
+    document.documentElement.lang = language === 'fa' ? 'fa-IR' : 'en-US';
     document.documentElement.dir = direction;
     window.localStorage.setItem(appConfig.storageKeys.language, language);
     ensureLanguageFonts(language);

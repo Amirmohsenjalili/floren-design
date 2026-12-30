@@ -35,8 +35,8 @@ export function PortfolioDetailPage() {
 
   return (
     <PageWrapper
-      title={`${title} | ${t('brand.name')}`}
-      description={`${title} — ${kind}`}
+      title={`${title} | ${t('seo.portfolioDetail.title')}`}
+      description={`${title} — ${kind}. ${t('seo.portfolioDetail.description')}`}
       path={portfolioProjectPath(project.id)}
       image={project.image}
       ariaLabel={title}
@@ -64,7 +64,9 @@ export function PortfolioDetailPage() {
               <Typography variant="caption" color="secondary">
                 {t(`portfolio.gallery.items.${project.id}.index`)}
               </Typography>
-              <Typography variant="h3">{title}</Typography>
+              <Typography component="h2" variant="h3">
+                {title}
+              </Typography>
               <Typography variant="body1" color="text.secondary">
                 {kind}
               </Typography>
@@ -94,7 +96,7 @@ export function PortfolioDetailPage() {
         sx={{ bgcolor: 'background.default', pb: { xs: 6, md: 9 } }}
       >
         <Container>
-          <Typography variant="caption" color="secondary" sx={{ display: 'block', mb: 2 }}>
+          <Typography component="h2" variant="caption" color="secondary" sx={{ display: 'block', mb: 2, fontWeight: 400 }}>
             {t('portfolio.detail.more')}
           </Typography>
           <Box
@@ -152,7 +154,7 @@ export function PortfolioDetailPage() {
                   <Typography variant="caption" color="secondary" sx={{ mt: 2 }}>
                     {t(`portfolio.gallery.items.${item.id}.index`)}
                   </Typography>
-                  <Typography variant="h5" sx={{ mt: 0.75 }}>
+                  <Typography component="h3" variant="h5" sx={{ mt: 0.75 }}>
                     {relatedTitle}
                   </Typography>
                 </Box>

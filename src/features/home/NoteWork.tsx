@@ -6,6 +6,7 @@ export function NoteWork() {
   const { t } = useTranslation();
 
   return (
+    <Box component="section" aria-labelledby="home-note-heading">
     <Container>
       <Stack direction="row" spacing={2} sx={{ alignItems: 'center' }}>
         <Box sx={{ width: 40, height: 2, bgcolor: 'secondary.main' }} />
@@ -17,7 +18,7 @@ export function NoteWork() {
         direction="row"
         sx={{ justifyContent: 'space-between', alignItems: 'center', my: 4 }}
       >
-        <Typography variant="h2" sx={{ fontStyle: 'italic' }}>
+        <Typography id="home-note-heading" component="h2" variant="h2" sx={{ fontStyle: 'italic' }}>
           {t('home.noteWork.title')}
         </Typography>
         <Box sx={{ display: 'flex', flexDirection: 'column', gap: 2 }}>
@@ -26,5 +27,6 @@ export function NoteWork() {
         </Box>
       </Stack>
     </Container>
+    </Box>
   );
 }

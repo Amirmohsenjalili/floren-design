@@ -150,6 +150,7 @@ export function PageMasthead({ label, title, intro, index, image, imageAlt }: Pa
               }}
             >
               {line}
+              {i < lines.length - 1 ? ' ' : null}
             </Box>
           ))}
         </Typography>

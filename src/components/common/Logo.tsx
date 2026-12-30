@@ -27,7 +27,7 @@ export function Logo({ size = 'desktop', invert = false }: LogoProps) {
       ? '1.5rem'
       : '1.25rem';
   const studioSize = '0.75rem';
-  const studioLabel = isMobile && isFa ? 'استودیو طراحی گل' : t('brand.studio');
+  const studioLabel = isMobile && isFa ? 'گل‌آرایی مدرن' : t('brand.studio');
 
   return (
     <Box

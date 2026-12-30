@@ -9,6 +9,8 @@ export function AboutUs() {
 
   return (
     <Box
+      component="section"
+      aria-labelledby="home-about-heading"
       sx={{
         my: { xs: 6, md: 10 },
         display: 'grid',
@@ -60,7 +62,7 @@ export function AboutUs() {
           </Typography>
         </Stack>
 
-        <Typography variant="h4" sx={{ color: brandColors.ivory }}>
+        <Typography id="home-about-heading" component="h2" variant="h4" sx={{ color: brandColors.ivory }}>
           {t('home.aboutUs.title')}
         </Typography>
 
@@ -73,7 +75,7 @@ export function AboutUs() {
           </Typography>
         </Stack>
 
-        <Typography variant="h6" sx={{ color: brandColors.ivory }}>
+        <Typography component="p" variant="body1" sx={{ color: brandColors.ivory, lineHeight: 1.9 }}>
           {t('home.aboutUs.body2')}
         </Typography>
       </Stack>

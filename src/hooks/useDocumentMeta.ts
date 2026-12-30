@@ -1,5 +1,13 @@
 import { useEffect } from 'react';
-import { SITE_KEYWORDS, SITE_NAME, SITE_NAME_FA, SITE_OG_IMAGE, SITE_URL } from '@/constants/site';
+import {
+  SITE_KEYWORDS,
+  SITE_NAME,
+  SITE_NAME_FA,
+  SITE_OG_IMAGE,
+  SITE_OG_IMAGE_HEIGHT,
+  SITE_OG_IMAGE_WIDTH,
+  SITE_URL,
+} from '@/constants/site';
 import { useLanguage } from './useLanguage';
 
 export interface DocumentMetaOptions {
@@ -51,6 +59,7 @@ export function useDocumentMeta({
   const { language, direction, meta } = useLanguage();
   const canonical = `${SITE_URL}${path === '/' ? '/' : path}`;
   const absoluteImage = image.startsWith('http') ? image : `${SITE_URL}${image}`;
+  const imageAlt = `${SITE_NAME} | ${SITE_NAME_FA}`;
 
   useEffect(() => {
     document.documentElement.lang = meta.locale;
@@ -72,6 +81,9 @@ export function useDocumentMeta({
     upsertMeta('name', 'author', SITE_NAME);
     upsertMeta('name', 'robots', noIndex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large');
     upsertMeta('name', 'googlebot', noIndex ? 'noindex, nofollow' : 'index, follow');
+    upsertMeta('name', 'application-name', SITE_NAME);
+    upsertMeta('name', 'apple-mobile-web-app-title', SITE_NAME);
+    upsertMeta('name', 'format-detection', 'telephone=yes');
 
     if (title) {
       upsertMeta('property', 'og:title', title);
@@ -86,15 +98,18 @@ export function useDocumentMeta({
     upsertMeta('property', 'og:site_name', SITE_NAME);
     upsertMeta('property', 'og:url', canonical);
     upsertMeta('property', 'og:image', absoluteImage);
+    upsertMeta('property', 'og:image:alt', imageAlt);
+    upsertMeta('property', 'og:image:width', String(SITE_OG_IMAGE_WIDTH));
+    upsertMeta('property', 'og:image:height', String(SITE_OG_IMAGE_HEIGHT));
     upsertMeta('property', 'og:locale', language === 'fa' ? 'fa_IR' : 'en_US');
     upsertMeta('property', 'og:locale:alternate', language === 'fa' ? 'en_US' : 'fa_IR');
 
     upsertMeta('name', 'twitter:card', 'summary_large_image');
     upsertMeta('name', 'twitter:image', absoluteImage);
+    upsertMeta('name', 'twitter:image:alt', imageAlt);
 
     upsertLink('canonical', canonical);
     // Language is client-side (no /fa|/en paths) — only declare x-default to avoid duplicate hreflang.
     upsertLink('alternate', canonical, { hreflang: 'x-default' });
-    upsertMeta('property', 'og:image:alt', `${SITE_NAME} | ${SITE_NAME_FA}`);
-  }, [absoluteImage, canonical, description, language, noIndex, title]);
+  }, [absoluteImage, canonical, description, imageAlt, language, noIndex, title]);
 }

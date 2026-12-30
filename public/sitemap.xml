@@ -1,32 +1,133 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
   <url>
     <loc>https://www.florendesign.ir/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.florendesign.ir/home-hero.webp</image:loc>
+      <image:title>گل‌آرایی مدرن فلورن دیزاین در تهران</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.florendesign.ir/portfolio</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.florendesign.ir/portfolio/04.webp</image:loc>
+      <image:title>نمونه کارهای گل‌آرایی فلورن دیزاین</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.florendesign.ir/portfolio/01</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.florendesign.ir/portfolio/01.webp</image:loc>
+      <image:title>طراحی مدرن — گل‌آرایی عروسی فلورن</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.florendesign.ir/portfolio/02</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.florendesign.ir/portfolio/02.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.florendesign.ir/portfolio/03</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.florendesign.ir/portfolio/03.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.florendesign.ir/portfolio/04</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.florendesign.ir/portfolio/04.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.florendesign.ir/portfolio/05</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.florendesign.ir/portfolio/05.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.florendesign.ir/portfolio/06</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.florendesign.ir/portfolio/06.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.florendesign.ir/portfolio/07</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.florendesign.ir/portfolio/07.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.florendesign.ir/portfolio/08</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.florendesign.ir/portfolio/08.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.florendesign.ir/portfolio/09</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.florendesign.ir/portfolio/09.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.florendesign.ir/services</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://www.florendesign.ir/services.webp</image:loc>
+      <image:title>خدمات گل‌آرایی فلورن دیزاین</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.florendesign.ir/about</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.florendesign.ir/about-atelier.webp</image:loc>
+      <image:title>آتلیه فلورن دیزاین در تهران</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.florendesign.ir/contact</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

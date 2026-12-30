@@ -73,44 +73,47 @@ export function MobileNavigation({ id, open, onClose }: MobileNavigationProps) {
           minHeight: '100%',
         }}
       >
-        <Box
-          component="nav"
-          aria-label={t('brand.name')}
-          sx={{ display: 'flex', flexDirection: 'column', gap: 2.5 }}
-        >
-          {PRIMARY_NAV.map((item, index) => (
-            <Typography
-              key={item.key}
-              component={NavLink}
-              to={item.path}
-              end={item.path === ROUTES.home}
-              ref={index === 0 ? firstLinkRef : undefined}
-              onClick={onClose}
-              sx={{
-                fontFamily: (theme) =>
-                  isFa ? theme.typography.h3.fontFamily : theme.typography.h2.fontFamily,
-                fontWeight: isFa ? 500 : 300,
-                fontSize: isFa ? '1.75rem' : '2rem',
-                lineHeight: 1.15,
-                textDecoration: 'none',
-                color: 'text.primary',
-                letterSpacing: isFa ? 0 : '-0.01em',
-                '&.active': {
-                  color: 'secondary.main',
-                },
-                '&:focus-visible': {
-                  outline: '1px solid',
-                  outlineColor: 'primary.main',
-                  outlineOffset: 4,
-                },
-              }}
-            >
-              {t(`nav.${item.key}`)}
-            </Typography>
-          ))}
+        <Box component="nav" aria-label={t('nav.primary')}>
+          <Stack component="ul" spacing={2.5}>
+            {PRIMARY_NAV.map((item, index) => (
+              <Box component="li" key={item.key}>
+                <Typography
+                  component={NavLink}
+                  to={item.path}
+                  end={item.path === ROUTES.home}
+                  ref={index === 0 ? firstLinkRef : undefined}
+                  onClick={onClose}
+                  sx={{
+                    fontFamily: (theme) =>
+                      isFa ? theme.typography.h3.fontFamily : theme.typography.h2.fontFamily,
+                    fontWeight: isFa ? 500 : 300,
+                    fontSize: isFa ? '1.75rem' : '2rem',
+                    lineHeight: 1.15,
+                    textDecoration: 'none',
+                    color: 'text.primary',
+                    letterSpacing: isFa ? 0 : '-0.01em',
+                    '&.active': {
+                      color: 'secondary.main',
+                    },
+                    '&:focus-visible': {
+                      outline: '1px solid',
+                      outlineColor: 'primary.main',
+                      outlineOffset: 4,
+                    },
+                  }}
+                >
+                  {t(`nav.${item.key}`)}
+                </Typography>
+              </Box>
+            ))}
+          </Stack>
         </Box>
 
-        <Box sx={{ height: '1px', bgcolor: 'divider', width: '100%' }} />
+        <Box
+          component="hr"
+          aria-hidden
+          sx={{ border: 0, m: 0, height: '1px', bgcolor: 'divider', width: '100%' }}
+        />
 
         <Stack spacing={2.5} sx={{ mt: 'auto' }}>
           <InquireLink onNavigate={onClose} />

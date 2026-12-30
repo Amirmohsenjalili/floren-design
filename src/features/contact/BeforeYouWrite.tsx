@@ -22,7 +22,7 @@ export function BeforeYouWrite() {
       <Container>
         <Typography
           id="before-you-write-label"
-          component="p"
+          component="h2"
           sx={{
             m: 0,
             mb: 2.5,

@@ -122,6 +122,7 @@ export function Hero() {
               }}
             >
               {line}
+              {i < lines.length - 1 ? ' ' : null}
             </Box>
           ))}
         </Typography>
