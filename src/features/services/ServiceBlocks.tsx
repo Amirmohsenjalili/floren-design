@@ -85,6 +85,7 @@ export function ServiceBlocks() {
 
           return (
             <Box
+              component="article"
               key={id}
               id={`service-${id}`}
               sx={{

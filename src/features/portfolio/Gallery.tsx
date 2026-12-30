@@ -19,9 +19,11 @@ function ProjectCard({
   const { language } = useLanguage();
   const isFa = language === 'fa';
   const title = t(`portfolio.gallery.items.${id}.title`);
+  const kind = t(`portfolio.gallery.items.${id}.kind`);
   const Arrow = isFa ? ArrowLeft : ArrowRight;
 
   return (
+    <Box component="article" sx={{ display: 'flex', flexDirection: 'column', minWidth: 0 }}>
     <Box
       component={RouterLink}
       to={portfolioProjectPath(id)}
@@ -56,7 +58,7 @@ function ProjectCard({
       >
         <SmartImage
           src={image}
-          alt={title}
+          alt={`${title} — ${kind}`}
           sizes={featured ? '100vw' : '(max-width: 900px) 100vw, 30vw'}
           sx={{ width: '100%', height: '100%' }}
         />
@@ -66,7 +68,9 @@ function ProjectCard({
         <Typography variant="caption" color="secondary">
           {t(`portfolio.gallery.items.${id}.index`)}
         </Typography>
-        <Typography variant={featured ? 'h2' : 'h4'}>{title}</Typography>
+        <Typography component="h3" variant={featured ? 'h2' : 'h4'}>
+          {title}
+        </Typography>
         <Typography variant="body1" color="text.secondary">
           {t(`portfolio.gallery.items.${id}.kind`)}
         </Typography>
@@ -81,6 +85,7 @@ function ProjectCard({
         </Stack>
       </Stack>
     </Box>
+    </Box>
   );
 }
 
@@ -92,7 +97,7 @@ export function Gallery() {
   return (
     <Box
       component="section"
-      aria-label={t('portfolio.gallery.label')}
+      aria-labelledby="portfolio-gallery-heading"
       sx={{
         bgcolor: 'background.default',
         pt: { xs: 6.5, md: 10 },
@@ -109,7 +114,13 @@ export function Gallery() {
             mb: { xs: 2, md: 2.75 },
           }}
         >
-          <Typography variant="caption" color="secondary">
+          <Typography
+            id="portfolio-gallery-heading"
+            component="h2"
+            variant="caption"
+            color="secondary"
+            sx={{ m: 0, fontWeight: 400 }}
+          >
             {t('portfolio.gallery.label')}
           </Typography>
           <Typography variant="caption" color="text.secondary">

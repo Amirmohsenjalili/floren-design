@@ -35,6 +35,14 @@ function WorkCard({
 }) {
   return (
     <Box
+      component="article"
+      sx={{
+        display: 'flex',
+        flexDirection: 'column',
+        minWidth: 0,
+      }}
+    >
+    <Box
       component={RouterLink}
       to={portfolioProjectPath(projectId)}
       sx={{
@@ -87,11 +95,14 @@ function WorkCard({
         <Typography variant="caption" color="secondary">
           {index}
         </Typography>
-        <Typography variant={featured ? 'h2' : 'h4'}>{title}</Typography>
+        <Typography component="h3" variant={featured ? 'h2' : 'h4'}>
+          {title}
+        </Typography>
         <Typography variant="body1" color="text.secondary">
           {description}
         </Typography>
       </Stack>
+    </Box>
     </Box>
   );
 }
@@ -104,6 +115,7 @@ export function SelectedWork() {
   return (
     <Box
       component="section"
+      aria-labelledby="home-selected-work-heading"
       sx={{
         bgcolor: 'background.default',
         pt: { xs: 6.5, md: 12 },
@@ -121,10 +133,13 @@ export function SelectedWork() {
           }}
         >
           <Typography
-            component="p"
+            id="home-selected-work-heading"
+            component="h2"
             sx={{
               m: 0,
+              fontFamily: 'inherit',
               fontSize: '0.8125rem',
+              fontWeight: 400,
               letterSpacing: isFa ? 0 : '0.12em',
               textTransform: isFa ? 'none' : 'uppercase',
               color: 'secondary.main',

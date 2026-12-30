@@ -15,6 +15,7 @@ export function Services() {
   const Arrow = isFa ? ArrowUpLeft : ArrowUpRight;
 
   return (
+    <Box component="section" aria-labelledby="home-services-heading">
     <Container sx={{ py: { xs: 6, md: 10 } }}>
       <Box
         sx={{
@@ -34,7 +35,12 @@ export function Services() {
                 {t('home.services.label')}
               </Typography>
             </Stack>
-            <Typography variant="h3" sx={{ whiteSpace: 'pre-line', fontStyle: isFa ? 'normal' : 'italic' }}>
+            <Typography
+              id="home-services-heading"
+              component="h2"
+              variant="h3"
+              sx={{ whiteSpace: 'pre-line', fontStyle: isFa ? 'normal' : 'italic' }}
+            >
               {t('home.services.title')}
             </Typography>
             <Typography variant="body2" color="text.secondary">
@@ -111,7 +117,7 @@ export function Services() {
                 <Typography variant="caption" color="secondary">
                   {t(`home.services.items.${key}.num`)}
                 </Typography>
-                <Typography variant="h4" color="text.primary" sx={{ flex: 1 }}>
+                <Typography component="h3" variant="h4" color="text.primary" sx={{ flex: 1 }}>
                   {t(`home.services.items.${key}.title`)}
                 </Typography>
                 <Box
@@ -134,5 +140,6 @@ export function Services() {
         </Stack>
       </Box>
     </Container>
+    </Box>
   );
 }

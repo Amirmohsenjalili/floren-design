@@ -11,16 +11,18 @@ import {
 } from '@/constants/navigation';
 import { useLanguage } from '@/hooks';
 
-function FooterColumnLabel({ children }: { children: string }) {
+function FooterColumnLabel({ id, children }: { id: string; children: string }) {
   const { language } = useLanguage();
 
   return (
     <Typography
-      component="p"
+      id={id}
+      component="h2"
       sx={{
         m: 0,
         fontFamily: 'inherit',
         fontSize: { xs: '0.75rem', md: language === 'fa' ? '0.75rem' : '0.75rem' },
+        fontWeight: 400,
         letterSpacing: language === 'fa' ? '0.02em' : '0.16em',
         textTransform: language === 'fa' ? 'none' : 'uppercase',
         color: '#C4C9B2',
@@ -74,10 +76,18 @@ function FooterTextLink({ item }: { item: FooterNavItem }) {
   );
 }
 
-function FooterColumn({ label, children }: { label: string; children: ReactNode }) {
+function FooterColumn({
+  id,
+  label,
+  children,
+}: {
+  id: string;
+  label: string;
+  children: ReactNode;
+}) {
   return (
     <Stack spacing={{ xs: 1.25, md: 2 }} sx={{ minWidth: 0 }}>
-      <FooterColumnLabel>{label}</FooterColumnLabel>
+      <FooterColumnLabel id={id}>{label}</FooterColumnLabel>
       {children}
     </Stack>
   );
@@ -241,8 +251,11 @@ export function Footer() {
         </Box>
 
         <Box
+          component="hr"
           aria-hidden
           sx={{
+            border: 0,
+            m: 0,
             height: '1px',
             width: '100%',
             bgcolor: 'rgba(246, 242, 234, 0.14)',
@@ -262,41 +275,60 @@ export function Footer() {
             mb: { xs: 4, md: 6 },
           }}
         >
-          <FooterColumn label={t('footer.atelier')}>
-            <Typography sx={bodySx}>{t('footer.addressLine2')}</Typography>
-            <PhoneAction sx={{ ...bodyLinkSx, textAlign: 'start' }}>
-              {t('footer.phone')}
-            </PhoneAction>
+          <FooterColumn id="footer-atelier" label={t('footer.atelier')}>
+            <Box component="address" aria-labelledby="footer-atelier" sx={{ display: 'grid', gap: 1.25 }}>
+              <Typography sx={bodySx}>{t('brand.name')}</Typography>
+              <Typography sx={bodySx}>{t('footer.addressLine2')}</Typography>
+              <PhoneAction sx={{ ...bodyLinkSx, textAlign: 'start' }}>
+                {t('footer.phone')}
+              </PhoneAction>
+            </Box>
           </FooterColumn>
 
-          <FooterColumn label={t('footer.enquiries')}>
-            <MuiLink href={`mailto:${CONTACT_INFO.emailAtelier}`} sx={bodyLinkSx}>
-              {t('footer.emailAtelier')}
-            </MuiLink>
-            <MuiLink
-              href={`mailto:${CONTACT_INFO.emailPress}`}
-              sx={bodyLinkSx}
-            >
-              {t('footer.emailPress')}
-            </MuiLink>
+          <FooterColumn id="footer-enquiries" label={t('footer.enquiries')}>
+            <Box component="ul" aria-labelledby="footer-enquiries" sx={{ display: 'grid', gap: 1.25 }}>
+              <Box component="li">
+                <MuiLink href={`mailto:${CONTACT_INFO.emailAtelier}`} sx={bodyLinkSx}>
+                  {t('footer.emailAtelier')}
+                </MuiLink>
+              </Box>
+              <Box component="li">
+                <MuiLink href={`mailto:${CONTACT_INFO.emailPress}`} sx={bodyLinkSx}>
+                  {t('footer.emailPress')}
+                </MuiLink>
+              </Box>
+            </Box>
           </FooterColumn>
 
-          <FooterColumn label={t('footer.navigate')}>
-            {FOOTER_NAVIGATE.map((item) => (
-              <FooterTextLink key={item.labelKey} item={item} />
-            ))}
+          <FooterColumn id="footer-navigate" label={t('footer.navigate')}>
+            <Box component="nav" aria-labelledby="footer-navigate">
+              <Box component="ul" sx={{ display: 'grid', gap: 1.25 }}>
+                {FOOTER_NAVIGATE.map((item) => (
+                  <Box component="li" key={item.labelKey}>
+                    <FooterTextLink item={item} />
+                  </Box>
+                ))}
+              </Box>
+            </Box>
           </FooterColumn>
 
-          <FooterColumn label={t('footer.follow')}>
-            {FOOTER_FOLLOW.map((item) => (
-              <FooterTextLink key={item.labelKey} item={item} />
-            ))}
+          <FooterColumn id="footer-follow" label={t('footer.follow')}>
+            <Box component="ul" aria-labelledby="footer-follow" sx={{ display: 'grid', gap: 1.25 }}>
+              {FOOTER_FOLLOW.map((item) => (
+                <Box component="li" key={item.labelKey}>
+                  <FooterTextLink item={item} />
+                </Box>
+              ))}
+            </Box>
           </FooterColumn>
         </Box>
 
         <Box
+          component="hr"
           aria-hidden
           sx={{
+            border: 0,
+            m: 0,
             height: '1px',
             width: '100%',
             bgcolor: 'rgba(246, 242, 234, 0.14)',
@@ -313,13 +345,14 @@ export function Footer() {
             flexWrap: 'wrap',
           }}
         >
-          <Typography sx={{ ...metaSx, display: { xs: 'none', md: 'block' } }}>
+          <Typography component="p" sx={{ ...metaSx, display: { xs: 'none', md: 'block' } }}>
             {t('footer.copyright')}
           </Typography>
-          <Typography sx={{ ...metaSx, display: { xs: 'block', md: 'none' } }}>
+          <Typography component="p" sx={{ ...metaSx, display: { xs: 'block', md: 'none' } }}>
             {t('footer.copyrightShort')}
           </Typography>
           <Typography
+            component="p"
             sx={{
               ...metaSx,
               display: { xs: 'none', md: 'block' },
@@ -330,6 +363,7 @@ export function Footer() {
             {t('footer.locations')}
           </Typography>
           <Typography
+            component="p"
             sx={{
               ...metaSx,
               display: { xs: 'none', md: 'block' },

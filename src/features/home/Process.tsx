@@ -8,7 +8,7 @@ export function Process() {
   const { t } = useTranslation();
 
   return (
-    <Box sx={{ bgcolor: 'secondary.lightBg' }}>
+    <Box component="section" aria-labelledby="home-process-heading" sx={{ bgcolor: 'secondary.lightBg' }}>
       <Container sx={{ py: { xs: 6, md: 10 } }}>
         <Stack spacing={6}>
           <Stack
@@ -29,6 +29,8 @@ export function Process() {
                 </Typography>
               </Stack>
               <Typography
+                id="home-process-heading"
+                component="h2"
                 variant="h2"
                 color="text.primary"
                 sx={{ fontStyle: 'italic', pt: 2, whiteSpace: 'pre-line' }}
@@ -46,17 +48,21 @@ export function Process() {
           </Stack>
 
           <Box
+            component="ol"
             sx={{
               display: 'grid',
               gridTemplateColumns: { xs: '1fr', sm: '1fr 1fr', md: 'repeat(4, minmax(0, 1fr))' },
               gap: 2,
               pt: 4,
+              m: 0,
+              p: 0,
+              listStyle: 'none',
               borderTop: '1px solid',
               borderColor: 'divider',
             }}
           >
             {STEP_KEYS.map((key) => (
-              <Stack key={key} spacing={2}>
+              <Stack key={key} component="li" spacing={2}>
                 <Box
                   sx={{
                     overflow: 'hidden',
@@ -85,7 +91,9 @@ export function Process() {
                 <Typography variant="body1" color="secondary">
                   {t(`home.process.items.${key}.index`)}
                 </Typography>
-                <Typography variant="h4">{t(`home.process.items.${key}.title`)}</Typography>
+                <Typography component="h3" variant="h4">
+                  {t(`home.process.items.${key}.title`)}
+                </Typography>
                 <Typography variant="body2" color="text.secondary">
                   {t(`home.process.items.${key}.description`)}
                 </Typography>

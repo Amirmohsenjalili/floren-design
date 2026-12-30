@@ -147,16 +147,17 @@ export function PageHeader({
             }}
           >
             {lines.map((line, i) => (
-              <Box
-                key={`${line}-${i}`}
-                component="span"
-                sx={{
-                  display: 'block',
-                  fontStyle: italicSet.includes(i) ? 'italic' : 'normal',
-                }}
-              >
-                {line}
-              </Box>
+            <Box
+              key={`${line}-${i}`}
+              component="span"
+              sx={{
+                display: 'block',
+                fontStyle: italicSet.includes(i) ? 'italic' : 'normal',
+              }}
+            >
+              {line}
+              {i < lines.length - 1 ? ' ' : null}
+            </Box>
             ))}
           </Typography>
 

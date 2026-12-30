@@ -2,8 +2,8 @@
   "brand": {
     "name": "Floren Design",
     "wordmark": "FLOREN",
-    "studio": "FLOREN DESIGN STUDIO",
-    "tagline": "Flowers designed and installed in Tehran."
+    "studio": "FLORAL DESIGN STUDIO",
+    "tagline": "Modern floral design, installed in Tehran."
   },
   "nav": {
     "work": "Work",
@@ -12,7 +12,8 @@
     "menu": "Menu",
     "close": "Close",
     "home": "Home",
-    "contact": "Contact"
+    "contact": "Contact",
+    "primary": "Primary"
   },
   "actions": {
     "inquire": "Call",
@@ -41,10 +42,10 @@
     "aboutUs": "About Us",
     "services": "Services",
     "instagram": "Instagram",
-    "copyright": "© 2025 Floren Design — All rights reserved",
-    "copyrightShort": "© 2025 Floren Design",
-    "locations": "Tehran ·  · By appointment only",
-    "credit": "Designed in studio — 2025"
+    "copyright": "© 2026 Floren Design — All rights reserved",
+    "copyrightShort": "© 2026 Floren Design",
+    "locations": "Tehran · Modern floral design · By appointment only",
+    "credit": "Designed in studio — 2026"
   },
   "scaffold": {
     "description": "This is a temporary placeholder. Visual implementation will follow the finalized Pencil designs.",
@@ -62,8 +63,8 @@
     "portfolio": {
       "label": "Portfolio",
       "index": "Nº 01 — 09   /   2019 — 2025",
-      "title": "Our Work,\n Space by Space.",
-      "intro": "Open a project to see the installation up close."
+      "title": "Floral design work,\nspace by space.",
+      "intro": "Open a Floren Design project to see the modern floral installation up close."
     },
     "portfolioDetail": {
       "label": "Project",
@@ -74,14 +75,14 @@
     "services": {
       "label": "Services",
       "index": "Six disciplines   /   One atelier",
-      "title": "What We Create\n& What’s Included.",
-      "intro": "Six disciplines, from weddings to custom installations. See what each service includes below."
+      "title": "Floral design services\nby Floren Design.",
+      "intro": "Wedding flowers, celebrations, memorials and custom installations in Tehran. See what each service includes below."
     },
     "about": {
       "label": "About the studio",
       "index": "Est. 2014   /   Tehran",
-      "title": "A Creative Studio.\nA Clear Vision.",
-      "intro": "Five family members. One shared vision."
+      "title": "Floren Design,\nTehran floral atelier.",
+      "intro": "A modern floral design studio. Five family members. One shared vision."
     },
     "contact": {
       "label": "Contact",
@@ -154,15 +155,15 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "Tehran · Floral design studio",
-      "title": "Flowers,\ndesigned for\nyour ceremony.",
-      "body": "Flowers for weddings, ceremonies and celebrations — from one bouquet to a full ceremony arch. Every commission starts with a visit to your venue.",
+      "eyebrow": "Floren Design · Modern floral design in Tehran",
+      "title": "Modern floral design\nfor your ceremony.",
+      "body": "Floren Design creates flowers for weddings, ceremonies and celebrations — from one bouquet to a full ceremony arch. Every commission starts with a visit to your venue.",
       "cta": "See recent work",
       "meta": "Tehran · We travel for installations",
       "season": "Now booking 2026 · By appointment",
       "captionIndex": "Nº 01 — Installation",
       "captionTitle": "Tehran, Lavasanat",
-      "imageAlt": "Floral installation at Tehran, Lavasanat",
+      "imageAlt": "Modern floral design by Floren Design in Tehran, Lavasanat",
       "detailAlt": "Close-up floral arrangement detail"
     },
     "banner": {
@@ -438,7 +439,7 @@
     }
   },
   "about": {
-    "atelierImageAlt": "Floren atelier interior",
+    "atelierImageAlt": "Floren Design floral atelier interior in Tehran",
     "story": {
       "label": "Our story",
       "lead": "It began with one table, one room, and a belief we still stand by: every floral design should belong to the space it is created for.",
@@ -530,28 +531,28 @@
   },
   "seo": {
     "home": {
-      "title": "Floren Design | Floren — Floral Event Design in Tehran",
-      "description": "Official site of Floren Design (www.florendesign.ir) — wedding flowers, ceremonies, memorials and custom floral installations in Tehran."
+      "title": "Modern Floral Design in Tehran | Floren Design — فلورن دیزاین",
+      "description": "Floren Design (فلورن دیزاین) is a modern floral design studio in Tehran for weddings, celebrations, memorials and custom installations."
     },
     "portfolio": {
-      "title": "Floren Design Portfolio | Selected Floral Work",
-      "description": "Browse the Floren Design portfolio — floral installations and event styling by Floren in Tehran."
+      "title": "Floren Design Portfolio | Modern Floral Work",
+      "description": "Browse Floren Design floral arrangements and modern floral installations for weddings and events in Tehran."
     },
     "portfolioDetail": {
-      "title": "Floren Design Project | Portfolio",
-      "description": "Project details from the Floren Design atelier portfolio."
+      "title": "Floren Design Floral Project",
+      "description": "Project details from the Floren Design modern floral design portfolio in Tehran."
     },
     "services": {
-      "title": "Floren Design Services | Weddings & Events",
-      "description": "Floren Design services: wedding flowers, private celebrations, memorials, event styling and balloon installations in Tehran."
+      "title": "Floral Design Services | Floren Design Tehran",
+      "description": "Floren Design services: wedding flowers, private celebrations, memorials, event styling and modern floral design in Tehran."
     },
     "about": {
       "title": "About Floren Design | Tehran Floral Atelier",
-      "description": "Meet Floren Design — a Tehran floral atelier creating memorable spaces since 2014."
+      "description": "Meet Floren Design (فلورن دیزاین) — a modern floral design studio in Tehran creating memorable spaces since 2014."
     },
     "contact": {
-      "title": "Contact Floren Design | www.florendesign.ir",
-      "description": "Contact Floren Design (www.florendesign.ir) about your wedding or event. Replies within three working days."
+      "title": "Contact Floren Design | Floral Design Tehran",
+      "description": "Contact Floren Design about modern floral design for your wedding or event in Tehran. Replies within three working days."
     },
     "notFound": {
       "title": "Page not found | Floren Design",

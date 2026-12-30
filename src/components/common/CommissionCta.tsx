@@ -80,7 +80,7 @@ export function CommissionCta({
             </Typography>
 
             <Typography
-              component="p"
+              component="h2"
               sx={{
                 m: 0,
                 maxWidth: { md: 780 },

@@ -3,7 +3,7 @@ import { Outlet } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { FloatingCall } from '@/components/common/FloatingCall';
 import { ScrollToTop } from '@/components/common/ScrollToTop';
-import { JsonLd } from '@/components/seo/JsonLd';
+import { JsonLd } from '@/components/seo';
 import { Header } from './components/Header/Header';
 import { Footer } from './components/Footer/Footer';
 
@@ -45,7 +45,6 @@ export function MainLayout() {
       </Box>
       <Header />
       <Box
-        component="div"
         sx={{
           flex: 1,
           width: '100%',

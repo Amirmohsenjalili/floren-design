@@ -88,58 +88,68 @@ export function Header() {
 
               <Box
                 component="nav"
-                aria-label={t('brand.name')}
+                aria-label={t('nav.primary')}
                 sx={{
                   flex: 1,
                   display: 'flex',
                   justifyContent: 'center',
-                      gap: isFa ? '28px' : '32px',
                   minWidth: 0,
                 }}
               >
-                {PRIMARY_NAV.map((item) => (
-                  <Typography
-                    key={item.key}
-                    component={NavLink}
-                    to={item.path}
-                    end={item.path === ROUTES.home}
-                    sx={{
-                      fontFamily: (th) => th.typography.fontFamily,
-                      fontSize: '0.875rem',
-                      fontWeight: 400,
-                      letterSpacing: isFa ? 0 : '0.06em',
-                      textDecoration: 'none',
-                      color: navColor,
-                      textShadow: overlayShadow,
-                      whiteSpace: 'nowrap',
-                      transition: (th) =>
-                        th.transitions.create(['color', 'opacity'], {
-                          duration: th.transitions.duration.short,
-                        }),
-                      '&.active': {
-                        color: navActive ?? 'text.primary',
-                      },
-                      '&:hover': {
-                        color: overlay ? '#F6F2EA' : 'text.primary',
-                      },
-                      '&:focus-visible': {
-                        outline: '1px solid',
-                        outlineColor: overlay ? '#F6F2EA' : 'primary.main',
-                        outlineOffset: 4,
-                      },
-                      '[data-theme="dark"] &': overlay
-                        ? undefined
-                        : {
-                            color: 'rgba(220, 224, 212, 0.72)',
-                            '&.active, &:hover': {
-                              color: 'text.primary',
-                            },
+                <Box
+                  component="ul"
+                  sx={{
+                    display: 'flex',
+                    justifyContent: 'center',
+                    gap: isFa ? '28px' : '32px',
+                    minWidth: 0,
+                  }}
+                >
+                  {PRIMARY_NAV.map((item) => (
+                    <Box component="li" key={item.key} sx={{ display: 'flex' }}>
+                      <Typography
+                        component={NavLink}
+                        to={item.path}
+                        end={item.path === ROUTES.home}
+                        sx={{
+                          fontFamily: (th) => th.typography.fontFamily,
+                          fontSize: '0.875rem',
+                          fontWeight: 400,
+                          letterSpacing: isFa ? 0 : '0.06em',
+                          textDecoration: 'none',
+                          color: navColor,
+                          textShadow: overlayShadow,
+                          whiteSpace: 'nowrap',
+                          transition: (th) =>
+                            th.transitions.create(['color', 'opacity'], {
+                              duration: th.transitions.duration.short,
+                            }),
+                          '&.active': {
+                            color: navActive ?? 'text.primary',
                           },
-                    }}
-                  >
-                    {t(`nav.${item.key}`)}
-                  </Typography>
-                ))}
+                          '&:hover': {
+                            color: overlay ? '#F6F2EA' : 'text.primary',
+                          },
+                          '&:focus-visible': {
+                            outline: '1px solid',
+                            outlineColor: overlay ? '#F6F2EA' : 'primary.main',
+                            outlineOffset: 4,
+                          },
+                          '[data-theme="dark"] &': overlay
+                            ? undefined
+                            : {
+                                color: 'rgba(220, 224, 212, 0.72)',
+                                '&.active, &:hover': {
+                                  color: 'text.primary',
+                                },
+                              },
+                        }}
+                      >
+                        {t(`nav.${item.key}`)}
+                      </Typography>
+                    </Box>
+                  ))}
+                </Box>
               </Box>
 
               <Box
@@ -211,8 +221,11 @@ export function Header() {
         </Container>
 
         <Box
+          component="hr"
           aria-hidden
           sx={{
+            border: 0,
+            m: 0,
             height: '1px',
             mx: {
               xs: `${layout.gutter.xs}px`,

@@ -10,6 +10,8 @@ export function Inquiry() {
 
   return (
     <Box
+      component="section"
+      aria-labelledby="home-inquiry-heading"
       sx={{
         display: 'grid',
         gridTemplateColumns: { xs: '1fr', md: 'minmax(0, 0.9fr) minmax(0, 1.1fr)' },
@@ -57,7 +59,12 @@ export function Inquiry() {
           </Typography>
         </Stack>
 
-        <Typography variant="h3" sx={{ fontStyle: isFa ? 'normal' : 'italic', maxWidth: 400 }}>
+        <Typography
+          id="home-inquiry-heading"
+          component="h2"
+          variant="h3"
+          sx={{ fontStyle: isFa ? 'normal' : 'italic', maxWidth: 400 }}
+        >
           {t('home.inquiry.title')}
         </Typography>
         <Typography variant="body1" color="text.secondary" sx={{ maxWidth: 400 }}>
