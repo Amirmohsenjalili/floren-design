@@ -1,0 +1,561 @@
+{
+  "brand": {
+    "name": "Floren Design",
+    "wordmark": "FLOREN",
+    "studio": "FLOREN DESIGN STUDIO",
+    "tagline": "Flowers designed and installed in Tehran."
+  },
+  "nav": {
+    "work": "Work",
+    "aboutUs": "About Us",
+    "services": "Services",
+    "menu": "Menu",
+    "close": "Close",
+    "home": "Home",
+    "contact": "Contact"
+  },
+  "actions": {
+    "inquire": "Call",
+    "viewWork": "View our work",
+    "getInTouch": "Get in touch",
+    "learnMore": "Learn more",
+    "switchLanguage": "Switch language",
+    "switchTheme": "Switch theme",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "call": "Call the atelier",
+    "skipToContent": "Skip to content"
+  },
+  "footer": {
+    "atelier": "Atelier",
+    "enquiries": "Connect us",
+    "navigate": "Navigate",
+    "follow": "Follow",
+    "addressLine2": "Tehran, Iran",
+    "phone": "+98 991 20 44 915",
+    "emailAtelier": "amirmohsen.jalili2016@gmail.com",
+    "emailPress": "tabatabaei.mona@gmail.com",
+    "home": "Home",
+    "contact": "Contact",
+    "selectedWork": "Selected Work",
+    "aboutUs": "About Us",
+    "services": "Services",
+    "instagram": "Instagram",
+    "copyright": "© 2025 Floren Design — All rights reserved",
+    "copyrightShort": "© 2025 Floren Design",
+    "locations": "Tehran ·  · By appointment only",
+    "credit": "Designed in studio — 2025"
+  },
+  "scaffold": {
+    "description": "This is a temporary placeholder. Visual implementation will follow the finalized Pencil designs.",
+    "home": "Home",
+    "portfolio": "Portfolio",
+    "portfolioDetail": "Portfolio detail",
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact",
+    "notFound": "Page not found",
+    "notFoundHint": "This address is not on the Floren site. You can return home or view the work.",
+    "backHome": "Back to home"
+  },
+  "pageHeader": {
+    "portfolio": {
+      "label": "Portfolio",
+      "index": "Nº 01 — 09   /   2019 — 2025",
+      "title": "Our Work,\n Space by Space.",
+      "intro": "Open a project to see the installation up close."
+    },
+    "portfolioDetail": {
+      "label": "Project",
+      "index": "Selected work",
+      "title": "Project\ndetail.",
+      "intro": "Visual project detail will follow the finalized Pencil design."
+    },
+    "services": {
+      "label": "Services",
+      "index": "Six disciplines   /   One atelier",
+      "title": "What We Create\n& What’s Included.",
+      "intro": "Six disciplines, from weddings to custom installations. See what each service includes below."
+    },
+    "about": {
+      "label": "About the studio",
+      "index": "Est. 2014   /   Tehran",
+      "title": "A Creative Studio.\nA Clear Vision.",
+      "intro": "Five family members. One shared vision."
+    },
+    "contact": {
+      "label": "Contact",
+      "index": "Phone and email",
+      "title": "Begin a\nconversation.",
+      "intro": "Call or email the atelier to plan a commission. Share the date and venue, and we will guide you from there."
+    }
+  },
+  "beforeYouWrite": {
+    "label": "Before you call",
+    "notes": {
+      "reply": {
+        "title": "We reply personally",
+        "body": "Calls and emails are read by the studio, not an assistant. You will hear back within three working days."
+      },
+      "calendar": {
+        "title": "A limited calendar",
+        "body": "We take on a limited number of commissions each year, giving every celebration the time and attention it deserves."
+      },
+      "where": {
+        "title": "Where we work",
+        "body": "Based in Tehran, we design and create floral experiences across the city and its surrounding areas."
+      }
+    }
+  },
+  "contactBody": {
+    "telephone": "Telephone",
+    "hours": "Hours",
+    "hoursLine1": "All Days, 09:00 — 18:00",
+    "hoursLine2": "By appointment only",
+    "formLabel": "Direct contact",
+    "fields": {
+      "name": "Your name",
+      "email": "Email",
+      "phone": "Phone",
+      "date": "Event date",
+      "location": "Location",
+      "occasion": "Occasion",
+      "story": "The celebration"
+    },
+    "placeholders": {
+      "name": "Full name",
+      "email": "name@email.com",
+      "phone": "09xx xxx xxxx",
+      "date": "Month / Year",
+      "location": "City & venue",
+      "occasion": "Wedding · Celebration · Memorial · Styling",
+      "story": "A few lines about the day, the room and the feeling you are after."
+    },
+    "submit": "Send",
+    "submitNote": "or write to amirmohsen.jalili2016@gmail.com",
+    "signoff": "With care, always.",
+    "imageAlt": "Atelier floral arrangement",
+    "status": {
+      "sending": "Sending…",
+      "success": "Thank you — your message is on its way to the atelier. We’ll reply within three working days.",
+      "validation": "Please add your name, phone number, and a valid email so we can reply.",
+      "error": "Something went wrong while sending. Please try again, or email us directly."
+    },
+    "offline": {
+      "note": "Call the atelier to talk through the date and venue. We reply quickly.",
+      "call": "Call the atelier"
+    }
+  },
+  "contactDialog": {
+    "title": "Contact details",
+    "note": "Atelier phone, email, and Instagram.",
+    "callNow": "Call",
+    "close": "Close"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Tehran · Floral design studio",
+      "title": "Flowers,\ndesigned for\nyour ceremony.",
+      "body": "Flowers for weddings, ceremonies and celebrations — from one bouquet to a full ceremony arch. Every commission starts with a visit to your venue.",
+      "cta": "See recent work",
+      "meta": "Tehran · We travel for installations",
+      "season": "Now booking 2026 · By appointment",
+      "captionIndex": "Nº 01 — Installation",
+      "captionTitle": "Tehran, Lavasanat",
+      "imageAlt": "Floral installation at Tehran, Lavasanat",
+      "detailAlt": "Close-up floral arrangement detail"
+    },
+    "banner": {
+      "line": "Weddings · Ceremonies · Celebrations · Event styling · Installations"
+    },
+    "selectedWork": {
+      "label": "SELECTED WORK",
+      "index": "Nº 01 — 04   /   2019 — 2025",
+      "title": "Selected\nwork.",
+      "intro": "Selected work from client commissions.",
+      "viewAll": "ALL PROJECTS — 2019 / 2025",
+      "items": {
+        "01": {
+          "index": "Nº 01",
+          "title": "Modern Design",
+          "description": "WEDDING — Tehran, Lavasanat — 2024"
+        },
+        "02": {
+          "index": "Nº 02",
+          "title": "Soft Elegance in Bloom",
+          "description": "PRIVATE CELEBRATION — TEHRAN — 2023."
+        },
+        "03": {
+          "index": "Nº 03",
+          "title": "Celebration of Love",
+          "description": "A beautiful blend of rich greens and vibrant reds, brought together through thoughtful floral arrangements and elegant details to create a warm, romantic setting for an engagement celebration."
+        },
+        "04": {
+          "index": "Nº 04",
+          "title": "A Timeless Charm",
+          "description": "A graceful blend of white, pink, cream, and green, accented with touches of gold. Thoughtfully styled within a traditional Tehran café, bringing a fresh floral elegance to its timeless atmosphere."
+        }
+      }
+    },
+    "noteWork": {
+      "label": "A NOTE ON THE WORK",
+      "title": "Let's create something worth remembering.",
+      "description": "Every meaningful occasion deserves more than beautiful flowers. It deserves an atmosphere that feels personal, thoughtful, and uniquely yours."
+    },
+    "aboutUs": {
+      "num": "02",
+      "label": "ABOUT US",
+      "title": "We bring every detail together to create a space that feels as beautiful as the moments shared within it.",
+      "body": "At Floren, we believe the smallest details can make the biggest difference. From the first impression at the entrance to the flowers on each table, we bring every element together to create a space that feels harmonious, welcoming, and unforgettable.",
+      "description": "We take the time to understand your ideas, your venue, and the feeling you want your guests to experience. Then we turn those details into a floral design that tells your story.",
+      "body2": "Floren's story began in 2014 at Tashrifat Farsi, located on Kollahdooz Street in Gholhak, Tehran. It started with a fresh perspective on beauty, personal style, and the art of transforming spaces. Our journey began with learning and professional training, building a foundation of knowledge and experience. Through our early designs and projects, we gradually turned what we learned into practice, bringing our ideas to life through floral design and event styling. From the beginning, we believed that beauty lives in the details and that every occasion deserves its own identity and story. This belief has inspired us to continually grow, explore new techniques, and embrace contemporary design approaches from around the world. Today, Floren carries that journey forward — shaped by creativity, experience, continuous learning, and a passion for creating beautiful and memorable spaces. We remain curious, open to new ideas, and committed to evolving, because we believe that the art of beauty never stands still.",
+      "founder": "Amirmohsen Jalili",
+      "role": "FOUNDER & CREATIVE DIRECTOR"
+    },
+    "services": {
+      "num": "03",
+      "label": "SERVICES",
+      "title": "Designed around\nyour moments.",
+      "description": "From intimate gatherings to unforgettable celebrations, we create floral arrangements and event settings that feel naturally connected to the occasion.",
+      "imgDec": "ATELIER — TEHRAN, 2025",
+      "items": {
+        "01": {
+          "num": "01",
+          "title": "Weddings & Ceremonies",
+          "description": "A day filled with meaningful moments deserves a setting just as special. From the ceremony backdrop and bridal flowers to the aisle and reception tables, every detail is thoughtfully designed to bring your vision to life."
+        },
+        "02": {
+          "num": "02",
+          "title": "Private Celebrations",
+          "description": "Birthdays, anniversaries, family gatherings, and special dinners deserve their own atmosphere. We create warm and beautiful settings that make every moment feel a little more special."
+        },
+        "03": {
+          "num": "03",
+          "title": "Memorial Ceremonies",
+          "description": "Some moments call for simplicity, grace, and quiet beauty. We create thoughtful floral arrangements that express respect, love, and remembrance with care and sensitivity."
+        },
+        "04": {
+          "num": "04",
+          "title": "Event Styling",
+          "description": "Beautiful events are made of details that work together. We bring flowers, fabrics, table settings, candles, and decorative elements into one cohesive design that reflects your style."
+        },
+        "05": {
+          "num": "05",
+          "title": "Balloon Installations",
+          "description": "From playful celebrations to elegant brand events, our balloon installations add a distinctive touch to your space. Each design is created to complement your event's colors, mood, and overall aesthetic."
+        }
+      }
+    },
+    "process": {
+      "num": "04",
+      "label": "OUR PROCESS",
+      "title": "From the first idea\n to the final detail.",
+      "description": "Every event is different, but our approach is always personal. We guide you through each step to make the experience simple, clear, and enjoyable.",
+      "summary": "Your date deserves thoughtful planning.",
+      "items": {
+        "01": {
+          "index": "I",
+          "title": "Conversation",
+          "description": "We start by getting to know you, your ideas, and the occasion. Share your date, venue, approximate guest count, and any inspiration you have in mind."
+        },
+        "02": {
+          "index": "II",
+          "title": "Composition",
+          "description": "We turn your ideas into a thoughtful design proposal, bringing together colors, flowers, materials, and details that suit your event and your budget."
+        },
+        "03": {
+          "index": "III",
+          "title": "Installation",
+          "description": "Once everything is approved, our team takes care of the setup and styling, making sure every detail comes together beautifully before your guests arrive."
+        },
+        "04": {
+          "index": "IV",
+          "title": "After",
+          "description": "After the celebration, we take care of the final details so you can enjoy the memories without worrying about the cleanup."
+        }
+      },
+      "finalSummary": "Whether you have a clear vision or just the beginning of an idea, we'd love to hear about it."
+    },
+    "inquiry": {
+      "label": "CONTACT US",
+      "num": "05",
+      "title": "Tell us about your day and your venue.",
+      "description": "Send the date, the venue and the number of guests. we replies within three working days with a budget range, before any meeting."
+    }
+  },
+  "services": {
+    "includesLabel": "Includes",
+    "jumpLabel": "Jump to a service",
+    "items": {
+      "01": {
+        "index": "01",
+        "title": "Weddings & Ceremonies",
+        "body": "From the ceremony arch and entrance to the bridal bouquet and main table, every detail is designed as one cohesive composition, unique to your celebration.",
+        "includes": {
+          "0": "Ceremony structure",
+          "1": "Aisle design",
+          "2": "Bridal party flowers"
+        }
+      },
+      "02": {
+        "index": "02",
+        "title": "Private Celebrations",
+        "body": "Low floral arrangements and candlelight create an intimate atmosphere, keeping guests connected across the table. Designed for gatherings and private dinners of 10 to 100 guests.",
+        "includes": {
+          "0": "Table design",
+          "1": "Room dressing",
+          "2": "Candlelight"
+        }
+      },
+      "03": {
+        "index": "03",
+        "title": "Memorial Ceremonies",
+        "body": "White, silver and pale blue, arranged low and quiet. We install the evening before and return the next morning.",
+        "includes": {
+          "0": "Ceremony flowers",
+          "1": "Memory table",
+          "2": "Wreaths"
+        }
+      },
+      "04": {
+        "index": "04",
+        "title": "Event Styling",
+        "body": "Linen, tableware, candles and flowers chosen together — one palette from the entrance to the last table.",
+        "includes": {
+          "0": "Tableware curation",
+          "1": "Linen & lighting",
+          "2": "Spatial planning"
+        }
+      },
+      "05": {
+        "index": "05",
+        "title": "Balloon Installations",
+        "body": "Sculptural balloon pieces on a hidden frame, matte finish, matched to your palette. For launches, birthdays and brand events.",
+        "includes": {
+          "0": "Sculptural arches",
+          "1": "Colour matching",
+          "2": "Ceiling work"
+        }
+      },
+      "06": {
+        "index": "06",
+        "title": "Custom Installations",
+        "body": "For hotel lobbies, restaurants and galleries: installations designed to last weeks, with a maintenance visit every ten days.",
+        "includes": {
+          "0": "Site survey",
+          "1": "Commissioned work",
+          "2": "Installation & care"
+        }
+      }
+    },
+    "process": {
+      "label": "How it works",
+      "title": "From the First Meeting to the Final Detail.",
+      "steps": {
+        "I": {
+          "numeral": "I",
+          "title": "Conversation",
+          "body": "A first meeting, in person or over a call."
+        },
+        "II": {
+          "numeral": "II",
+          "title": "Composition",
+          "body": "A drawn concept, palette and full proposal."
+        },
+        "III": {
+          "numeral": "III",
+          "title": "Installation",
+          "body": "Built on site, styled to the last stem."
+        },
+        "IV": {
+          "numeral": "IV",
+          "title": "After",
+          "body": "We return the following day to collect our equipment and clear the space."
+        }
+      }
+    }
+  },
+  "portfolio": {
+    "gallery": {
+      "label": "Selected commissions",
+      "count": "09 projects",
+      "items": {
+        "01": {
+          "index": "No. 01",
+          "title": "Modern Design",
+          "kind": "Wedding — Lavasan"
+        },
+        "02": {
+          "index": "No. 02",
+          "title": "Soft Elegance",
+          "kind": "Celebration — Tehran"
+        },
+        "03": {
+          "index": "No. 03",
+          "title": "A Celebration of Love",
+          "kind": "Engagement — Tehran"
+        },
+        "04": {
+          "index": "No. 04",
+          "title": "A Timeless Charm",
+          "kind": "Wedding Anniversary — Tehran"
+        },
+        "05": {
+          "index": "No. 05",
+          "title": "A Touch of Radiance",
+          "kind": "Wedding Stage — Shahriar"
+        },
+        "06": {
+          "index": "No. 06",
+          "title": "Distinctive by Design",
+          "kind": "Engagement — Tehran"
+        },
+        "07": {
+          "index": "No. 07",
+          "title": "Tehran in Bloom",
+          "kind": "Celebration — Sa'dabad"
+        },
+        "08": {
+          "index": "No. 08",
+          "title": "Introducing a New Product",
+          "kind": "Product Launch — Kerman Khodro, Tehran"
+        },
+        "09": {
+          "index": "No. 09",
+          "title": "A Birthday Celebration",
+          "kind": "Birthday — Tehran"
+        }
+      },
+      "open": "View project"
+    },
+    "detail": {
+      "intro": "An installation created by Floren Design.",
+      "body": "This project is part of the studio’s completed commissions. For something similar, call or email with the date and the venue.",
+      "back": "All work",
+      "previous": "Previous project",
+      "next": "Next project",
+      "more": "More work"
+    }
+  },
+  "about": {
+    "atelierImageAlt": "Floren atelier interior",
+    "story": {
+      "label": "Our story",
+      "lead": "It began with one table, one room, and a belief we still stand by: every floral design should belong to the space it is created for.",
+      "body1": "Amirmohsen Jalili founded Floren in 2014, following a decade of working with architects on garden and interior design. The studio grew gradually into a team of six, with no outsourcing and an intentionally limited number of commissions.",
+      "body2": "We travel for half of our commissions, working across the Tehran region — from Damavand and Firuzkuh to Lavasan, Karaj, and Shahriar. Every arrangement begins on paper, takes shape in our atelier, and is reviewed a day before the event in the venue’s natural light.",
+      "signature": "Amirmohsen Jalili",
+      "role": "Founder & creative director",
+      "caption": "The Floren team — Tehran",
+      "imageAlt": "The Floren team in the atelier"
+    },
+    "philosophy": {
+      "label": "Philosophy",
+      "title": "Three convictions.",
+      "note": "We take on a limited number of commissions each year, giving every celebration the time and attention it deserves.",
+      "convictions": {
+        "01": {
+          "index": "01",
+          "title": "Restraint",
+          "body": "Beauty lies not in the number of flowers, but in how they come together. Our creativity lives in thoughtful design, colour, and harmony with the space."
+        },
+        "02": {
+          "index": "02",
+          "title": "Structure",
+          "body": "We design from the floor to the ceiling, not from the vases outward. Creating depth and height while preserving open views and intimate tables."
+        },
+        "03": {
+          "index": "03",
+          "title": "Season",
+          "body": "We follow nature’s rhythm. We work with flowers at their seasonal best and share a fresh list of what’s available at the beginning of each week."
+        }
+      }
+    },
+    "milestones": {
+      "label": "Selected milestones",
+      "items": {
+        "0": {
+          "year": "2014",
+          "text": "The studio is founded in a single room in Tehran."
+        },
+        "1": {
+          "year": "2017",
+          "text": "First European commission — a private garden in ."
+        },
+        "2": {
+          "year": "2021",
+          "text": "The  atelier opens, with a room built only for drawing."
+        },
+        "3": {
+          "year": "2024",
+          "text": ", TEHRAN — the studio's largest installation to date."
+        }
+      }
+    },
+    "press": {
+      "label": "As seen in",
+      "outlets": {
+        "vogue": "Vogue",
+        "ad": "AD",
+        "harpers": "Harper's Bazaar",
+        "elle": "Elle Decor"
+      }
+    }
+  },
+  "commissionCta": {
+    "portfolio": {
+      "eyebrow": "Commissions — 2026",
+      "headline": "Every project starts with a conversation and a clear, agreed price.",
+      "linkLabel": "Begin a contact us",
+      "note": "We take on a limited number of events each year, and summer dates tend to book up first."
+    },
+    "portfolioDetail": {
+      "eyebrow": "This commission",
+      "headline": "A project like this begins with one conversation — and a fixed price.",
+      "linkLabel": "Begin a contact us",
+      "note": "Ask for the next available Saturday."
+    },
+    "services": {
+      "eyebrow": "Ready to begin",
+      "headline": "Choose a service, then tell us the date and the room.",
+      "linkLabel": "Begin a contact us",
+      "note": "Quoted as a fixed price after the first visit."
+    },
+    "about": {
+      "eyebrow": "Work with the studio",
+      "headline": "Every commission begins with the opportunity to create something unique. Tell us about your date.",
+      "linkLabel": "Begin a contact us",
+      "note": "Replies within three working days."
+    }
+  },
+  "seo": {
+    "home": {
+      "title": "Floren Design | Floren — Floral Event Design in Tehran",
+      "description": "Official site of Floren Design (www.florendesign.ir) — wedding flowers, ceremonies, memorials and custom floral installations in Tehran."
+    },
+    "portfolio": {
+      "title": "Floren Design Portfolio | Selected Floral Work",
+      "description": "Browse the Floren Design portfolio — floral installations and event styling by Floren in Tehran."
+    },
+    "portfolioDetail": {
+      "title": "Floren Design Project | Portfolio",
+      "description": "Project details from the Floren Design atelier portfolio."
+    },
+    "services": {
+      "title": "Floren Design Services | Weddings & Events",
+      "description": "Floren Design services: wedding flowers, private celebrations, memorials, event styling and balloon installations in Tehran."
+    },
+    "about": {
+      "title": "About Floren Design | Tehran Floral Atelier",
+      "description": "Meet Floren Design — a Tehran floral atelier creating memorable spaces since 2014."
+    },
+    "contact": {
+      "title": "Contact Floren Design | www.florendesign.ir",
+      "description": "Contact Floren Design (www.florendesign.ir) about your wedding or event. Replies within three working days."
+    },
+    "notFound": {
+      "title": "Page not found | Floren Design",
+      "description": "The requested page could not be found on Floren Design."
+    }
+  }
+}

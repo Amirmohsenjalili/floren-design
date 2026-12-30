@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "floren-design",
+  "compatibility_date": "2026-12-16",
+  "main": "./worker.ts",
+  // Worker runs first so apex → www redirects apply to every request.
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": true
+  }
+}
