@@ -19,7 +19,7 @@ export function PortfolioPage() {
         title={t('pageHeader.portfolio.title')}
         intro={t('pageHeader.portfolio.intro')}
         image="/portfolio/04.webp"
-        imageAlt={t('portfolio.gallery.items.04.title')}
+        imageAlt={`${t('portfolio.gallery.items.04.title')} — ${t('portfolio.spaces.tables')}`}
       />
       <Gallery />
       <CommissionCta

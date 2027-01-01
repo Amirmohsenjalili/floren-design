@@ -6,7 +6,7 @@ import { Container, SmartImage } from '@/components/common';
 import { ROUTES } from '@/constants/routes';
 import { useLanguage } from '@/hooks';
 
-const SERVICE_KEYS = ['01', '02', '03', '04', '05'] as const;
+const SERVICE_KEYS = ['01', '02', '03', '04', '05', '06'] as const;
 
 export function Services() {
   const { t } = useTranslation();

@@ -63,8 +63,8 @@
     "portfolio": {
       "label": "Portfolio",
       "index": "Nº 01 — 09   /   2019 — 2025",
-      "title": "Floral design work,\nspace by space.",
-      "intro": "Open a Floren Design project to see the modern floral installation up close."
+      "title": "Floral design work,\nprojects and spaces.",
+      "intro": "Browse full commissions, or sort the photographs by space: stage, guest tables, entrance and details."
     },
     "portfolioDetail": {
       "label": "Project",
@@ -76,7 +76,7 @@
       "label": "Services",
       "index": "Six disciplines   /   One atelier",
       "title": "Floral design services\nby Floren Design.",
-      "intro": "Wedding flowers, celebrations, memorials and custom installations in Tehran. See what each service includes below."
+      "intro": "Services stay grouped by occasion. Inside each one, the designed spaces are named: entrance, stage, guest tables and details."
     },
     "about": {
       "label": "About the studio",
@@ -244,6 +244,11 @@
           "num": "05",
           "title": "Balloon Installations",
           "description": "From playful celebrations to elegant brand events, our balloon installations add a distinctive touch to your space. Each design is created to complement your event's colors, mood, and overall aesthetic."
+        },
+        "06": {
+          "num": "06",
+          "title": "Custom Installations",
+          "description": "For hotel lobbies, restaurants and galleries, we design lasting installations, from the first site visit through setup and regular care."
         }
       }
     },
@@ -285,17 +290,19 @@
     }
   },
   "services": {
-    "includesLabel": "Includes",
+    "includesLabel": "Designed spaces",
     "jumpLabel": "Jump to a service",
+    "spacesLabel": "Spaces we design",
     "items": {
       "01": {
         "index": "01",
         "title": "Weddings & Ceremonies",
         "body": "From the ceremony arch and entrance to the bridal bouquet and main table, every detail is designed as one cohesive composition, unique to your celebration.",
         "includes": {
-          "0": "Ceremony structure",
-          "1": "Aisle design",
-          "2": "Bridal party flowers"
+          "0": "Stage",
+          "1": "Entrance and aisle",
+          "2": "Guest tables",
+          "3": "Bridal flowers"
         }
       },
       "02": {
@@ -303,9 +310,10 @@
         "title": "Private Celebrations",
         "body": "Low floral arrangements and candlelight create an intimate atmosphere, keeping guests connected across the table. Designed for gatherings and private dinners of 10 to 100 guests.",
         "includes": {
-          "0": "Table design",
-          "1": "Room dressing",
-          "2": "Candlelight"
+          "0": "Guest tables",
+          "1": "Entrance",
+          "2": "Backdrop",
+          "3": "Details"
         }
       },
       "03": {
@@ -313,9 +321,10 @@
         "title": "Memorial Ceremonies",
         "body": "White, silver and pale blue, arranged low and quiet. We install the evening before and return the next morning.",
         "includes": {
-          "0": "Ceremony flowers",
+          "0": "Ceremony stage",
           "1": "Memory table",
-          "2": "Wreaths"
+          "2": "Ceremony flowers",
+          "3": "Wreaths"
         }
       },
       "04": {
@@ -323,9 +332,10 @@
         "title": "Event Styling",
         "body": "Linen, tableware, candles and flowers chosen together — one palette from the entrance to the last table.",
         "includes": {
-          "0": "Tableware curation",
-          "1": "Linen & lighting",
-          "2": "Spatial planning"
+          "0": "Entrance",
+          "1": "Stage",
+          "2": "Guest tables",
+          "3": "Details"
         }
       },
       "05": {
@@ -333,9 +343,10 @@
         "title": "Balloon Installations",
         "body": "Sculptural balloon pieces on a hidden frame, matte finish, matched to your palette. For launches, birthdays and brand events.",
         "includes": {
-          "0": "Sculptural arches",
-          "1": "Colour matching",
-          "2": "Ceiling work"
+          "0": "Backdrop",
+          "1": "Entrance",
+          "2": "Stage",
+          "3": "Ceiling"
         }
       },
       "06": {
@@ -343,9 +354,10 @@
         "title": "Custom Installations",
         "body": "For hotel lobbies, restaurants and galleries: installations designed to last weeks, with a maintenance visit every ten days.",
         "includes": {
-          "0": "Site survey",
-          "1": "Commissioned work",
-          "2": "Installation & care"
+          "0": "Entrance and lobby",
+          "1": "Tables",
+          "2": "Wall installation",
+          "3": "Care"
         }
       }
     },
@@ -377,9 +389,43 @@
     }
   },
   "portfolio": {
+    "views": {
+      "projects": "Projects",
+      "spaces": "Spaces"
+    },
+    "occasions": {
+      "all": "All occasions",
+      "wedding": "Wedding",
+      "engagement": "Engagement",
+      "celebration": "Celebration",
+      "anniversary": "Anniversary",
+      "birthday": "Birthday",
+      "brand": "Brand"
+    },
+    "spaces": {
+      "all": "All spaces",
+      "entrance": "Entrance",
+      "aisle": "Aisle",
+      "stage": "Stage",
+      "tables": "Guest tables",
+      "details": "Details",
+      "backdrop": "Backdrop"
+    },
+    "spaceCopy": {
+      "entrance": "The first view guests meet: flowers, light and the path of the room begin here.",
+      "aisle": "The walk toward the stage, dressed so the movement matches the rest of the ceremony.",
+      "stage": "The ceremony stage, where the room gathers and the main photographs are made.",
+      "tables": "Guest and head tables, kept low so conversation and candlelight stay intact.",
+      "details": "Close floral work, candles and vessels that finish the atmosphere of the room.",
+      "backdrop": "A backdrop for photographs, congratulations or a launch, kept clear and on palette."
+    },
     "gallery": {
       "label": "Selected commissions",
-      "count": "09 projects",
+      "count": "09 works",
+      "viewLabel": "Portfolio view",
+      "occasionFilter": "Filter by occasion",
+      "spaceFilter": "Filter by space",
+      "empty": "No work is listed in this group yet.",
       "items": {
         "01": {
           "index": "No. 01",
@@ -413,8 +459,8 @@
         },
         "07": {
           "index": "No. 07",
-          "title": "Tehran in Bloom",
-          "kind": "Celebration — Sa'dabad"
+          "title": "White Blooms of Sa'dabad",
+          "kind": "Garden celebration — Sa'dabad"
         },
         "08": {
           "index": "No. 08",
@@ -427,15 +473,20 @@
           "kind": "Birthday — Tehran"
         }
       },
-      "open": "View project"
+      "open": "View work"
     },
     "detail": {
       "intro": "An installation created by Floren Design.",
+      "projectIntro": "A full ceremony commission. Photographed spaces from the day are shown below.",
+      "spaceIntro": "This work is one designed space: a stage, guest table, entrance or detail.",
       "body": "This project is part of the studio’s completed commissions. For something similar, call or email with the date and the venue.",
+      "projectBody": "This project is part of the studio’s completed commissions. The cover photograph opens the page, and the rooms of the celebration follow below.",
+      "spacesLabel": "Spaces in this project",
       "back": "All work",
       "previous": "Previous project",
       "next": "Next project",
-      "more": "More work"
+      "more": "More work",
+      "moreSpaces": "Similar spaces"
     }
   },
   "about": {
@@ -536,7 +587,7 @@
     },
     "portfolio": {
       "title": "Floren Design Portfolio | Modern Floral Work",
-      "description": "Browse Floren Design floral arrangements and modern floral installations for weddings and events in Tehran."
+      "description": "Browse Floren Design floral work in Tehran as full ceremony projects, or by space: stage, guest tables, entrance and details."
     },
     "portfolioDetail": {
       "title": "Floren Design Floral Project",

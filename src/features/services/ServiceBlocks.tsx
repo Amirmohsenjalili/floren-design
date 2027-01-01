@@ -5,7 +5,8 @@ import { Container, ImageFrame } from '@/components/common';
 import { useLanguage } from '@/hooks';
 
 const ITEMS = ['01', '02', '03', '04', '05', '06'] as const;
-const INCLUDE_KEYS = ['0', '1', '2'] as const;
+const INCLUDE_KEYS = ['0', '1', '2', '3'] as const;
+const SPACE_KEYS = ['entrance', 'aisle', 'stage', 'tables', 'details', 'backdrop'] as const;
 
 export function ServiceBlocks() {
   const { t } = useTranslation();
@@ -31,6 +32,42 @@ export function ServiceBlocks() {
       sx={{ bgcolor: 'background.default', pt: { xs: 5, md: 8 }, pb: { xs: 2, md: 4 } }}
     >
       <Container>
+        <Box sx={{ mb: { xs: 3.5, md: 5 } }}>
+          <Typography variant="caption" color="secondary" sx={{ display: 'block', mb: 1.5 }}>
+            {t('services.spacesLabel')}
+          </Typography>
+          <Box
+            component="ul"
+            sx={{
+              m: 0,
+              p: 0,
+              listStyle: 'none',
+              display: 'flex',
+              flexWrap: 'wrap',
+              gap: 1,
+            }}
+          >
+            {SPACE_KEYS.map((space) => (
+              <Typography
+                key={space}
+                component="li"
+                sx={{
+                  m: 0,
+                  px: 1.5,
+                  py: 0.85,
+                  border: '1px solid',
+                  borderColor: 'divider',
+                  fontSize: '0.875rem',
+                  lineHeight: 1.4,
+                  color: 'text.primary',
+                }}
+              >
+                {t(`portfolio.spaces.${space}`)}
+              </Typography>
+            ))}
+          </Box>
+        </Box>
+
         <Box
           component="nav"
           ref={jumpRef}
